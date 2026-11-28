@@ -1,47 +1,47 @@
 {
-  "equity": 49.25122217133611,
+  "equity": 49.15007056646824,
   "trade": {
-    "dir": -1,
-    "entry": 59492.02,
-    "sl": 59562.5384264421,
+    "dir": 1,
+    "entry": 59495.22,
+    "sl": 59394.76805314543,
     "tps": [
-      59421.50157355789,
-      59350.98314711579,
-      59280.464720673684
+      59595.67194685457,
+      59696.12389370914,
+      59796.57584056371
     ],
     "hit": [
-      true,
-      true,
+      false,
+      false,
       false
     ],
-    "notional": 49.25122217133611,
-    "risk_pct": 0.001185342613044642,
-    "time": "2026-11-28 17:35"
+    "notional": 49.15007056646824,
+    "risk_pct": 0.0016884036541854881,
+    "time": "2026-11-28 18:35"
   },
-  "last_bar": "2026-11-28 18:00:00+00:00",
+  "last_bar": "2026-11-28 19:00:00+00:00",
   "start": "2026-11-12T19:42:25.439231+00:00",
-  "cash": 98.50244434267222,
+  "cash": 0.0,
   "positions": {
     "BTC": {
-      "units": -0.0008278626641242996,
-      "entry": 59492.02,
-      "stop": 59562.5384264421,
-      "time": "2026-11-28 17:35"
+      "units": 0.0008261179732837065,
+      "entry": 59495.22,
+      "stop": 59394.76805314543,
+      "time": "2026-11-28 18:35"
     }
   },
   "prices": {
-    "BTC": 59385.67
+    "BTC": 59394.47
   },
-  "actualizado": "2026-11-28T18:08:09+00:00",
+  "actualizado": "2026-11-28T19:08:07+00:00",
   "analisis": {
-    "fecha": "2026-11-28T18:08:09+00:00",
+    "fecha": "2026-11-28T19:08:07+00:00",
     "filas": [
       [
         "Bitcoin",
         "cartera",
-        "Posici\u00f3n en corto (apuesta a que baja) desde 59492.02. Stop 59562.54, objetivo final 59280.46. Cierra antes si sale la se\u00f1al contraria."
+        "Posici\u00f3n en largo (apuesta a que sube) desde 59495.22. Stop 59394.77, objetivo final 59796.58. Cierra antes si sale la se\u00f1al contraria."
       ]
     ],
-    "resumen": "Opera cuando las medias de 5 y 13 velas de 5 minutos se cruzan con una vela que lo confirma. \u00daltima vela cerrada: 28/11 18:00 UTC, cierre 59416.35."
+    "resumen": "Opera cuando las medias de 5 y 13 velas de 5 minutos se cruzan con una vela que lo confirma. \u00daltima vela cerrada: 28/11 19:00 UTC, cierre 59477.90."
   }
 }
