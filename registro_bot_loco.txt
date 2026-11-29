@@ -1,7 +1,4 @@
 Velas de 5 min procesadas: 3 · operaciones cerradas en esta pasada: 0
-Capital simulado (loco): 56.01 USDT
---- 26/11/2026 17:23
-Velas de 5 min procesadas: 3 · operaciones cerradas en esta pasada: 0
 Capital simulado (loco): 55.88 USDT
 --- 26/11/2026 17:38
   CIERRE largo a 60462.38 (stop loss)  resultado -0.29 €
@@ -597,4 +594,7 @@ Velas de 5 min procesadas: 4 · operaciones cerradas en esta pasada: 0
 Capital simulado (loco): 47.56 USDT
 --- 29/11/2026 22:07
 Velas de 5 min procesadas: 8 · operaciones cerradas en esta pasada: 0
+Capital simulado (loco): 47.56 USDT
+--- 29/11/2026 23:08
+Velas de 5 min procesadas: 12 · operaciones cerradas en esta pasada: 0
 Capital simulado (loco): 47.56 USDT
