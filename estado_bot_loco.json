@@ -1,21 +1,47 @@
 {
   "equity": 48.02924147229363,
-  "trade": null,
-  "last_bar": "2026-11-29 10:10:00+00:00",
+  "trade": {
+    "dir": 1,
+    "entry": 58772.0,
+    "sl": 58429.466922085696,
+    "tps": [
+      59114.533077914304,
+      59457.06615582861,
+      59799.59923374291
+    ],
+    "hit": [
+      false,
+      false,
+      false
+    ],
+    "notional": 48.02924147229363,
+    "risk_pct": 0.005828167799535564,
+    "time": "2026-11-29 11:00"
+  },
+  "last_bar": "2026-11-29 11:00:00+00:00",
   "start": "2026-11-12T19:42:25.439231+00:00",
-  "cash": 48.02924147229363,
-  "positions": {},
-  "prices": {},
-  "actualizado": "2026-11-29T10:15:04+00:00",
+  "cash": 0.0,
+  "positions": {
+    "BTC": {
+      "units": 0.0008172129836026275,
+      "entry": 58772.0,
+      "stop": 58429.466922085696,
+      "time": "2026-11-29 11:00"
+    }
+  },
+  "prices": {
+    "BTC": 58688.15
+  },
+  "actualizado": "2026-11-29T11:08:02+00:00",
   "analisis": {
-    "fecha": "2026-11-29T10:15:04+00:00",
+    "fecha": "2026-11-29T11:08:02+00:00",
     "filas": [
       [
         "Bitcoin",
-        "cerca",
-        "Media r\u00e1pida (EMA 5) 58608.55 por debajo de la lenta (EMA 13) 58667.75. Necesita que se crucen hacia arriba con vela verde para comprar. Diferencia 0.10 %."
+        "cartera",
+        "Posici\u00f3n en largo (apuesta a que sube) desde 58772.00. Stop 58429.47, objetivo final 59799.60. Cierra antes si sale la se\u00f1al contraria."
       ]
     ],
-    "resumen": "Opera cuando las medias de 5 y 13 velas de 5 minutos se cruzan con una vela que lo confirma. \u00daltima vela cerrada: 29/11 10:10 UTC, cierre 58627.66."
+    "resumen": "Opera cuando las medias de 5 y 13 velas de 5 minutos se cruzan con una vela que lo confirma. \u00daltima vela cerrada: 29/11 11:00 UTC, cierre 58772.00."
   }
 }

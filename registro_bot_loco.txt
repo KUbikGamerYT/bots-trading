@@ -1,7 +1,3 @@
-Capital simulado (loco): 56.55 USDT
---- 26/11/2026 13:08
-  TP2 alcanzado (60818.37)
-  TP3 alcanzado (60888.62)
   CIERRE largo a 60888.62 (TP3 (3:1))  resultado +0.08 €
 Velas de 5 min procesadas: 3 · operaciones cerradas en esta pasada: 1
 Capital simulado (loco): 56.60 USDT
@@ -598,3 +594,7 @@ Capital simulado (loco): 48.03 USDT
 --- 29/11/2026 11:15
 Velas de 5 min procesadas: 2 · operaciones cerradas en esta pasada: 0
 Capital simulado (loco): 48.03 USDT
+--- 29/11/2026 12:08
+  COMPRA oro a 58772.00  SL 58429.47  TP1 59114.53  TP2 59457.07  TP3 59799.60  (posición 48.03 €)
+Velas de 5 min procesadas: 10 · operaciones cerradas en esta pasada: 0
+Capital simulado (loco): 47.96 USDT
