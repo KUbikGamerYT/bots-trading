@@ -1,21 +1,21 @@
 {
   "equity": 47.55884725354852,
   "trade": null,
-  "last_bar": "2026-11-29 20:20:00+00:00",
+  "last_bar": "2026-11-29 21:00:00+00:00",
   "start": "2026-11-12T19:42:25.439231+00:00",
   "cash": 47.55884725354852,
   "positions": {},
   "prices": {},
-  "actualizado": "2026-11-29T20:26:53+00:00",
+  "actualizado": "2026-11-29T21:07:59+00:00",
   "analisis": {
-    "fecha": "2026-11-29T20:26:53+00:00",
+    "fecha": "2026-11-29T21:07:59+00:00",
     "filas": [
       [
         "Bitcoin",
         "cerca",
-        "Media r\u00e1pida (EMA 5) 60351.72 por debajo de la lenta (EMA 13) 60408.85. Necesita que se crucen hacia arriba con vela verde para comprar. Diferencia 0.09 %."
+        "Media r\u00e1pida (EMA 5) 60133.47 por debajo de la lenta (EMA 13) 60250.71. Necesita que se crucen hacia arriba con vela verde para comprar. Diferencia 0.19 %."
       ]
     ],
-    "resumen": "Opera cuando las medias de 5 y 13 velas de 5 minutos se cruzan con una vela que lo confirma. \u00daltima vela cerrada: 29/11 20:20 UTC, cierre 60308.02."
+    "resumen": "Opera cuando las medias de 5 y 13 velas de 5 minutos se cruzan con una vela que lo confirma. \u00daltima vela cerrada: 29/11 21:00 UTC, cierre 59879.79."
   }
 }
