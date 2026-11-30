@@ -1,8 +1,4 @@
 Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,839.89 $, intento 1
---- 25/11/2026 08:07
-Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,839.89 $, intento 1
---- 25/11/2026 08:22
-Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,839.89 $, intento 1
 --- 25/11/2026 08:37
 Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,839.89 $, intento 1
 --- 25/11/2026 08:52
@@ -598,3 +594,7 @@ Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,839.89 $, intento 1
 Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,839.89 $, intento 1
 --- 30/11/2026 23:07
 Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,839.89 $, intento 1
+--- 01/12/2026 00:07
+Procesando cierre del 2026-11-30 (fase 1)
+  COMPRA S&P 500        a 732.92  por 1845 $ (sobre su media de 200)
+Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,839.16 $, intento 1
