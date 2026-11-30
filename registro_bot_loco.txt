@@ -1,7 +1,4 @@
 Velas de 5 min procesadas: 3 · operaciones cerradas en esta pasada: 0
-Capital simulado (loco): 52.06 USDT
---- 27/11/2026 13:23
-Velas de 5 min procesadas: 3 · operaciones cerradas en esta pasada: 0
 Capital simulado (loco): 52.08 USDT
 --- 27/11/2026 13:38
 Velas de 5 min procesadas: 3 · operaciones cerradas en esta pasada: 0
@@ -597,4 +594,7 @@ Capital simulado (loco): 45.66 USDT
   TP3 alcanzado (58572.31)
   CIERRE corto a 58572.31 (TP3 (3:1))  resultado +0.36 €
 Velas de 5 min procesadas: 3 · operaciones cerradas en esta pasada: 1
+Capital simulado (loco): 45.91 USDT
+--- 30/11/2026 16:53
+Velas de 5 min procesadas: 3 · operaciones cerradas en esta pasada: 0
 Capital simulado (loco): 45.91 USDT
