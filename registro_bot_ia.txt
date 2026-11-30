@@ -1,5 +1,3 @@
-Capital simulado (agente IA): 99.50 €
-  Bitcoin  valor 32.84 €  (-1.5 %)
 --- 25/11/2026 19:08
 Capital simulado (agente IA): 99.79 €
   Bitcoin  valor 33.12 €  (-0.6 %)
@@ -597,4 +595,6 @@ Capital simulado (agente IA): 100.27 €
 --- 30/11/2026 21:08
 Capital simulado (agente IA): 100.27 €
 --- 30/11/2026 21:09
+Capital simulado (agente IA): 100.27 €
+--- 30/11/2026 22:08
 Capital simulado (agente IA): 100.27 €
