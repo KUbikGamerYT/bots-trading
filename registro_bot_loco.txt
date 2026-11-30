@@ -1,6 +1,3 @@
-  CIERRE corto a 61510.57 (señal contraria)  resultado -0.20 €
-  COMPRA oro a 61510.57  SL 61372.66  TP1 61648.48  TP2 61786.39  TP3 61924.30  (posición 53.98 €)
-  TP1 alcanzado (61648.48)
   CIERRE largo a 61417.13 (señal contraria)  resultado -0.19 €
   VENTA (corto) oro a 61417.13  SL 61571.39  TP1 61262.87  TP2 61108.61  TP3 60954.35  (posición 53.79 €)
 Velas de 5 min procesadas: 11 · operaciones cerradas en esta pasada: 2
@@ -596,5 +593,8 @@ Capital simulado (loco): 47.04 USDT
 Velas de 5 min procesadas: 3 · operaciones cerradas en esta pasada: 0
 Capital simulado (loco): 47.04 USDT
 --- 30/11/2026 10:53
+Velas de 5 min procesadas: 3 · operaciones cerradas en esta pasada: 0
+Capital simulado (loco): 47.04 USDT
+--- 30/11/2026 11:08
 Velas de 5 min procesadas: 3 · operaciones cerradas en esta pasada: 0
 Capital simulado (loco): 47.04 USDT
