@@ -1,6 +1,3 @@
-  TP1 alcanzado (62141.33)
-Velas de 5 min procesadas: 3 · operaciones cerradas en esta pasada: 0
-Capital simulado (loco): 52.73 USDT
 --- 27/11/2026 09:38
 Velas de 5 min procesadas: 3 · operaciones cerradas en esta pasada: 0
 Capital simulado (loco): 52.51 USDT
@@ -598,3 +595,6 @@ Capital simulado (loco): 47.21 USDT
   TP2 alcanzado (59027.03)
 Velas de 5 min procesadas: 3 · operaciones cerradas en esta pasada: 0
 Capital simulado (loco): 47.13 USDT
+--- 30/11/2026 13:38
+Velas de 5 min procesadas: 3 · operaciones cerradas en esta pasada: 0
+Capital simulado (loco): 46.97 USDT
