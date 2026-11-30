@@ -1,7 +1,4 @@
 Velas de 5 min procesadas: 3 · operaciones cerradas en esta pasada: 0
-Capital simulado (loco): 52.08 USDT
---- 27/11/2026 13:38
-Velas de 5 min procesadas: 3 · operaciones cerradas en esta pasada: 0
 Capital simulado (loco): 52.10 USDT
 --- 27/11/2026 13:53
 Velas de 5 min procesadas: 3 · operaciones cerradas en esta pasada: 0
@@ -596,5 +593,8 @@ Capital simulado (loco): 45.66 USDT
 Velas de 5 min procesadas: 3 · operaciones cerradas en esta pasada: 1
 Capital simulado (loco): 45.91 USDT
 --- 30/11/2026 16:53
+Velas de 5 min procesadas: 3 · operaciones cerradas en esta pasada: 0
+Capital simulado (loco): 45.91 USDT
+--- 30/11/2026 17:08
 Velas de 5 min procesadas: 3 · operaciones cerradas en esta pasada: 0
 Capital simulado (loco): 45.91 USDT
