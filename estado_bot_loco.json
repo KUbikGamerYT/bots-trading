@@ -18,7 +18,7 @@
     "risk_pct": 0.001945603690503684,
     "time": "2026-12-01 06:50"
   },
-  "last_bar": "2026-12-01 07:15:00+00:00",
+  "last_bar": "2026-12-01 07:30:00+00:00",
   "start": "2026-11-12T19:42:25.439231+00:00",
   "cash": 0.0,
   "positions": {
@@ -30,11 +30,11 @@
     }
   },
   "prices": {
-    "BTC": 60467.07
+    "BTC": 60745.77
   },
-  "actualizado": "2026-12-01T07:22:57+00:00",
+  "actualizado": "2026-12-01T07:38:06+00:00",
   "analisis": {
-    "fecha": "2026-12-01T07:22:57+00:00",
+    "fecha": "2026-12-01T07:38:06+00:00",
     "filas": [
       [
         "Bitcoin",
@@ -42,6 +42,6 @@
         "Posici\u00f3n en largo (apuesta a que sube) desde 60543.76. Stop 60425.97, objetivo final 60897.14. Cierra antes si sale la se\u00f1al contraria."
       ]
     ],
-    "resumen": "Opera cuando las medias de 5 y 13 velas de 5 minutos se cruzan con una vela que lo confirma. \u00daltima vela cerrada: 01/12 07:15 UTC, cierre 60500.01."
+    "resumen": "Opera cuando las medias de 5 y 13 velas de 5 minutos se cruzan con una vela que lo confirma. \u00daltima vela cerrada: 01/12 07:30 UTC, cierre 60590.95."
   }
 }
