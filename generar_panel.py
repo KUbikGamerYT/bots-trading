@@ -57,12 +57,6 @@ BOTS = [
                   "Euro Stoxx. Backtest: 40-65 % de aprobar en 12 meses, unos 7-8 meses de media. Si suspende, empieza "
                   "otra (155 € simulados). No cuenta en la cartera combinada.",
          ret_anual=0.15, dd=-0.10, experimento=True, moneda="$", activo="Mercado", inicial=10000.0),
-    dict(id="loco", nombre="Experimento · BTC 5 minutos", estado="estado_bot_loco.json",
-         capital="capital_loco.csv", ops="operaciones_loco.csv", registro="registro_bot_loco.txt",
-         esperado="EXPERIMENTO: el Buy Sell Signal en velas de 5 minutos de Bitcoin, con la comisión real de Binance "
-                  "(0,1 %). Unas 15–25 operaciones al día. En el backtest del oro a 5 minutos perdía casi todo en "
-                  "2 meses. No cuenta en la cartera combinada: es para ver en directo qué pasa al operar tanto.",
-         ret_anual=-0.90, dd=-0.95, experimento=True, activo="Activo"),
     dict(id="ia", nombre="Agente IA · TradingAgents (€)", estado="estado_bot_ia.json",
          capital="capital_ia.csv", ops="operaciones_ia.csv", registro="registro_bot_ia.txt",
          esperado="EXPERIMENTO: un equipo de IAs (Gemini) lee gráficos, noticias y redes una vez por semana y da una nota "
@@ -78,7 +72,6 @@ CORTO = {"diario": ("12 criptos", "Cripto · diario"), "4h": ("BTC 4h", "Cripto 
          "oro": ("Oro 4h", "Materias primas · 4 horas"),
          "rebotes": ("Rebotes índices", "Índices · RSI 2 diario"),
          "ftmo": ("Prueba FTMO", "BTC 4h + índices · reglas FTMO · no cuenta"),
-         "loco": ("Experimento 5 min", "BTC · 5 minutos · no cuenta"),
          "ia": ("Agente IA", "BTC, S&P 500, oro · semanal · no cuenta")}
 INICIAL = 100.0
 
@@ -433,14 +426,12 @@ def historial(todos, ahora):
     filtros = '<button type="button" class="fil" data-f="todos" aria-pressed="true">Todos</button>' + "".join(
         f'<button type="button" class="fil" data-f="{i}" aria-pressed="false"><span class="sw s{i + 1}"></span>'
         f'{esc(CORTO.get(r["bot"]["id"], (r["bot"]["nombre"],))[0])}</button>' for i, r in enumerate(todos))
-    loco = next((i for i, r in enumerate(todos) if r["bot"]["id"] == "loco"), -1)
     return f"""<h2>Qué ha cambiado <small>últimas 24 horas, bot a bot</small></h2>
 <section class="panel" style="padding:6px 8px"><div class="tabla"><table class="cambios">
 <thead><tr><th>Bot</th><th class="num">Cambio</th><th>Por qué</th></tr></thead><tbody>{cambios}</tbody></table></div></section>
 <h2>Historial de operaciones <small>lo más reciente arriba · hora de España</small></h2>
-<section class="panel hist" id="historial" data-loco="{loco}">
+<section class="panel hist" id="historial">
   <div class="filtros" role="group" aria-label="Filtrar por bot">{filtros}</div>
-  <label class="chk"><input type="checkbox" id="ver-loco"> Mostrar también el experimento 5 min (opera muchísimo y tapa al resto)</label>
   <div class="tabla"><table class="ops-tabla">
   <thead><tr><th>Cuándo</th><th>Bot</th><th>Qué</th><th>Activo</th><th class="num">Precio</th><th class="num">Resultado</th><th>Motivo</th></tr></thead>
   <tbody>{filas}</tbody></table></div>
@@ -572,7 +563,6 @@ pre{white-space:pre-wrap;font:12px/1.5 ui-monospace,Consolas,monospace;backgroun
 .fil .sw{margin-right:6px;width:8px;height:8px}
 .fil[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .fil:focus-visible,.mas:focus-visible{outline:2px solid var(--accent)}
-.chk{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--ink3);margin:0 0 6px}
 .ops-tabla td{white-space:nowrap}.ops-tabla td.mot{white-space:normal;color:var(--ink2);min-width:220px;font-size:12px}
 .ops-tabla .sw{margin-right:6px}
 .op{display:inline-block;padding:2px 8px;border-radius:6px;font-size:12px;font-weight:600}
@@ -649,17 +639,15 @@ function ficha(box){multi(box,[{name:'Capital',cls:'s'+box.dataset.s,pts:conv(JS
 document.querySelectorAll('details.bot').forEach(function(d){d.addEventListener('toggle',function(){if(d.open){var g=d.querySelector('.graf');ficha(g);}});});
 /* historial: filtro por bot y "ver más" */
 var H=document.getElementById('historial');
-var hf={f:'todos',loco:false,n:25};
-function pintaH(){if(!H)return;var loco=H.dataset.loco,vis=0,tot=0;
+var hf={f:'todos',n:25};
+function pintaH(){if(!H)return;var vis=0,tot=0;
   H.querySelectorAll('.ops-tabla tbody tr[data-bot]').forEach(function(tr){var b=tr.dataset.bot;
-    var ok=hf.f==='todos'?(hf.loco||b!==loco):b===hf.f;if(ok)tot++;var m=ok&&vis<hf.n;if(m)vis++;tr.style.display=m?'':'none';});
+    var ok=hf.f==='todos'||b===hf.f;if(ok)tot++;var m=ok&&vis<hf.n;if(m)vis++;tr.style.display=m?'':'none';});
   H.querySelectorAll('.fil').forEach(function(bt){bt.setAttribute('aria-pressed',bt.dataset.f===hf.f?'true':'false');});
-  document.getElementById('ver-loco').checked=hf.loco;
   var vm=document.getElementById('ver-mas');vm.style.display=tot>vis?'':'none';vm.textContent='Ver más ('+(tot-vis)+' más)';}
-if(H){try{var hv=JSON.parse(sessionStorage.getItem('panel-hist')||'null');if(hv){hf.f=hv.f||'todos';hf.loco=!!hv.loco;hf.n=hv.n||25;}}catch(e){}
+if(H){try{var hv=JSON.parse(sessionStorage.getItem('panel-hist')||'null');if(hv){hf.f=hv.f||'todos';hf.n=hv.n||25;}}catch(e){}
   function gH(){try{sessionStorage.setItem('panel-hist',JSON.stringify(hf));}catch(e){}}
   H.querySelectorAll('.fil').forEach(function(bt){bt.addEventListener('click',function(){hf.f=bt.dataset.f;hf.n=25;pintaH();gH();});});
-  document.getElementById('ver-loco').addEventListener('change',function(ev){hf.loco=ev.target.checked;pintaH();gH();});
   document.getElementById('ver-mas').addEventListener('click',function(){hf.n+=25;pintaH();gH();});
   pintaH();}
 /* recordar lo que tenías abierto entre recargas */
