@@ -1,7 +1,3 @@
-  COMPRA oro a 59310.68  SL 59191.05  TP1 59430.31  TP2 59549.93  TP3 59669.56  (posición 49.92 €)
-Velas de 5 min procesadas: 12 · operaciones cerradas en esta pasada: 0
-Capital simulado (loco): 49.96 USDT
---- 28/11/2026 14:07
   CIERRE largo a 59232.07 (señal contraria)  resultado -0.17 €
   VENTA (corto) oro a 59232.07  SL 59335.52  TP1 59128.62  TP2 59025.18  TP3 58921.73  (posición 49.76 €)
 Velas de 5 min procesadas: 12 · operaciones cerradas en esta pasada: 1
@@ -598,3 +594,7 @@ Capital simulado (loco): 44.62 USDT
   TP1 alcanzado (61045.57)
 Velas de 5 min procesadas: 3 · operaciones cerradas en esta pasada: 0
 Capital simulado (loco): 44.85 USDT
+--- 01/12/2026 14:38
+  TP2 alcanzado (60880.49)
+Velas de 5 min procesadas: 3 · operaciones cerradas en esta pasada: 0
+Capital simulado (loco): 44.98 USDT
