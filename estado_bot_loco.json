@@ -1,47 +1,47 @@
 {
-  "equity": 44.43538358913057,
+  "equity": 44.05210423399226,
   "trade": {
-    "dir": -1,
-    "entry": 60583.24,
-    "sl": 60984.636920692,
+    "dir": 1,
+    "entry": 60933.88,
+    "sl": 60663.163491340994,
     "tps": [
-      60181.843079308,
-      59780.446158615996,
-      59379.049237923995
+      61204.596508659,
+      61475.313017318,
+      61746.02952597701
     ],
     "hit": [
       false,
       false,
       false
     ],
-    "notional": 44.43538358913057,
-    "risk_pct": 0.0066255439737458914,
-    "time": "2026-12-01 15:10"
+    "notional": 44.05210423399226,
+    "risk_pct": 0.004442791246167206,
+    "time": "2026-12-01 15:25"
   },
-  "last_bar": "2026-12-01 15:15:00+00:00",
+  "last_bar": "2026-12-01 15:30:00+00:00",
   "start": "2026-11-12T19:42:25.439231+00:00",
-  "cash": 88.87076717826115,
+  "cash": 0.0,
   "positions": {
     "BTC": {
-      "units": -0.0007334600062514084,
-      "entry": 60583.24,
-      "stop": 60984.636920692,
-      "time": "2026-12-01 15:10"
+      "units": 0.0007229492727853907,
+      "entry": 60933.88,
+      "stop": 60663.163491340994,
+      "time": "2026-12-01 15:25"
     }
   },
   "prices": {
-    "BTC": 60798.02
+    "BTC": 60857.23
   },
-  "actualizado": "2026-12-01T15:23:13+00:00",
+  "actualizado": "2026-12-01T15:38:06+00:00",
   "analisis": {
-    "fecha": "2026-12-01T15:23:13+00:00",
+    "fecha": "2026-12-01T15:38:06+00:00",
     "filas": [
       [
         "Bitcoin",
         "cartera",
-        "Posici\u00f3n en corto (apuesta a que baja) desde 60583.24. Stop 60984.64, objetivo final 59379.05. Cierra antes si sale la se\u00f1al contraria."
+        "Posici\u00f3n en largo (apuesta a que sube) desde 60933.88. Stop 60663.16, objetivo final 61746.03. Cierra antes si sale la se\u00f1al contraria."
       ]
     ],
-    "resumen": "Opera cuando las medias de 5 y 13 velas de 5 minutos se cruzan con una vela que lo confirma. \u00daltima vela cerrada: 01/12 15:15 UTC, cierre 60622.97."
+    "resumen": "Opera cuando las medias de 5 y 13 velas de 5 minutos se cruzan con una vela que lo confirma. \u00daltima vela cerrada: 01/12 15:30 UTC, cierre 61006.54."
   }
 }
