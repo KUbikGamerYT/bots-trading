@@ -32,24 +32,24 @@
       "stop": 0
     }
   },
-  "last_bar": "2026-11-27",
+  "last_bar": "2026-11-30",
   "last_rebalance": "2026-11",
   "start": "2026-11-12T11:40:09.666681+00:00",
   "prices": {
-    "REP.MC": 28.850000381469727,
-    "ASML.AS": 1216.199951171875,
-    "MTS.MC": 55.91999816894531,
-    "ENI.MI": 24.864999771118164,
-    "BAYN.DE": 53.81999969482422
+    "REP.MC": 28.979999542236328,
+    "ASML.AS": 1212.199951171875,
+    "MTS.MC": 55.959999084472656,
+    "ENI.MI": 24.80500030517578,
+    "BAYN.DE": 53.63999938964844
   },
-  "actualizado": "2026-12-01T08:38:04+00:00",
+  "actualizado": "2026-12-01T08:52:51+00:00",
   "analisis": {
-    "fecha": "2026-12-01T08:38:04+00:00",
+    "fecha": "2026-12-01T08:52:51+00:00",
     "filas": [
       [
         "REP.MC",
         "cartera",
-        "Sube +92 % en 12 meses (puesto 1 de 92) y est\u00e1 por encima de su media de 200 sesiones. Sigue entre las 5 m\u00e1s fuertes: se mantiene."
+        "Sube +98 % en 12 meses (puesto 1 de 92) y est\u00e1 por encima de su media de 200 sesiones. Sigue entre las 5 m\u00e1s fuertes: se mantiene."
       ],
       [
         "ENI.MI",
@@ -59,47 +59,42 @@
       [
         "TTE.PA",
         "si",
-        "Sube +57 % en 12 meses (puesto 5 de 92) y est\u00e1 por encima de su media de 200 sesiones. Entrar\u00eda en la pr\u00f3xima revisi\u00f3n mensual."
+        "Sube +57 % en 12 meses (puesto 3 de 92) y est\u00e1 por encima de su media de 200 sesiones. Entrar\u00eda en la pr\u00f3xima revisi\u00f3n mensual."
       ],
       [
         "ELE.MC",
         "si",
-        "Sube +46 % en 12 meses (puesto 9 de 92) y est\u00e1 por encima de su media de 200 sesiones. Entrar\u00eda en la pr\u00f3xima revisi\u00f3n mensual."
+        "Sube +49 % en 12 meses (puesto 5 de 92) y est\u00e1 por encima de su media de 200 sesiones. Entrar\u00eda en la pr\u00f3xima revisi\u00f3n mensual."
       ],
       [
-        "MEL.MC",
-        "si",
-        "Sube +46 % en 12 meses (puesto 10 de 92) y est\u00e1 por encima de su media de 200 sesiones. Entrar\u00eda en la pr\u00f3xima revisi\u00f3n mensual."
+        "BAYN.DE",
+        "cartera",
+        "Sube +48 % en 12 meses (puesto 6 de 92) y est\u00e1 por encima de su media de 200 sesiones. Sigue entre las 5 m\u00e1s fuertes: se mantiene."
       ],
       [
         "ASML.AS",
-        "no",
-        "Sube +61 % en 12 meses (puesto 3 de 92) y est\u00e1 por debajo de su media de 200 sesiones. Ya no est\u00e1 entre las 5: se vender\u00eda en la pr\u00f3xima revisi\u00f3n."
-      ],
-      [
-        "MTS.MC",
         "no",
         "Sube +48 % en 12 meses (puesto 7 de 92) y est\u00e1 por debajo de su media de 200 sesiones. Ya no est\u00e1 entre las 5: se vender\u00eda en la pr\u00f3xima revisi\u00f3n."
       ],
       [
-        "BAYN.DE",
+        "MTS.MC",
         "no",
-        "Sube +41 % en 12 meses (puesto 13 de 92) y est\u00e1 por encima de su media de 200 sesiones. Ya no est\u00e1 entre las 5: se vender\u00eda en la pr\u00f3xima revisi\u00f3n."
-      ],
-      [
-        "ASML.AS",
-        "cerca",
-        "Sube +61 % en 12 meses, pero por debajo de su media de 200 sesiones."
+        "Sube +47 % en 12 meses (puesto 8 de 92) y est\u00e1 por debajo de su media de 200 sesiones. Ya no est\u00e1 entre las 5: se vender\u00eda en la pr\u00f3xima revisi\u00f3n."
       ],
       [
         "NOKIA.HE",
         "cerca",
-        "Sube +60 % en 12 meses, pero por debajo de su media de 200 sesiones."
+        "Sube +50 % en 12 meses, pero por debajo de su media de 200 sesiones."
       ],
       [
-        "IFX.DE",
+        "ASML.AS",
         "cerca",
-        "Sube +52 % en 12 meses, pero por debajo de su media de 200 sesiones."
+        "Sube +48 % en 12 meses, pero por debajo de su media de 200 sesiones."
+      ],
+      [
+        "MTS.MC",
+        "cerca",
+        "Sube +47 % en 12 meses, pero por debajo de su media de 200 sesiones."
       ]
     ],
     "resumen": "Solo opera una vez al mes. Pr\u00f3xima revisi\u00f3n: primera sesi\u00f3n desde el 01/12/2026. As\u00ed est\u00e1 hoy el ranking de las 5 m\u00e1s fuertes."
