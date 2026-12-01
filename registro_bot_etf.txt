@@ -1,12 +1,3 @@
---- 30/11/2026 10:23
-La sesión del 2026-11-27 ya está procesada. Nada que hacer.
-Capital simulado (ETF): 97.23 EUR
-  DBC  Materias primas              valor 32.38 €  (-2.9 %)
-  SPY  Bolsa EE.UU. S&P 500         valor 32.39 €  (-2.8 %)
-  EFA  Bolsa desarrollada ex-EE.UU. valor 32.46 €  (-2.6 %)
---- 30/11/2026 10:37
-La sesión del 2026-11-27 ya está procesada. Nada que hacer.
-Capital simulado (ETF): 97.28 EUR
   DBC  Materias primas              valor 32.40 €  (-2.8 %)
   SPY  Bolsa EE.UU. S&P 500         valor 32.41 €  (-2.8 %)
   EFA  Bolsa desarrollada ex-EE.UU. valor 32.47 €  (-2.6 %)
@@ -598,3 +589,12 @@ Capital simulado (ETF): 98.85 EUR
   DBC  Materias primas              valor 32.98 €  (-1.1 %)
   SPY  Bolsa EE.UU. S&P 500         valor 33.07 €  (-0.8 %)
   EFA  Bolsa desarrollada ex-EE.UU. valor 32.81 €  (-1.6 %)
+--- 02/12/2026 00:08
+Procesando sesión del 2026-12-01
+  Revisión mensual. Fuerza: DBC +8.7 %, VNQ +7.9 %, SPY +4.9 %, EFA +4.5 %, IWM +4.5 %, IEF +4.3 %, TIP +4.0 %, LQD +3.6 %, TLT +3.1 %, EEM +1.7 %, QQQ +0.9 %, GLD -10.6 %
+  VENTA  EFA  (Bolsa desarrollada ex-EE.UU.) resultado -0.56 €
+  COMPRA VNQ  (Inmobiliario, en Trading 212: IUSP) por 32.77 €
+Capital simulado (ETF): 98.79 EUR
+  DBC  Materias primas              valor 32.98 €  (-1.1 %)
+  SPY  Bolsa EE.UU. S&P 500         valor 33.07 €  (-0.8 %)
+  VNQ  Inmobiliario                 valor 32.74 €  (-0.1 %)
