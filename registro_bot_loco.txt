@@ -1,6 +1,3 @@
-  VENTA (corto) oro a 59280.97  SL 59525.39  TP1 59036.55  TP2 58792.12  TP3 58547.70  (posición 48.97 €)
-Velas de 5 min procesadas: 10 · operaciones cerradas en esta pasada: 1
-Capital simulado (loco): 48.92 USDT
 --- 28/11/2026 21:08
 Velas de 5 min procesadas: 2 · operaciones cerradas en esta pasada: 0
 Capital simulado (loco): 48.92 USDT
@@ -598,3 +595,6 @@ Capital simulado (loco): 44.00 USDT
   VENTA (corto) oro a 60708.54  SL 61060.81  TP1 60356.27  TP2 60004.01  TP3 59651.74  (posición 43.80 €)
 Velas de 5 min procesadas: 3 · operaciones cerradas en esta pasada: 1
 Capital simulado (loco): 43.86 USDT
+--- 01/12/2026 17:53
+Velas de 5 min procesadas: 3 · operaciones cerradas en esta pasada: 0
+Capital simulado (loco): 43.77 USDT
