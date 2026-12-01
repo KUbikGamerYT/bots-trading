@@ -1,9 +1,3 @@
---- 28/11/2026 20:56
-La sesión del 2026-11-27 ya está procesada. Nada que hacer.
-Capital simulado (ETF): 96.82 EUR
-  DBC  Materias primas              valor 32.24 €  (-3.3 %)
-  SPY  Bolsa EE.UU. S&P 500         valor 32.26 €  (-3.2 %)
-  EFA  Bolsa desarrollada ex-EE.UU. valor 32.32 €  (-3.0 %)
 --- 28/11/2026 21:08
 La sesión del 2026-11-27 ya está procesada. Nada que hacer.
 Capital simulado (ETF): 96.82 EUR
@@ -593,6 +587,12 @@ Capital simulado (ETF): 97.56 EUR
   SPY  Bolsa EE.UU. S&P 500         valor 32.72 €  (-1.9 %)
   EFA  Bolsa desarrollada ex-EE.UU. valor 32.55 €  (-2.4 %)
 --- 01/12/2026 02:07
+La sesión del 2026-11-30 ya está procesada. Nada que hacer.
+Capital simulado (ETF): 97.53 EUR
+  DBC  Materias primas              valor 32.48 €  (-2.6 %)
+  SPY  Bolsa EE.UU. S&P 500         valor 32.49 €  (-2.5 %)
+  EFA  Bolsa desarrollada ex-EE.UU. valor 32.56 €  (-2.3 %)
+--- 01/12/2026 02:09
 La sesión del 2026-11-30 ya está procesada. Nada que hacer.
 Capital simulado (ETF): 97.53 EUR
   DBC  Materias primas              valor 32.48 €  (-2.6 %)

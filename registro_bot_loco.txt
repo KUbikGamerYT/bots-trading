@@ -1,6 +1,3 @@
-Capital simulado (loco): 52.24 USDT
---- 27/11/2026 17:38
-  TP1 alcanzado (60308.70)
 Velas de 5 min procesadas: 1 · operaciones cerradas en esta pasada: 0
 Capital simulado (loco): 52.52 USDT
 --- 27/11/2026 17:53
@@ -598,3 +595,6 @@ Capital simulado (loco): 46.10 USDT
   VENTA (corto) oro a 59391.17  SL 59606.37  TP1 59175.97  TP2 58960.77  TP3 58745.57  (posición 45.63 €)
 Velas de 5 min procesadas: 12 · operaciones cerradas en esta pasada: 2
 Capital simulado (loco): 45.62 USDT
+--- 01/12/2026 02:09
+Velas de 5 min procesadas: 0 · operaciones cerradas en esta pasada: 0
+Capital simulado (loco): 45.59 USDT

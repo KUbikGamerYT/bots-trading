@@ -1,6 +1,4 @@
 Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,839.89 $, intento 1
---- 25/11/2026 09:22
-Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,839.89 $, intento 1
 --- 25/11/2026 09:37
 Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,839.89 $, intento 1
 --- 25/11/2026 09:52
@@ -597,4 +595,6 @@ Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,839.16 $, intento 1
 --- 01/12/2026 02:07
 Procesando cierre del 2026-11-27 (fase 1)
   VENTA  S&P 500        a 728.32  resultado -12.31 $
+Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,826.84 $, intento 1
+--- 01/12/2026 02:09
 Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,826.84 $, intento 1
