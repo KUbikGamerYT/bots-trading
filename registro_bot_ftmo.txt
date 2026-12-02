@@ -1,6 +1,4 @@
 Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,839.89 $, intento 1
---- 27/11/2026 01:07
-Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,839.89 $, intento 1
 --- 27/11/2026 02:07
 Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,839.89 $, intento 1
 --- 27/11/2026 03:07
@@ -598,3 +596,5 @@ Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,860.27 $, intento 1
 --- 02/12/2026 17:07
 Crumb fetch rate-limited (HTTP 429), continuing without crumb
 Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,864.00 $, intento 1
+--- 02/12/2026 17:22
+Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,864.65 $, intento 1
