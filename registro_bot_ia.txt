@@ -1,5 +1,3 @@
---- 26/11/2026 18:12 DECISIÓN SEMANAL
-Reddit RSS fetch failed for r/Bitcoin+CryptoCurrency+CryptoMarkets · BTC: HTTP Error 404: Not Found
 Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
 Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
 Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · SPY: HTTP Error 404: Not Found
@@ -597,4 +595,6 @@ Capital simulado (agente IA): 100.27 €
 --- 02/12/2026 12:08
 Capital simulado (agente IA): 100.27 €
 --- 02/12/2026 12:23
+Capital simulado (agente IA): 100.27 €
+--- 02/12/2026 12:38
 Capital simulado (agente IA): 100.27 €
