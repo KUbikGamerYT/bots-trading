@@ -4,14 +4,14 @@
   "last_bar": "2026-12-01",
   "start": "2026-11-12T19:38:36.588794+00:00",
   "prices": {},
-  "actualizado": "2026-12-01T23:08:05+00:00",
+  "actualizado": "2026-12-02T00:08:10+00:00",
   "analisis": {
-    "fecha": "2026-12-01T23:08:05+00:00",
+    "fecha": "2026-12-02T00:08:10+00:00",
     "filas": [
       [
         "Bonos EE.UU. 20+",
         "cerca",
-        "Tendencia alcista, pero RSI(2) 19: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
+        "Tendencia alcista, pero RSI(2) 17: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
       ],
       [
         "S&P 500",
@@ -36,7 +36,7 @@
       [
         "Emergentes",
         "no",
-        "Tendencia alcista, pero RSI(2) 96: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
+        "Por debajo de su media de 200 sesiones (tendencia bajista): no compra ca\u00eddas aqu\u00ed."
       ],
       [
         "Oro",
