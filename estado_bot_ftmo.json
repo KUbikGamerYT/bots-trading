@@ -3,7 +3,7 @@
   "last_bar": "2026-12-01",
   "v4h": 100.0,
   "btc_dentro": false,
-  "ultima_vez": "2026-12-02T06:07:38.689449+00:00",
+  "ultima_vez": "2026-12-02T07:07:44.157475+00:00",
   "cobrado": 0.0,
   "cobros": 0,
   "fase": 1,
@@ -47,7 +47,7 @@
   },
   "cash": 6137.304431650286,
   "analisis": {
-    "fecha": "2026-12-02T06:07:38+00:00",
+    "fecha": "2026-12-02T07:07:44+00:00",
     "filas": [
       [
         "Situaci\u00f3n",
@@ -92,5 +92,5 @@
     ],
     "resumen": "Simulaci\u00f3n de la prueba FTMO de 10.000 $ con el bot combinado (BTC 4h + \u00edndices y oro). Backtest: ~40-65 % de aprobar las 2 fases en 12 meses, unos 7-8 meses de media."
   },
-  "actualizado": "2026-12-02T06:07:38+00:00"
+  "actualizado": "2026-12-02T07:07:44+00:00"
 }
