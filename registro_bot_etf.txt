@@ -1,9 +1,3 @@
-  VENTA  EFA  (Bolsa desarrollada ex-EE.UU.) resultado -0.56 €
-  COMPRA VNQ  (Inmobiliario, en Trading 212: IUSP) por 32.77 €
-Capital simulado (ETF): 98.79 EUR
-  DBC  Materias primas              valor 32.98 €  (-1.1 %)
-  SPY  Bolsa EE.UU. S&P 500         valor 33.07 €  (-0.8 %)
-  VNQ  Inmobiliario                 valor 32.74 €  (-0.1 %)
 --- 02/12/2026 01:08
 La sesión del 2026-12-01 ya está procesada. Nada que hacer.
 Capital simulado (ETF): 98.79 EUR
@@ -593,6 +587,12 @@ Capital simulado (ETF): 99.64 EUR
   SPY  Bolsa EE.UU. S&P 500         valor 33.19 €  (-0.4 %)
   VNQ  Inmobiliario                 valor 33.02 €  (+0.8 %)
 --- 03/12/2026 15:08
+La sesión del 2026-12-02 ya está procesada. Nada que hacer.
+Capital simulado (ETF): 99.67 EUR
+  DBC  Materias primas              valor 33.43 €  (+0.3 %)
+  SPY  Bolsa EE.UU. S&P 500         valor 33.20 €  (-0.4 %)
+  VNQ  Inmobiliario                 valor 33.03 €  (+0.8 %)
+--- 03/12/2026 15:23
 La sesión del 2026-12-02 ya está procesada. Nada que hacer.
 Capital simulado (ETF): 99.67 EUR
   DBC  Materias primas              valor 33.43 €  (+0.3 %)
