@@ -1,36 +1,4 @@
 Capital simulado (agente IA): 100.27 €
---- 27/11/2026 11:53
-Capital simulado (agente IA): 100.27 €
---- 27/11/2026 12:07
-Capital simulado (agente IA): 100.27 €
---- 27/11/2026 12:22
-Capital simulado (agente IA): 100.27 €
---- 27/11/2026 12:38
-Capital simulado (agente IA): 100.27 €
---- 27/11/2026 12:53
-Capital simulado (agente IA): 100.27 €
---- 27/11/2026 13:08
-Capital simulado (agente IA): 100.27 €
---- 27/11/2026 13:23
-Capital simulado (agente IA): 100.27 €
---- 27/11/2026 13:38
-Capital simulado (agente IA): 100.27 €
---- 27/11/2026 13:53
-Capital simulado (agente IA): 100.27 €
---- 27/11/2026 14:08
-Capital simulado (agente IA): 100.27 €
---- 27/11/2026 14:23
-Capital simulado (agente IA): 100.27 €
---- 27/11/2026 14:38
-Capital simulado (agente IA): 100.27 €
---- 27/11/2026 14:53
-Capital simulado (agente IA): 100.27 €
---- 27/11/2026 15:08
-Capital simulado (agente IA): 100.27 €
---- 27/11/2026 15:22
-Capital simulado (agente IA): 100.27 €
---- 27/11/2026 15:38
-Capital simulado (agente IA): 100.27 €
 --- 27/11/2026 15:39
 Capital simulado (agente IA): 100.27 €
 --- 27/11/2026 15:53
@@ -626,4 +594,7 @@ Decisión semanal con datos hasta el 2026-12-02: Bitcoin, S&P 500, Oro
            **Rating**: Overweight **Executive Summary**: Inciar una acumulación táctica en GLD escalonada en la zona de soporte actual de 335.41, utilizando el 50% de la asignación estándar. Configurar el stop loss en 320.0 para absorber la volatilidad con un A
   COMPRA Oro      a 310.36 €  por 33.42 €
 Capital simulado (agente IA): 100.23 €
+  Oro      valor 33.39 €  (-0.1 %)
+--- 03/12/2026 09:08
+Capital simulado (agente IA): 100.24 €
   Oro      valor 33.39 €  (-0.1 %)
