@@ -1,27 +1,22 @@
 {
   "cash": 98.98423825761864,
   "positions": {},
-  "last_bar": "2026-12-02",
+  "last_bar": "2026-12-03",
   "start": "2026-11-12T19:38:36.588794+00:00",
   "prices": {},
-  "actualizado": "2026-12-03T22:09:48+00:00",
+  "actualizado": "2026-12-03T23:08:13+00:00",
   "analisis": {
-    "fecha": "2026-12-03T22:09:48+00:00",
+    "fecha": "2026-12-03T23:08:13+00:00",
     "filas": [
-      [
-        "Bonos EE.UU. 20+",
-        "cerca",
-        "Tendencia alcista, pero RSI(2) 25: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
-      ],
       [
         "S&P 500",
         "no",
-        "Tendencia alcista, pero RSI(2) 97: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
+        "Tendencia alcista, pero RSI(2) 98: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
       ],
       [
         "Nasdaq 100",
         "no",
-        "Tendencia alcista, pero RSI(2) 81: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
+        "Tendencia alcista, pero RSI(2) 91: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
       ],
       [
         "Peque\u00f1as EE.UU.",
@@ -36,12 +31,17 @@
       [
         "Emergentes",
         "no",
-        "Por debajo de su media de 200 sesiones (tendencia bajista): no compra ca\u00eddas aqu\u00ed."
+        "Tendencia alcista, pero RSI(2) 88: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
       ],
       [
         "Oro",
         "no",
         "Por debajo de su media de 200 sesiones (tendencia bajista): no compra ca\u00eddas aqu\u00ed."
+      ],
+      [
+        "Bonos EE.UU. 20+",
+        "no",
+        "Tendencia alcista, pero RSI(2) 56: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
       ],
       [
         "IBEX 35",
