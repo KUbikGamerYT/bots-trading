@@ -3,7 +3,7 @@
   "last_bar": "2026-12-02",
   "v4h": 100.0,
   "btc_dentro": false,
-  "ultima_vez": "2026-12-03T08:22:40.785258+00:00",
+  "ultima_vez": "2026-12-03T08:37:37.824364+00:00",
   "cobrado": 0.0,
   "cobros": 0,
   "fase": 1,
@@ -43,21 +43,21 @@
   ],
   "prices": {
     "SPY": 738.8599853515625,
-    "^STOXX50E": 6229.240234375
+    "^STOXX50E": 6233.33984375
   },
-  "cash": 6136.6982244181345,
+  "cash": 6136.698224418135,
   "analisis": {
-    "fecha": "2026-12-03T08:22:40+00:00",
+    "fecha": "2026-12-03T08:37:37+00:00",
     "filas": [
       [
         "Situaci\u00f3n",
         "cerca",
-        "Fase 1 (objetivo +10 %). Cuenta: 9.867 $, faltan 1.133 $ para el objetivo (11.000 $). D\u00edas con operaciones en esta fase: 5 (m\u00ednimo 4)."
+        "Fase 1 (objetivo +10 %). Cuenta: 9.868 $, faltan 1.132 $ para el objetivo (11.000 $). D\u00edas con operaciones en esta fase: 5 (m\u00ednimo 4)."
       ],
       [
         "L\u00edmites",
         "info",
-        "Hoy no puede bajar de 9.339 $ (margen 528 $). Nunca de 9.000 $ (margen 867 $)."
+        "Hoy no puede bajar de 9.339 $ (margen 529 $). Nunca de 9.000 $ (margen 868 $)."
       ],
       [
         "Intentos",
@@ -92,5 +92,5 @@
     ],
     "resumen": "Simulaci\u00f3n de la prueba FTMO de 10.000 $ con el bot combinado (BTC 4h + \u00edndices y oro). Backtest: ~40-65 % de aprobar las 2 fases en 12 meses, unos 7-8 meses de media."
   },
-  "actualizado": "2026-12-03T08:22:40+00:00"
+  "actualizado": "2026-12-03T08:37:37+00:00"
 }
