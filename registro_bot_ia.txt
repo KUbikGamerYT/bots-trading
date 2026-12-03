@@ -1,6 +1,4 @@
 Capital simulado (agente IA): 100.27 €
---- 27/11/2026 10:53
-Capital simulado (agente IA): 100.27 €
 --- 27/11/2026 11:08
 Capital simulado (agente IA): 100.27 €
 --- 27/11/2026 11:23
@@ -597,4 +595,6 @@ Capital simulado (agente IA): 100.27 €
 --- 03/12/2026 07:09
 Capital simulado (agente IA): 100.27 €
 --- 03/12/2026 08:01
+Capital simulado (agente IA): 100.27 €
+--- 03/12/2026 08:08
 Capital simulado (agente IA): 100.27 €
