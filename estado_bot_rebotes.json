@@ -4,19 +4,19 @@
   "last_bar": "2026-12-03",
   "start": "2026-11-12T19:38:36.588794+00:00",
   "prices": {},
-  "actualizado": "2026-12-03T23:08:13+00:00",
+  "actualizado": "2026-12-04T00:08:04+00:00",
   "analisis": {
-    "fecha": "2026-12-03T23:08:13+00:00",
+    "fecha": "2026-12-04T00:08:04+00:00",
     "filas": [
       [
         "S&P 500",
         "no",
-        "Tendencia alcista, pero RSI(2) 98: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
+        "Tendencia alcista, pero RSI(2) 97: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
       ],
       [
         "Nasdaq 100",
         "no",
-        "Tendencia alcista, pero RSI(2) 91: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
+        "Tendencia alcista, pero RSI(2) 90: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
       ],
       [
         "Peque\u00f1as EE.UU.",
@@ -31,7 +31,7 @@
       [
         "Emergentes",
         "no",
-        "Tendencia alcista, pero RSI(2) 88: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
+        "Tendencia alcista, pero RSI(2) 87: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
       ],
       [
         "Oro",
@@ -41,7 +41,7 @@
       [
         "Bonos EE.UU. 20+",
         "no",
-        "Tendencia alcista, pero RSI(2) 56: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
+        "Tendencia alcista, pero RSI(2) 45: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
       ],
       [
         "IBEX 35",
