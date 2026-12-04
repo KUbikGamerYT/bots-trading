@@ -1,8 +1,5 @@
 La sesión del 2026-11-30 ya está procesada. Nada que hacer.
 Capital simulado (rebotes): 98.98 €
---- 01/12/2026 11:08
-La sesión del 2026-11-30 ya está procesada. Nada que hacer.
-Capital simulado (rebotes): 98.98 €
 --- 01/12/2026 11:23
 La sesión del 2026-11-30 ya está procesada. Nada que hacer.
 Capital simulado (rebotes): 98.98 €
@@ -596,5 +593,8 @@ La sesión del 2026-12-03 ya está procesada. Nada que hacer.
 Capital simulado (rebotes): 98.98 €
 --- 04/12/2026 15:39
 Crumb fetch rate-limited (HTTP 429), continuing without crumb
+La sesión del 2026-12-03 ya está procesada. Nada que hacer.
+Capital simulado (rebotes): 98.98 €
+--- 04/12/2026 15:53
 La sesión del 2026-12-03 ya está procesada. Nada que hacer.
 Capital simulado (rebotes): 98.98 €

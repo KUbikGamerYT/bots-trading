@@ -1,12 +1,4 @@
 La sesión del 2026-12-02 ya está procesada. Nada que hacer.
-Capital simulado (acciones): 94.59 EUR
-  REP.MC    valor 19.61 €  entrada 29.8  (-1.9 %)
-  MTS.MC    valor 18.61 €  entrada 60.06  (-6.9 %)
-  ENI.MI    valor 19.63 €  entrada 25.59  (-1.9 %)
-  BAYN.DE   valor 19.01 €  entrada 57.41  (-5.0 %)
-  TTE.PA    valor 17.73 €  entrada 81.41  (+0.5 %)
---- 03/12/2026 12:37
-La sesión del 2026-12-02 ya está procesada. Nada que hacer.
 Capital simulado (acciones): 94.52 EUR
   REP.MC    valor 19.58 €  entrada 29.8  (-2.1 %)
   MTS.MC    valor 18.62 €  entrada 60.06  (-6.9 %)
@@ -598,3 +590,11 @@ Capital simulado (acciones): 94.41 EUR
   ENI.MI    valor 19.49 €  entrada 25.59  (-2.6 %)
   BAYN.DE   valor 19.16 €  entrada 57.41  (-4.2 %)
   TTE.PA    valor 17.58 €  entrada 81.41  (-0.4 %)
+--- 04/12/2026 15:52
+La sesión del 2026-12-03 ya está procesada. Nada que hacer.
+Capital simulado (acciones): 93.95 EUR
+  REP.MC    valor 19.19 €  entrada 29.8  (-4.0 %)
+  MTS.MC    valor 18.71 €  entrada 60.06  (-6.5 %)
+  ENI.MI    valor 19.38 €  entrada 25.59  (-3.1 %)
+  BAYN.DE   valor 19.16 €  entrada 57.41  (-4.2 %)
+  TTE.PA    valor 17.51 €  entrada 81.41  (-0.8 %)
