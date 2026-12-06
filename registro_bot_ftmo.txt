@@ -1,5 +1,3 @@
-  COMPRA S&P 500        a 732.92  por 1845 $ (sobre su media de 200)
-Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,839.16 $, intento 1
 --- 01/12/2026 01:07
 Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,839.16 $, intento 1
 --- 01/12/2026 02:07
@@ -597,4 +595,6 @@ Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,800.18 $, intento 1
 --- 06/12/2026 13:07
 Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,800.18 $, intento 1
 --- 06/12/2026 13:09
+Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,800.18 $, intento 1
+--- 06/12/2026 14:07
 Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,800.18 $, intento 1
