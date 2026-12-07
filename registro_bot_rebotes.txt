@@ -1,8 +1,5 @@
 La sesión del 2026-12-02 ya está procesada. Nada que hacer.
 Capital simulado (rebotes): 98.98 €
---- 03/12/2026 14:53
-La sesión del 2026-12-02 ya está procesada. Nada que hacer.
-Capital simulado (rebotes): 98.98 €
 --- 03/12/2026 15:08
 La sesión del 2026-12-02 ya está procesada. Nada que hacer.
 Capital simulado (rebotes): 98.98 €
@@ -596,5 +593,8 @@ Capital simulado (rebotes): 98.98 €
 La sesión del 2026-12-04 ya está procesada. Nada que hacer.
 Capital simulado (rebotes): 98.98 €
 --- 07/12/2026 18:08
+La sesión del 2026-12-04 ya está procesada. Nada que hacer.
+Capital simulado (rebotes): 98.98 €
+--- 07/12/2026 19:08
 La sesión del 2026-12-04 ya está procesada. Nada que hacer.
 Capital simulado (rebotes): 98.98 €
