@@ -1,5 +1,3 @@
---- 01/12/2026 15:37
-Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,831.26 $, intento 1
 --- 01/12/2026 15:52
 Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,837.02 $, intento 1
 --- 01/12/2026 16:07
@@ -598,3 +596,5 @@ Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,802.45 $, intento 1
 Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,802.97 $, intento 1
 --- 07/12/2026 12:37
 Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,801.56 $, intento 1
+--- 07/12/2026 12:52
+Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,803.47 $, intento 1
