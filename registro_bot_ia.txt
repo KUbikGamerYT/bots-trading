@@ -1,6 +1,3 @@
-           **Rating**: Hold **Executive Summary**: Mantener la exposición central actual en BTC-USD sin realizar asignaciones de capital fresco. Instruir al operador para supervisar el nivel de soporte crítico en los $56,452.21 USD y el comportamiento ante un p
-  S&P 500  nota de la IA: Hold
-           **Rating**: Hold **Executive Summary**: Mantener una asignacion neutral en SPY sin nuevas incorporaciones de riesgo, operando con cautela ante la resistencia de la media movil de 50 sesiones en 755.25 y el soporte de la media de 200 sesiones en 731.8
   Oro      nota de la IA: Overweight
            **Rating**: Overweight **Executive Summary**: Inciar una acumulación táctica en GLD escalonada en la zona de soporte actual de 335.41, utilizando el 50% de la asignación estándar. Configurar el stop loss en 320.0 para absorber la volatilidad con un A
   COMPRA Oro      a 310.36 €  por 33.42 €
@@ -598,3 +595,6 @@ Capital simulado (agente IA): 101.27 €
 --- 07/12/2026 11:08
 Capital simulado (agente IA): 101.24 €
   Oro      valor 34.40 €  (+2.9 %)
+--- 07/12/2026 11:22
+Capital simulado (agente IA): 101.25 €
+  Oro      valor 34.41 €  (+3.0 %)
