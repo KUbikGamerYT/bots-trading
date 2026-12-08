@@ -1,13 +1,13 @@
 {
   "start": "2026-11-17T00:45:55.426962+00:00",
-  "last_bar": "2026-12-07",
+  "last_bar": "2026-12-08",
   "v4h": 100.0,
   "btc_dentro": false,
-  "ultima_vez": "2026-12-08T22:09:06.335086+00:00",
+  "ultima_vez": "2026-12-08T23:07:50.053113+00:00",
   "cobrado": 0.0,
   "cobros": 0,
   "fase": 1,
-  "balance": 9780.279652273948,
+  "balance": 9779.976327191533,
   "positions": {
     "^STOXX50E": {
       "units": 0.3006549437869126,
@@ -25,8 +25,8 @@
     "2026-12-02",
     "2026-12-05"
   ],
-  "dia": "2026-12-08",
-  "inicio_dia": 9799.575739415694,
+  "dia": "2026-12-09",
+  "inicio_dia": 9795.318831183315,
   "ultima_op": "2026-12-05",
   "intentos": 1,
   "cuotas": 155.0,
@@ -37,21 +37,21 @@
     }
   ],
   "prices": {
-    "^STOXX50E": 6173.8701171875
+    "^STOXX50E": 6188.39013671875
   },
-  "cash": 7935.05206757907,
+  "cash": 7934.748742496655,
   "analisis": {
-    "fecha": "2026-12-08T22:09:06+00:00",
+    "fecha": "2026-12-08T23:07:50+00:00",
     "filas": [
       [
         "Situaci\u00f3n",
         "cerca",
-        "Fase 1 (objetivo +10 %). Cuenta: 9.791 $, faltan 1.209 $ para el objetivo (11.000 $). D\u00edas con operaciones en esta fase: 6 (m\u00ednimo 4)."
+        "Fase 1 (objetivo +10 %). Cuenta: 9.795 $, faltan 1.205 $ para el objetivo (11.000 $). D\u00edas con operaciones en esta fase: 6 (m\u00ednimo 4)."
       ],
       [
         "L\u00edmites",
         "info",
-        "Hoy no puede bajar de 9.300 $ (margen 492 $). Nunca de 9.000 $ (margen 791 $)."
+        "Hoy no puede bajar de 9.295 $ (margen 500 $). Nunca de 9.000 $ (margen 795 $)."
       ],
       [
         "Intentos",
@@ -66,25 +66,25 @@
       [
         "S&P 500",
         "no",
-        "Fuera: \u00faltimo cierre 721.14, media de 200 sesiones 733.82."
+        "Fuera: \u00faltimo cierre 724.36, media de 200 sesiones 734.03."
       ],
       [
         "Nasdaq 100",
         "no",
-        "Fuera: \u00faltimo cierre 644.16, media de 200 sesiones 686.40."
+        "Fuera: \u00faltimo cierre 649.73, media de 200 sesiones 686.62."
       ],
       [
         "Oro",
         "no",
-        "Fuera: \u00faltimo cierre 346.38, media de 200 sesiones 397.56."
+        "Fuera: \u00faltimo cierre 344.61, media de 200 sesiones 396.86."
       ],
       [
         "Euro Stoxx 50",
         "cartera",
-        "Comprado: \u00faltimo cierre 6188.39, media de 200 sesiones 6127.39."
+        "Comprado: \u00faltimo cierre 6188.39, media de 200 sesiones 6127.64."
       ]
     ],
     "resumen": "Simulaci\u00f3n de la prueba FTMO de 10.000 $ con el bot combinado (BTC 4h + \u00edndices y oro). Backtest: ~40-65 % de aprobar las 2 fases en 12 meses, unos 7-8 meses de media."
   },
-  "actualizado": "2026-12-08T22:09:06+00:00"
+  "actualizado": "2026-12-08T23:07:50+00:00"
 }

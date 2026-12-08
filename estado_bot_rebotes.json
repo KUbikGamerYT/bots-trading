@@ -14,35 +14,35 @@
       "stop": 0
     }
   },
-  "last_bar": "2026-12-07",
+  "last_bar": "2026-12-08",
   "start": "2026-11-12T19:38:36.588794+00:00",
   "prices": {
-    "SPY": 666.7009690162122,
-    "IWM": 248.95900138785126
+    "SPY": 666.6284846649728,
+    "IWM": 248.93193433299544
   },
-  "actualizado": "2026-12-08T22:09:33+00:00",
+  "actualizado": "2026-12-08T23:08:13+00:00",
   "analisis": {
-    "fecha": "2026-12-08T22:09:33+00:00",
+    "fecha": "2026-12-08T23:08:13+00:00",
     "filas": [
       [
         "S&P 500",
         "cartera",
-        "Comprado tras la ca\u00edda. Vende cuando cierre por encima de su media de 5 sesiones (676.18); ahora 666.39."
+        "Comprado tras la ca\u00edda. Vende cuando cierre por encima de su media de 5 sesiones (673.69); ahora 666.63."
       ],
       [
         "Peque\u00f1as EE.UU.",
         "cartera",
-        "Comprado tras la ca\u00edda. Vende cuando cierre por encima de su media de 5 sesiones (253.86); ahora 250.83."
+        "Comprado tras la ca\u00edda. Vende cuando cierre por encima de su media de 5 sesiones (253.01); ahora 248.93."
+      ],
+      [
+        "Desarrollados ex-EE.UU.",
+        "cerca",
+        "Tendencia alcista, pero RSI(2) 24: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
       ],
       [
         "Nasdaq 100",
         "no",
         "Por debajo de su media de 200 sesiones (tendencia bajista): no compra ca\u00eddas aqu\u00ed."
-      ],
-      [
-        "Desarrollados ex-EE.UU.",
-        "no",
-        "Tendencia alcista, pero RSI(2) 60: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
       ],
       [
         "Emergentes",
@@ -57,7 +57,7 @@
       [
         "Bonos EE.UU. 20+",
         "no",
-        "Tendencia alcista, pero RSI(2) 86: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
+        "Tendencia alcista, pero RSI(2) 31: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
       ],
       [
         "IBEX 35",
