@@ -1,86 +1,86 @@
 {
   "cash": 100.0,
   "positions": {},
-  "last_bar": "2026-12-07",
+  "last_bar": "2026-12-08",
   "start": "2026-11-08T12:41:06.217836+00:00",
   "prices": {
-    "BTC": 47425.84,
-    "ETH": 1430.79,
-    "BNB": 447.33,
-    "XRP": 0.7907,
-    "ADA": 0.1281,
-    "DOGE": 0.04868,
-    "LTC": 35.04,
-    "LINK": 7.289,
-    "TRX": 0.2694,
-    "XLM": 0.1214,
-    "BCH": 187.3,
-    "DOT": 0.526
+    "BTC": 47398.78,
+    "ETH": 1431.57,
+    "BNB": 446.86,
+    "XRP": 0.7898,
+    "ADA": 0.1276,
+    "DOGE": 0.04855,
+    "LTC": 34.93,
+    "LINK": 7.271,
+    "TRX": 0.2695,
+    "XLM": 0.1216,
+    "BCH": 187.4,
+    "DOT": 0.525
   },
-  "actualizado": "2026-12-08T23:07:46+00:00",
+  "actualizado": "2026-12-09T00:07:37+00:00",
   "analisis": {
-    "fecha": "2026-12-08T23:07:46+00:00",
-    "resumen": "1 de 12 en tendencia alcista. Compra solo si adem\u00e1s el precio rompe el m\u00e1ximo de 55 d\u00edas.",
+    "fecha": "2026-12-09T00:07:37+00:00",
+    "resumen": "0 de 12 en tendencia alcista. Compra solo si adem\u00e1s el precio rompe el m\u00e1ximo de 55 d\u00edas.",
     "filas": [
       [
         "BTC",
         "no",
-        "Tendencia bajista (media 50 68531.8 por debajo de la media 200 70612.4): no compra aunque rompa m\u00e1ximos."
+        "Tendencia bajista (media 50 67839.6 por debajo de la media 200 70471.4): no compra aunque rompa m\u00e1ximos."
       ],
       [
         "ETH",
         "no",
-        "Tendencia bajista (media 50 1972.38 por debajo de la media 200 2076.18): no compra aunque rompa m\u00e1ximos."
+        "Tendencia bajista (media 50 1952.8 por debajo de la media 200 2073): no compra aunque rompa m\u00e1ximos."
       ],
       [
         "BNB",
         "no",
-        "Tendencia bajista (media 50 629.527 por debajo de la media 200 646.565): no compra aunque rompa m\u00e1ximos."
+        "Tendencia bajista (media 50 623.815 por debajo de la media 200 645.545): no compra aunque rompa m\u00e1ximos."
       ],
       [
         "XRP",
         "no",
-        "Tendencia bajista (media 50 1.07454 por debajo de la media 200 1.19977): no compra aunque rompa m\u00e1ximos."
+        "Tendencia bajista (media 50 1.06425 por debajo de la media 200 1.19704): no compra aunque rompa m\u00e1ximos."
       ],
       [
         "ADA",
         "no",
-        "Tendencia bajista (media 50 0.17032 por debajo de la media 200 0.19135): no compra aunque rompa m\u00e1ximos."
+        "Tendencia bajista (media 50 0.168512 por debajo de la media 200 0.190777): no compra aunque rompa m\u00e1ximos."
       ],
       [
         "DOGE",
         "no",
-        "Tendencia bajista (media 50 0.065564 por debajo de la media 200 0.0783439): no compra aunque rompa m\u00e1ximos."
+        "Tendencia bajista (media 50 0.0649402 por debajo de la media 200 0.078075): no compra aunque rompa m\u00e1ximos."
       ],
       [
         "LTC",
         "no",
-        "Tendencia bajista (media 50 48.481 por debajo de la media 200 50.1806): no compra aunque rompa m\u00e1ximos."
+        "Tendencia bajista (media 50 47.9858 por debajo de la media 200 50.0922): no compra aunque rompa m\u00e1ximos."
       ],
       [
         "LINK",
         "no",
-        "Tendencia alcista (media 50 > media 200), pero el precio 7.421 a\u00fan no supera el m\u00e1ximo de 55 d\u00edas (12.884): le falta un 73.6 %."
+        "Tendencia bajista (media 50 9.927 por debajo de la media 200 9.97492): no compra aunque rompa m\u00e1ximos."
       ],
       [
         "TRX",
         "no",
-        "Tendencia bajista (media 50 0.310204 por debajo de la media 200 0.327136): no compra aunque rompa m\u00e1ximos."
+        "Tendencia bajista (media 50 0.308948 por debajo de la media 200 0.326672): no compra aunque rompa m\u00e1ximos."
       ],
       [
         "XLM",
         "no",
-        "Tendencia bajista (media 50 0.145806 por debajo de la media 200 0.178618): no compra aunque rompa m\u00e1ximos."
+        "Tendencia bajista (media 50 0.14468 por debajo de la media 200 0.178507): no compra aunque rompa m\u00e1ximos."
       ],
       [
         "BCH",
         "no",
-        "Tendencia bajista (media 50 236.032 por debajo de la media 200 244.187): no compra aunque rompa m\u00e1ximos."
+        "Tendencia bajista (media 50 234.166 por debajo de la media 200 243.321): no compra aunque rompa m\u00e1ximos."
       ],
       [
         "DOT",
         "no",
-        "Tendencia bajista (media 50 0.81558 por debajo de la media 200 0.933135): no compra aunque rompa m\u00e1ximos."
+        "Tendencia bajista (media 50 0.80302 por debajo de la media 200 0.92947): no compra aunque rompa m\u00e1ximos."
       ]
     ]
   }
