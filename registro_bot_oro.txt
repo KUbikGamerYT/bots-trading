@@ -1,6 +1,3 @@
-Capital simulado (oro): 100.22 €  | oro ahora 3810.40 $
---- 07/12/2026 16:08
-No hay velas de 4h nuevas. Nada que hacer.
 Capital simulado (oro): 100.22 €  | oro ahora 3810.50 $
 --- 07/12/2026 16:23
 No hay velas de 4h nuevas. Nada que hacer.
@@ -598,3 +595,6 @@ Capital simulado (oro): 100.24 €  | oro ahora 3704.80 $
 --- 11/12/2026 00:07
 No hay velas de 4h nuevas. Nada que hacer.
 Capital simulado (oro): 100.24 €  | oro ahora 3705.40 $
+--- 11/12/2026 01:07
+Vela 4h de 2026-12-10 20:00 UTC: cierre 3685.80
+Capital simulado (oro): 100.39 €  | oro ahora 3685.80 $
