@@ -1,9 +1,3 @@
-Capital simulado (rebotes): 98.90 €
-  S&P 500                valor 33.09 €  (+0.3 %)
-  Pequeñas EE.UU.        valor 32.82 €  (-0.5 %)
---- 09/12/2026 15:23
-La sesión del 2026-12-08 ya está procesada. Nada que hacer.
-Capital simulado (rebotes): 98.91 €
   S&P 500                valor 33.09 €  (+0.3 %)
   Pequeñas EE.UU.        valor 32.83 €  (-0.5 %)
 --- 09/12/2026 15:38
@@ -593,6 +587,12 @@ Capital simulado (rebotes): 97.29 €
   Pequeñas EE.UU.        valor 32.21 €  (-2.4 %)
   Desarrollados ex-EE.UU. valor 32.42 €  (-0.6 %)
 --- 11/12/2026 12:53
+La sesión del 2026-12-10 ya está procesada. Nada que hacer.
+Capital simulado (rebotes): 97.28 €
+  S&P 500                valor 32.29 €  (-2.1 %)
+  Pequeñas EE.UU.        valor 32.21 €  (-2.4 %)
+  Desarrollados ex-EE.UU. valor 32.42 €  (-0.7 %)
+--- 11/12/2026 13:08
 La sesión del 2026-12-10 ya está procesada. Nada que hacer.
 Capital simulado (rebotes): 97.28 €
   S&P 500                valor 32.29 €  (-2.1 %)
