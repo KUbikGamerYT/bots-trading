@@ -1,6 +1,4 @@
 Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,800.49 $, intento 1
---- 05/12/2026 15:07
-Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,800.49 $, intento 1
 --- 05/12/2026 16:07
 Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,800.49 $, intento 1
 --- 05/12/2026 17:07
@@ -597,4 +595,6 @@ Procesando cierre del 2026-12-10 (fase 1)
   VENTA  Euro Stoxx 50  a 6120.96  resultado -5.67 $
 Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,773.70 $, intento 1
 --- 11/12/2026 04:09
+Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,773.70 $, intento 1
+--- 11/12/2026 05:07
 Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,773.70 $, intento 1
