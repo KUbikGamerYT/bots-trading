@@ -598,3 +598,7 @@ Capital simulado (agente IA): 100.94 €
 --- 12/12/2026 23:08
 Capital simulado (agente IA): 100.94 €
   Oro      valor 34.10 €  (+2.0 %)
+--- 12/12/2026 23:36 DECISIÓN DIARIA
+La IA ya analizó el último cierre de los 3 activos. Nada que hacer.
+Capital simulado (agente IA): 100.94 €
+  Oro      valor 34.10 €  (+2.0 %)

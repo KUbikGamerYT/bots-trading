@@ -1,9 +1,70 @@
 {
-  "cash": 100.0,
-  "positions": {},
+  "cash": 60.0,
+  "positions": {
+    "AAPL": {
+      "units": 0.06343106164233492,
+      "entry": 315.3029364820165,
+      "time": "2026-12-11",
+      "stop": 0
+    },
+    "MSFT": {
+      "units": 0.04883027996454369,
+      "entry": 409.581923644965,
+      "time": "2026-12-11",
+      "stop": 0
+    }
+  },
   "last_bar": "2026-12-12",
-  "ultima_decision": null,
+  "ultima_decision": "2026-12-12T22:46:19+00:00",
   "start": "2026-12-12T13:08:10.337014+00:00",
-  "prices": {},
-  "actualizado": "2026-12-12T22:08:13+00:00"
+  "prices": {
+    "AAPL": 314.6735893034097,
+    "MSFT": 408.76439485525447
+  },
+  "actualizado": "2026-12-12T22:46:19+00:00",
+  "analisis": {
+    "resumen": "\u00daltimo an\u00e1lisis del equipo de IAs para cada empresa (se renueva cada d\u00eda de bolsa).",
+    "filas": [
+      [
+        "Apple",
+        "si",
+        "Nota de la IA: Overweight (compra / mantiene su parte). An\u00e1lisis del 2026-12-11:\n\n**Rating**: Overweight\n\n**Executive Summary**: Inicie una acumulaci\u00f3n progresiva y cauta de AAPL utilizando el 50% de la asignaci\u00f3n est\u00e1ndar para mitigar el riesgo del impulso bajista a corto plazo. Establezca un stop loss estricto en 320.00 para proteger el capital frente a una mayor volatilidad y fije objetivos de beneficios en el mediano plazo.\n\n**Investment Thesis**: La recomendaci\u00f3n se basa en la combinaci\u00f3n de un s\u00f3lido soporte estructural a largo plazo en la media m\u00f3vil de 200 periodos (308.55) y la transici\u00f3n estrat\u00e9gica hacia chips propios, frente a la presi\u00f3n t\u00e9cnica a corto plazo evidenciada por la perforaci\u00f3n de la media de 50 sesiones (345.82) y la banda inferior de Bollinger (340.35). Aunque el MACD negativo (-0.23) y el VWMA (349.88) reflejan una presi\u00f3n vendedora real, el RSI en 40.65 indica una zona de sobreventa moderada que justifica una entrada fraccionada. Lo que cambiar\u00eda esta tesis ser\u00eda una ruptura confirmada por debajo del soporte estructural de los 308.55 o un deterioro fundamental imprevisto en los m\u00e1rgenes de la compa\u00f1\u00eda.\n\n**Price Target**: 375.0\n\n**Time Horizon**: 3-6 semanas"
+      ],
+      [
+        "Microsoft",
+        "si",
+        "Nota de la IA: Overweight (compra / mantiene su parte). An\u00e1lisis del 2026-12-11:\n\n**Rating**: Overweight\n\n**Executive Summary**: Inicie una acumulaci\u00f3n escalonada de MSFT con una asignaci\u00f3n inicial reducida al 50% de una posici\u00f3n est\u00e1ndar cerca de la zona de soporte actual en 435.54. Establezca un stop-loss estricto por debajo de 430.00 y planifique completar la posici\u00f3n \u00fanicamente cuando el precio recupere de forma consistente la EMA de 10 periodos en 462.20, con un horizonte temporal de 3-6 meses.\n\n**Investment Thesis**: La tesis alcista se fundamenta en el dominio estructural a largo plazo de Microsoft Corporation en inteligencia artificial y en su ecosistema en la nube, respaldada por indicadores t\u00e9cnicos de sobreventa extrema como el RSI en 31.88 y la proximidad a la banda inferior de Bollinger en 435.54. Aunque el analista conservador advierte justificadamente sobre la presi\u00f3n a corto plazo tras perforar la media m\u00f3vil de 200 periodos, el MACD negativo y la alta volatilidad medida por un ATR de 15.93, la postura constructiva prevalece al interpretar dicha debilidad t\u00e9cnica como una oportunidad de acumulaci\u00f3n gradual y gesti\u00f3n prudente del riesgo. La tesis cambiar\u00eda radicalmente si se rompe el soporte clave de 430.00, lo que invalidar\u00eda el rebote y requerir\u00eda la salida inmediata de la posici\u00f3n.\n\n**Price Target**: not provided\n\n**Time Horizon**: 3-6 months"
+      ],
+      [
+        "Nvidia",
+        "cerca",
+        "Nota de la IA: Hold (no toca nada). An\u00e1lisis del 2026-12-11:\n\n**Rating**: Hold\n\n**Executive Summary**: Mantener la asignacion actual de NVDA sin incrementar ni reducir la exposicion. Instruir al trader para vigilar la zona psicologica de los 100 USD y esperar una confirmacion tecnica de cambio de tendencia antes de comprometer nuevo capital. Horizon temporal de 3-6 meses.\n\n**Investment Thesis**: El analisis detallado muestra un conflicto persistente entre la sobreventa tecnica a corto plazo (RSI en 32.64 y proximidad a la banda inferior de Bollinger en 120.89 USD) y la severa estructura bajista de medio y largo plazo (cotizacion en 127.53 USD muy por debajo de la SMA de 50 dias en 184.58 USD y de la SMA de 200 dias en 199.70 USD, junto a un MACD profundamente negativo en -15.08). Aunque el analista agresivo argumenta que la volatilidad y el ATR de 10.07 ofrecen una oportunidad de rebote explosivo, los argumentos del analista conservador y neutral predominan al demostrar que comprar ahora equivale a intentar atrapar un cuchillo cayendo sin confirmacion estructural de suelo. La balanza permanece equilibrada entre el valor a largo plazo del sector de IA y el riesgo tecnico actual, justificando una postura neutral de espera hasta que surjan divergencias alcistas o patrones de reversion claros.\n\n**Price Target**: not provided\n\n**Time Horizon**: 3-6 months"
+      ],
+      [
+        "Amazon",
+        "cerca",
+        "Nota de la IA: Hold (no toca nada). An\u00e1lisis del 2026-12-11:\n\n**Rating**: Hold\n\n**Executive Summary**: Mantener la posici\u00f3n actual en AMZN sin realizar nuevas compras ni ventas, operando de forma estrictamente neutral. Se recomienda conservar el stop loss en 235.0 para proteger el capital frente a la consolidaci\u00f3n t\u00e9cnica y la incertidumbre a corto plazo. El horizonte temporal sugerido es de mediano plazo para evaluar la ruptura de los rangos definidos.\n\n**Investment Thesis**: La decisi\u00f3n de mantener se sustenta en el equilibrio de fuerzas reflejado en el debate t\u00e9cnico de AMZN. Por un lado, los analistas conservadores y neutrales advierten con raz\u00f3n que el precio cotiza por debajo de la media de 50 sesiones (256.49) y de la EMA de 10 (255.39), con un RSI en 46.68 y presiones regulatorias y de costos de hardware que limitan el impulso. Por otro lado, los argumentos alcistas identifican un soporte macroestructural s\u00f3lido en la media de 200 sesiones (248.63) y la banda inferior de Bollinger (245.15), respaldado por un MACD cuyo impulso bajista se est\u00e1 contrayendo y un ATR moderado de 8.68. Dado que la balanza entre los soportes estructurales de largo plazo y la debilidad del momento actual est\u00e1 equilibrada, la postura de retenci\u00f3n es la m\u00e1s adecuada hasta observar una ruptura clara de los rangos t\u00e9cnicos.\n\n**Price Target**: 268.04\n\n**Time Horizon**: 3-6 meses"
+      ],
+      [
+        "Google",
+        "no",
+        "Nota de la IA: Underweight (vende / no compra). An\u00e1lisis del 2026-12-11:\n\n**Rating**: Underweight\n\n**Executive Summary**: Reducir la exposici\u00f3n en GOOGL mediante una disminuci\u00f3n gradual del 50% de la asignaci\u00f3n est\u00e1ndar actual. Evitar nuevas compras hasta superar con claridad la resistencia de la media de 50 periodos en 304.85.\n\n**Investment Thesis**: El caso bajista y neutral resulta mucho m\u00e1s s\u00f3lido bas\u00e1ndose en la estricta alineaci\u00f3n t\u00e9cnica bajista (Precio < 10 EMA < 50 SMA < 200 SMA), un MACD profundamente negativo en -6.20 y un RSI en 37.18 que no representa una capitulaci\u00f3n total. Aunque el analista agresivo defiende la innovaci\u00f3n en IA y Google Cloud, ignorar la actual estructura t\u00e9cnica y la presi\u00f3n sobre los m\u00e1rgenes expone la cartera a un riesgo innecesario. Se mantendr\u00e1 esta postura de reducci\u00f3n de riesgo hasta que se invalide la tendencia bajista actual.\n\n**Price Target**: not provided\n\n**Time Horizon**: 3-6 months"
+      ]
+    ],
+    "fecha": "2026-12-12T22:46:19+00:00"
+  },
+  "decididos": {
+    "AAPL": "2026-12-12T22:38:26+00:00",
+    "MSFT": "2026-12-12T22:40:30+00:00",
+    "NVDA": "2026-12-12T22:42:20+00:00",
+    "AMZN": "2026-12-12T22:44:40+00:00",
+    "GOOGL": "2026-12-12T22:46:19+00:00"
+  },
+  "decidido_cierre": {
+    "AAPL": "2026-12-11",
+    "MSFT": "2026-12-11",
+    "NVDA": "2026-12-11",
+    "AMZN": "2026-12-11",
+    "GOOGL": "2026-12-11"
+  }
 }
