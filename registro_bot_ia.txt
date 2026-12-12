@@ -598,3 +598,28 @@ Capital simulado (agente IA): 100.94 €
 Crumb fetch rate-limited (HTTP 429), continuing without crumb
 Capital simulado (agente IA): 100.94 €
   Oro      valor 34.10 €  (+2.0 %)
+--- 12/12/2026 13:13 DECISIÓN DIARIA
+Reddit RSS fetch failed for r/Bitcoin+CryptoCurrency+CryptoMarkets · BTC: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · SPY: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · GLD: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Decisión diaria: Bitcoin (cierre del 2026-12-11), S&P 500 (cierre del 2026-12-11), Oro (cierre del 2026-12-11)
+  Bitcoin  nota de la IA: Underweight
+           **Rating**: Underweight **Executive Summary**: Reducir la asignación actual de BTC-USD recortando un tercio de la posición para mitigar el riesgo de ventas forzadas en cascada. Mantener los dos tercios restantes bajo una supervisión estricta utilizan
+  S&P 500  nota de la IA: Hold
+           **Rating**: Hold **Executive Summary**: Mantener la asignación actual en SPY sin realizar nuevas compras ni ventas precipitadas. Se recomienda instruir al trader para que observe de cerca la zona crítica de soporte en la banda inferior de Bollinger (
+  Oro      nota de la IA: Hold
+           **Rating**: Hold **Executive Summary**: Mantener la exposición actual en GLD sin realizar nuevas compras ni ventas. Monitorear el soporte crítico en la zona de 337-340 y esperar una ruptura confirmada por encima de la media móvil de 50 periodos (359.
+Capital simulado (agente IA): 100.94 €
+  Oro      valor 34.10 €  (+2.0 %)
