@@ -20,3 +20,6 @@ Capital simulado (agente IA acciones): 100.00 €
 Capital simulado (agente IA acciones): 100.00 €
 --- 12/12/2026 22:08
 Capital simulado (agente IA acciones): 100.00 €
+--- 12/12/2026 22:09
+Crumb fetch rate-limited (HTTP 429), continuing without crumb
+Capital simulado (agente IA acciones): 100.00 €
