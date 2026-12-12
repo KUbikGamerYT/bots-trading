@@ -23,33 +23,33 @@
   "last_bar": "2026-12-11",
   "start": "2026-11-12T19:38:36.588794+00:00",
   "prices": {
-    "SPY": 653.6922311081337,
-    "IWM": 245.42961221669927,
-    "EFA": 91.5262043555809
+    "SPY": 655.3554787702926,
+    "IWM": 244.61191164067688,
+    "EFA": 91.47045462148255
   },
-  "actualizado": "2026-12-12T02:08:08+00:00",
+  "actualizado": "2026-12-12T03:08:13+00:00",
   "analisis": {
-    "fecha": "2026-12-12T02:08:08+00:00",
+    "fecha": "2026-12-12T03:08:13+00:00",
     "filas": [
+      [
+        "IBEX 35",
+        "si",
+        "RSI(2) 6 < 10 en tendencia alcista: ca\u00edda fuerte, se\u00f1al de compra."
+      ],
       [
         "S&P 500",
         "cartera",
-        "Comprado tras la ca\u00edda. Vende cuando cierre por encima de su media de 5 sesiones (659.85); ahora 653.69."
+        "Comprado tras la ca\u00edda. Vende cuando cierre por encima de su media de 5 sesiones (660.18); ahora 655.36."
       ],
       [
         "Peque\u00f1as EE.UU.",
         "cartera",
-        "Comprado tras la ca\u00edda. Vende cuando cierre por encima de su media de 5 sesiones (247.66); ahora 245.43."
+        "Comprado tras la ca\u00edda. Vende cuando cierre por encima de su media de 5 sesiones (247.50); ahora 244.61."
       ],
       [
         "Desarrollados ex-EE.UU.",
         "cartera",
-        "Comprado tras la ca\u00edda. Vende cuando cierre por encima de su media de 5 sesiones (92.57); ahora 91.53."
-      ],
-      [
-        "IBEX 35",
-        "cerca",
-        "Tendencia alcista, pero RSI(2) 14: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
+        "Comprado tras la ca\u00edda. Vende cuando cierre por encima de su media de 5 sesiones (92.56); ahora 91.47."
       ],
       [
         "Nasdaq 100",
@@ -69,7 +69,7 @@
       [
         "Bonos EE.UU. 20+",
         "no",
-        "Tendencia alcista, pero RSI(2) 94: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
+        "Tendencia alcista, pero RSI(2) 95: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
       ],
       [
         "Euro Stoxx 50",
