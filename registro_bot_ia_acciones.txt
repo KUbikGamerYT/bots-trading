@@ -2,3 +2,5 @@
 Capital simulado (agente IA acciones): 100.00 €
 --- 12/12/2026 15:08
 Capital simulado (agente IA acciones): 100.00 €
+--- 12/12/2026 15:43
+Capital simulado (agente IA acciones): 100.00 €
