@@ -6,12 +6,13 @@ Usa el proyecto TradingAgents (github.com/TauricResearch/TradingAgents): un equi
 equipo de riesgo) que da una nota por activo: Buy, Overweight, Hold, Underweight o Sell.
 
 Reglas del bot:
-  - 8 activos, pasados a euros: Bitcoin (BTC-USD), S&P 500 (SPY), oro (GLD) y 5 empresas grandes
-    de EE. UU.: Apple (AAPL), Microsoft (MSFT), Nvidia (NVDA), Amazon (AMZN) y Google (GOOGL).
+  - 3 activos: Bitcoin (BTC-USD), S&P 500 (SPY) y oro (GLD), pasados a euros.
+    (Las empresas Apple, Microsoft, Nvidia, Amazon y Google van en otro bot aparte con sus
+    propios 100 €: paper_bot_ia_acciones.py, que reutiliza este archivo.)
   - Cada día la IA analiza cada activo con la información hasta su último cierre diario:
-    Bitcoin todos los días (también fines de semana) y el resto cada día de bolsa.
-    Cada cierre se analiza una sola vez (unas 190 llamadas a Gemini los días de bolsa, de 500 gratis).
-  - Buy u Overweight -> comprar 1/8 del capital en ese activo (lo comprado antes con 1/3 se respeta).
+    Bitcoin todos los días (también fines de semana) y S&P 500 y oro cada día de bolsa.
+    Cada cierre se analiza una sola vez (unas 70 llamadas a Gemini al día de 500 gratis).
+  - Buy u Overweight -> tener 1/3 del capital en ese activo.
     Underweight o Sell -> vender.
     Hold -> no tocar.  Si la IA falla (cuota gratis agotada), se reintenta al día siguiente.
   - Coste simulado 0,1 % por lado.
@@ -37,7 +38,10 @@ COST = 0.001
 NOMBRE = {"BTC-USD": "Bitcoin", "SPY": "S&P 500", "GLD": "Oro", "AAPL": "Apple", "MSFT": "Microsoft",
           "NVDA": "Nvidia", "AMZN": "Amazon", "GOOGL": "Google"}
 TIPO = {s: ("crypto" if s == "BTC-USD" else "stock") for s in NOMBRE}
-TICKERS = list(NOMBRE)
+TICKERS = ["BTC-USD", "SPY", "GLD"]
+ETIQUETA = "agente IA"
+RESUMEN = ("Último análisis del equipo de IAs para cada activo (se renueva cada día: Bitcoin a diario, "
+           "S&P 500 y oro cada día de bolsa).")
 COMPRAR, VENDER = {"Buy", "Overweight"}, {"Underweight", "Sell"}
 MADRID = ZoneInfo("Europe/Madrid")
 
@@ -45,7 +49,7 @@ MADRID = ZoneInfo("Europe/Madrid")
 def precios():
     """Últimos precios en euros y, por activo, la fecha de su último cierre diario ya terminado."""
     import yfinance as yf
-    d = yf.download(TICKERS + ["EURUSD=X"], period="1mo", interval="1d", auto_adjust=True,
+    d = yf.download(list(dict.fromkeys(TICKERS + ["SPY", "EURUSD=X"])), period="1mo", interval="1d", auto_adjust=True,
                     progress=False, threads=False)
     c = d["Close"].dropna(how="all").ffill()
     eur = c[TICKERS].div(c["EURUSD=X"], axis=0)
@@ -92,7 +96,7 @@ def preguntar_ia(ticker, fecha):
     return nota, texto
 
 
-ACCION = {"Buy": "compra / mantiene 1/8", "Overweight": "compra / mantiene 1/8", "Hold": "no toca nada",
+ACCION = {"Buy": "compra / mantiene su parte", "Overweight": "compra / mantiene su parte", "Hold": "no toca nada",
           "Underweight": "vende / no compra", "Sell": "vende / no compra"}
 
 
@@ -107,7 +111,7 @@ def guardar_analisis(st, s, nota, texto, fecha):
     filas.append([NOMBRE[s], estado, f"Nota de la IA: {nota} ({acc}). Análisis del {fecha}:\n\n{texto[:2500]}"])
     filas.sort(key=lambda f: [NOMBRE[x] for x in TICKERS].index(f[0]))
     a.update(filas=filas, fecha=datetime.now(timezone.utc).isoformat(timespec="seconds"),
-             resumen="Último análisis del equipo de IAs para cada activo (se renueva cada día: Bitcoin a diario, S&P 500, oro y las 5 empresas cada día de bolsa).")
+             resumen=RESUMEN)
 
 
 def pendientes(st, fechas, forzar=False):
@@ -199,7 +203,7 @@ def main():
     st["actualizado"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
     with open(STATE, "w") as f:
         json.dump(st, f, indent=2, default=str)
-    print(f"Capital simulado (agente IA): {eq:.2f} €")
+    print(f"Capital simulado ({ETIQUETA}): {eq:.2f} €")
     for s, p in st["positions"].items():
         pr = st["prices"][s]
         print(f"  {NOMBRE[s]:<8} valor {p['units'] * pr:.2f} €  ({(pr / p['entry'] - 1) * 100:+.1f} %)")

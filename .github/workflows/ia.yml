@@ -44,6 +44,13 @@ jobs:
           { echo "--- $(date '+%d/%m/%Y %H:%M') DECISIÓN DIARIA"; python paper_bot_ia.py --decidir $FORZAR; } >> registro_bot_ia.txt 2>&1 || echo "El agente IA falló (ver registro_bot_ia.txt)"
           tail -n 30 registro_bot_ia.txt
 
+      - name: Decisión de la IA (bot de acciones)
+        run: |
+          FORZAR=""; [ "${{ inputs.forzar }}" = "true" ] && FORZAR="--forzar"
+          sleep 60   # respiro para el límite gratis por minuto de Gemini
+          { echo "--- $(date '+%d/%m/%Y %H:%M') DECISIÓN DIARIA"; python paper_bot_ia_acciones.py --decidir $FORZAR; } >> registro_bot_ia_acciones.txt 2>&1 || echo "El agente IA de acciones falló (ver registro_bot_ia_acciones.txt)"
+          tail -n 30 registro_bot_ia_acciones.txt
+
       - name: Guardar resultados
         run: |
           git config user.name "bot-trading"
