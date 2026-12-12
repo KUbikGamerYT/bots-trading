@@ -6,11 +6,13 @@ Usa el proyecto TradingAgents (github.com/TauricResearch/TradingAgents): un equi
 equipo de riesgo) que da una nota por activo: Buy, Overweight, Hold, Underweight o Sell.
 
 Reglas del bot:
-  - 3 activos: Bitcoin (BTC-USD), S&P 500 (SPY) y oro (GLD), pasados a euros.
+  - 8 activos, pasados a euros: Bitcoin (BTC-USD), S&P 500 (SPY), oro (GLD) y 5 empresas grandes
+    de EE. UU.: Apple (AAPL), Microsoft (MSFT), Nvidia (NVDA), Amazon (AMZN) y Google (GOOGL).
   - Cada día la IA analiza cada activo con la información hasta su último cierre diario:
-    Bitcoin todos los días (también fines de semana) y S&P 500 y oro cada día de bolsa.
-    Cada cierre se analiza una sola vez (unas 70 llamadas a Gemini al día de 500 gratis).
-  - Buy u Overweight -> tener 1/3 del capital en ese activo.  Underweight o Sell -> vender.
+    Bitcoin todos los días (también fines de semana) y el resto cada día de bolsa.
+    Cada cierre se analiza una sola vez (unas 190 llamadas a Gemini los días de bolsa, de 500 gratis).
+  - Buy u Overweight -> comprar 1/8 del capital en ese activo (lo comprado antes con 1/3 se respeta).
+    Underweight o Sell -> vender.
     Hold -> no tocar.  Si la IA falla (cuota gratis agotada), se reintenta al día siguiente.
   - Coste simulado 0,1 % por lado.
   - Cada hora solo se valora la cartera con los precios actuales (no gasta IA).
@@ -32,8 +34,9 @@ TRADES = os.path.join(HERE, "operaciones_ia.csv")
 EQUITY = os.path.join(HERE, "capital_ia.csv")
 DECISIONES = os.path.join(HERE, "decisiones_ia.csv")
 COST = 0.001
-NOMBRE = {"BTC-USD": "Bitcoin", "SPY": "S&P 500", "GLD": "Oro"}
-TIPO = {"BTC-USD": "crypto", "SPY": "stock", "GLD": "stock"}
+NOMBRE = {"BTC-USD": "Bitcoin", "SPY": "S&P 500", "GLD": "Oro", "AAPL": "Apple", "MSFT": "Microsoft",
+          "NVDA": "Nvidia", "AMZN": "Amazon", "GOOGL": "Google"}
+TIPO = {s: ("crypto" if s == "BTC-USD" else "stock") for s in NOMBRE}
 TICKERS = list(NOMBRE)
 COMPRAR, VENDER = {"Buy", "Overweight"}, {"Underweight", "Sell"}
 MADRID = ZoneInfo("Europe/Madrid")
@@ -89,7 +92,7 @@ def preguntar_ia(ticker, fecha):
     return nota, texto
 
 
-ACCION = {"Buy": "compra / mantiene 1/3", "Overweight": "compra / mantiene 1/3", "Hold": "no toca nada",
+ACCION = {"Buy": "compra / mantiene 1/8", "Overweight": "compra / mantiene 1/8", "Hold": "no toca nada",
           "Underweight": "vende / no compra", "Sell": "vende / no compra"}
 
 
@@ -104,7 +107,7 @@ def guardar_analisis(st, s, nota, texto, fecha):
     filas.append([NOMBRE[s], estado, f"Nota de la IA: {nota} ({acc}). Análisis del {fecha}:\n\n{texto[:2500]}"])
     filas.sort(key=lambda f: [NOMBRE[x] for x in TICKERS].index(f[0]))
     a.update(filas=filas, fecha=datetime.now(timezone.utc).isoformat(timespec="seconds"),
-             resumen="Último análisis del equipo de IAs para cada activo (se renueva cada día: Bitcoin a diario, S&P 500 y oro cada día de bolsa).")
+             resumen="Último análisis del equipo de IAs para cada activo (se renueva cada día: Bitcoin a diario, S&P 500, oro y las 5 empresas cada día de bolsa).")
 
 
 def pendientes(st, fechas, forzar=False):
@@ -129,7 +132,7 @@ def decidir(st, px, fechas, activos, log=print):
                 if intento == 1:
                     log(f"  {NOMBRE[s]:<8} fallo de la IA, reintento en 2 min: {resumen[:120]}")
                     time.sleep(120)
-        log(f"  {NOMBRE[s]:<8} nota de la IA: {nota}")
+        log(f"  {NOMBRE[s]:<9} nota de la IA: {nota}")
         if resumen:
             log(f"           {' '.join(resumen.split())[:250]}")
         append_csv(DECISIONES, dict(fecha=fecha, simbolo=s, nota=nota, resumen=" ".join(resumen.split())[:400]))
@@ -180,7 +183,7 @@ def main():
         else:
             activos = pendientes(st, fechas, a.forzar)
             if not activos:
-                print("La IA ya analizó el último cierre de los 3 activos. Nada que hacer.")
+                print(f"La IA ya analizó el último cierre de los {len(TICKERS)} activos. Nada que hacer.")
             else:
                 print("Decisión diaria: " + ", ".join(f"{NOMBRE[x]} (cierre del {fechas[x]})" for x in activos))
                 decidir(st, px, fechas, activos)
