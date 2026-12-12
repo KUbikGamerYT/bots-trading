@@ -60,7 +60,7 @@ jobs:
         run: |
           { echo "--- $(date '+%d/%m/%Y %H:%M')"; python paper_bot_rebotes.py; } >> registro_bot_rebotes.txt 2>&1 || echo "El bot de rebotes falló (ver registro_bot_rebotes.txt)"
 
-      - name: Agente IA (solo valorar; la IA decide los lunes en ia.yml)
+      - name: Agente IA (solo valorar; la IA decide cada día en ia.yml)
         run: |
           { echo "--- $(date '+%d/%m/%Y %H:%M')"; python paper_bot_ia.py; } >> registro_bot_ia.txt 2>&1 || echo "El agente IA falló (ver registro_bot_ia.txt)"
 

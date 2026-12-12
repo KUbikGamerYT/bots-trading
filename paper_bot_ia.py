@@ -7,7 +7,9 @@ equipo de riesgo) que da una nota por activo: Buy, Overweight, Hold, Underweight
 
 Reglas del bot:
   - 3 activos: Bitcoin (BTC-USD), S&P 500 (SPY) y oro (GLD), pasados a euros.
-  - Una vez por semana la IA analiza cada uno con la información hasta el cierre anterior.
+  - Cada día la IA analiza cada activo con la información hasta su último cierre diario:
+    Bitcoin todos los días (también fines de semana) y S&P 500 y oro cada día de bolsa.
+    Cada cierre se analiza una sola vez (unas 70 llamadas a Gemini al día de 500 gratis).
   - Buy u Overweight -> tener 1/3 del capital en ese activo.  Underweight o Sell -> vender.
     Hold -> no tocar.  Si la IA falla (cuota gratis agotada), se reintenta al día siguiente.
   - Coste simulado 0,1 % por lado.
@@ -17,9 +19,9 @@ SIN BACKTEST: la IA "recuerda" el pasado, así que solo vale probarla de hoy en 
 Necesita la clave GOOGLE_API_KEY (Gemini). Sin clave, el modo --decidir no hace nada.
 Archivos: estado_bot_ia.json, operaciones_ia.csv, capital_ia.csv, decisiones_ia.csv
 Uso:  python paper_bot_ia.py             (valorar)
-      python paper_bot_ia.py --decidir   (decisión semanal con IA; --forzar para repetir en la semana)
+      python paper_bot_ia.py --decidir   (decisión diaria con IA; --forzar para repetir el mismo cierre)
 """
-import argparse, json, os, sys
+import argparse, json, os, sys, time
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 import pandas as pd
@@ -38,7 +40,7 @@ MADRID = ZoneInfo("Europe/Madrid")
 
 
 def precios():
-    """Últimos precios en euros y fecha de la última sesión cerrada (de bolsa)."""
+    """Últimos precios en euros y, por activo, la fecha de su último cierre diario ya terminado."""
     import yfinance as yf
     d = yf.download(TICKERS + ["EURUSD=X"], period="1mo", interval="1d", auto_adjust=True,
                     progress=False, threads=False)
@@ -47,7 +49,10 @@ def precios():
     hoy = datetime.now(MADRID).date()
     cerradas = c["SPY"].dropna()
     cerradas = cerradas[cerradas.index.date < hoy]
-    return eur.iloc[-1], str(cerradas.index[-1].date())
+    bolsa = str(cerradas.index[-1].date())
+    ayer_utc = str(datetime.now(timezone.utc).date() - timedelta(days=1))  # la vela diaria de BTC cierra a las 0:00 UTC
+    fechas = {s: (ayer_utc if TIPO[s] == "crypto" else bolsa) for s in TICKERS}
+    return eur.iloc[-1], fechas
 
 
 def load_state(capital):
@@ -99,24 +104,31 @@ def guardar_analisis(st, s, nota, texto, fecha):
     filas.append([NOMBRE[s], estado, f"Nota de la IA: {nota} ({acc}). Análisis del {fecha}:\n\n{texto[:2500]}"])
     filas.sort(key=lambda f: [NOMBRE[x] for x in TICKERS].index(f[0]))
     a.update(filas=filas, fecha=datetime.now(timezone.utc).isoformat(timespec="seconds"),
-             resumen="Último análisis del equipo de IAs para cada activo (se renueva una vez por semana).")
+             resumen="Último análisis del equipo de IAs para cada activo (se renueva cada día: Bitcoin a diario, S&P 500 y oro cada día de bolsa).")
 
 
-def pendientes(st, forzar=False):
-    """Activos sin decisión válida en los últimos 6 días (si falló por cuota, se reintenta al día siguiente)."""
-    hace6 = datetime.now(timezone.utc) - timedelta(days=6)
-    hechos = st.get("decididos", {})
-    return [s for s in TICKERS if forzar or s not in hechos or datetime.fromisoformat(hechos[s]) < hace6]
+def pendientes(st, fechas, forzar=False):
+    """Activos con un cierre diario nuevo que la IA aún no ha analizado bien (si falla, se reintenta luego)."""
+    hechos = st.get("decidido_cierre", {})
+    return [s for s in TICKERS if forzar or hechos.get(s, "") < fechas[s]]
 
 
-def decidir(st, px, fecha, activos, log=print):
+def decidir(st, px, fechas, activos, log=print):
     pos = st["positions"]
     tot = equity(st, px)
-    for s in activos:
-        try:
-            nota, resumen = preguntar_ia(s, fecha)
-        except Exception as e:
-            nota, resumen = "ERROR", f"{type(e).__name__}: {e}"[:300]
+    for i, s in enumerate(activos):
+        fecha = fechas[s]
+        if i:
+            time.sleep(60)      # respiro para no pasar el límite gratis por minuto (15 llamadas, 250.000 tokens)
+        for intento in (1, 2):  # si Gemini está saturado (503) o al límite, espera y prueba una vez más
+            try:
+                nota, resumen = preguntar_ia(s, fecha)
+                break
+            except Exception as e:
+                nota, resumen = "ERROR", f"{type(e).__name__}: {e}"[:300]
+                if intento == 1:
+                    log(f"  {NOMBRE[s]:<8} fallo de la IA, reintento en 2 min: {resumen[:120]}")
+                    time.sleep(120)
         log(f"  {NOMBRE[s]:<8} nota de la IA: {nota}")
         if resumen:
             log(f"           {' '.join(resumen.split())[:250]}")
@@ -126,6 +138,7 @@ def decidir(st, px, fecha, activos, log=print):
             log("           (se reintentará en la próxima ejecución diaria)")
             continue
         st.setdefault("decididos", {})[s] = datetime.now(timezone.utc).isoformat(timespec="seconds")
+        st.setdefault("decidido_cierre", {})[s] = fecha
         precio = float(px[s])
         if nota in VENDER and s in pos:
             p = pos.pop(s)
@@ -156,7 +169,7 @@ def main():
             if os.path.exists(f):
                 os.remove(f)
     try:
-        px, fecha = precios()
+        px, fechas = precios()
     except Exception as e:
         sys.exit(f"Error al descargar precios: {e}")
     st = load_state(a.capital)
@@ -165,12 +178,12 @@ def main():
         if not os.environ.get("GOOGLE_API_KEY"):
             print("Falta la clave GOOGLE_API_KEY (secret de GitHub). No se consulta a la IA.")
         else:
-            activos = pendientes(st, a.forzar)
+            activos = pendientes(st, fechas, a.forzar)
             if not activos:
-                print("Los 3 activos ya tienen decisión esta semana. Nada que hacer.")
+                print("La IA ya analizó el último cierre de los 3 activos. Nada que hacer.")
             else:
-                print(f"Decisión semanal con datos hasta el {fecha}: {', '.join(NOMBRE[x] for x in activos)}")
-                decidir(st, px, fecha, activos)
+                print("Decisión diaria: " + ", ".join(f"{NOMBRE[x]} (cierre del {fechas[x]})" for x in activos))
+                decidir(st, px, fechas, activos)
                 st["ultima_decision"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
 
     hoy = str(datetime.now(MADRID).date())

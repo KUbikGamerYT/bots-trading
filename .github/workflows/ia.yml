@@ -1,12 +1,13 @@
-name: Agente IA (decisión semanal)
+name: Agente IA (decisión diaria)
 
 on:
   schedule:
-    - cron: "30 6 * * *"     # cada día 6:30 UTC; solo pregunta por los activos sin decisión en la semana
+    - cron: "30 6 * * *"     # cada día; solo pregunta por los activos con un cierre diario nuevo sin analizar
+    - cron: "30 15 * * *"    # repesca: si la de la mañana falló (Gemini saturado) o GitHub la retrasó; si ya está hecho no gasta nada
   workflow_dispatch:         # botón "Run workflow" para lanzarlo a mano
     inputs:
       forzar:
-        description: "Repetir aunque ya haya decidido esta semana"
+        description: "Repetir aunque ya haya analizado el último cierre"
         type: boolean
         default: false
 
@@ -40,7 +41,7 @@ jobs:
       - name: Decisión de la IA
         run: |
           FORZAR=""; [ "${{ inputs.forzar }}" = "true" ] && FORZAR="--forzar"
-          { echo "--- $(date '+%d/%m/%Y %H:%M') DECISIÓN SEMANAL"; python paper_bot_ia.py --decidir $FORZAR; } >> registro_bot_ia.txt 2>&1 || echo "El agente IA falló (ver registro_bot_ia.txt)"
+          { echo "--- $(date '+%d/%m/%Y %H:%M') DECISIÓN DIARIA"; python paper_bot_ia.py --decidir $FORZAR; } >> registro_bot_ia.txt 2>&1 || echo "El agente IA falló (ver registro_bot_ia.txt)"
           tail -n 30 registro_bot_ia.txt
 
       - name: Guardar resultados
