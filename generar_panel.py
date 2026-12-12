@@ -59,11 +59,19 @@ BOTS = [
          ret_anual=0.15, dd=-0.10, experimento=True, moneda="$", activo="Mercado", inicial=10000.0),
     dict(id="ia", nombre="Agente IA · TradingAgents (€)", estado="estado_bot_ia.json",
          capital="capital_ia.csv", ops="operaciones_ia.csv", registro="registro_bot_ia.txt",
-         esperado="EXPERIMENTO: un equipo de IAs (Gemini) lee gráficos, noticias y redes cada día (Bitcoin a diario, el resto cada día de bolsa) y da una nota "
-                  "a Bitcoin, S&P 500, oro, Apple, Microsoft, Nvidia, Amazon y Google; si es Buy u Overweight compra 1/8 "
-                  "del capital, si es Underweight o Sell vende. SIN BACKTEST posible (la IA recuerda el pasado): solo vale lo que haga de hoy en adelante. "
+         esperado="EXPERIMENTO: un equipo de IAs (Gemini) lee gráficos, noticias y redes cada día (Bitcoin a diario, S&P 500 y oro cada día de bolsa) y da una nota "
+                  "a Bitcoin, S&P 500 y oro; si es Buy u Overweight compra 1/3 del capital, si es Underweight o Sell "
+                  "vende. SIN BACKTEST posible (la IA recuerda el pasado): solo vale lo que haga de hoy en adelante. "
                   "No cuenta en la cartera combinada hasta tener unos meses de resultados.",
          ret_anual=0.0, dd=-0.30, experimento=True, moneda="€", activo="Activo"),
+    dict(id="ia_acc", nombre="Agente IA · acciones (€)", estado="estado_bot_ia_acciones.json",
+         capital="capital_ia_acciones.csv", ops="operaciones_ia_acciones.csv", registro="registro_bot_ia_acciones.txt",
+         esperado="EXPERIMENTO: el mismo equipo de IAs que el Agente IA, con sus propios 100 €, pero solo para Apple, "
+                  "Microsoft, Nvidia, Amazon y Google. Cada día de bolsa lee gráficos, noticias y redes de cada empresa; "
+                  "si la nota es Buy u Overweight compra 1/5 del capital (20 €), si es Underweight o Sell vende. "
+                  "Coste 0,2 % por lado (como Trading 212). SIN BACKTEST posible: solo vale lo que haga de hoy en "
+                  "adelante. No cuenta en la cartera combinada.",
+         ret_anual=0.0, dd=-0.30, experimento=True, moneda="€", activo="Empresa"),
 ]
 
 
@@ -72,7 +80,8 @@ CORTO = {"diario": ("12 criptos", "Cripto · diario"), "4h": ("BTC 4h", "Cripto 
          "oro": ("Oro 4h", "Materias primas · 4 horas"),
          "rebotes": ("Rebotes índices", "Índices · RSI 2 diario"),
          "ftmo": ("Prueba FTMO", "BTC 4h + índices · reglas FTMO · no cuenta"),
-         "ia": ("Agente IA", "BTC, S&P 500, oro y 5 empresas · diario · no cuenta")}
+         "ia": ("Agente IA", "BTC, S&P 500, oro · diario · no cuenta"),
+         "ia_acc": ("Agente IA acciones", "Apple, Microsoft, Nvidia, Amazon, Google · no cuenta")}
 INICIAL = 100.0
 
 
@@ -272,7 +281,7 @@ def bloque_analisis(st):
 
 
 CAT = {"diario": "cripto", "4h": "cripto", "acciones": "bolsa", "etf": "bolsa", "oro": "bolsa",
-       "rebotes": "bolsa", "ftmo": "exp", "ia": "exp"}
+       "rebotes": "bolsa", "ftmo": "exp", "ia": "exp", "ia_acc": "exp"}
 
 
 def nombre(r):
