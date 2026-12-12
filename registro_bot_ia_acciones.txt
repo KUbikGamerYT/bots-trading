@@ -63,3 +63,7 @@ Decisión diaria: Apple (cierre del 2026-12-11), Microsoft (cierre del 2026-12-1
 Capital simulado (agente IA acciones): 99.92 €
   Apple    valor 19.96 €  (-0.2 %)
   Microsoft valor 19.96 €  (-0.2 %)
+--- 13/12/2026 00:08
+Capital simulado (agente IA acciones): 99.92 €
+  Apple    valor 19.96 €  (-0.2 %)
+  Microsoft valor 19.96 €  (-0.2 %)
