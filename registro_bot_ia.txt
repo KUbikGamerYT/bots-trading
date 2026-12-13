@@ -598,3 +598,14 @@ Capital simulado (agente IA): 100.94 €
 --- 13/12/2026 06:08
 Capital simulado (agente IA): 100.94 €
   Oro      valor 34.10 €  (+2.0 %)
+--- 13/12/2026 07:00 DECISIÓN DIARIA
+Reddit RSS fetch failed for r/Bitcoin+CryptoCurrency+CryptoMarkets · BTC: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Decisión diaria: Bitcoin (cierre del 2026-12-12)
+  Bitcoin   nota de la IA: Overweight
+           **Rating**: Overweight **Executive Summary**: Se recomienda una postura de Overweight para iniciar una acumulación escalonada en BTC-USD. Utilice tramos fraccionados con una asignación menor al 5% para mitigar la alta volatilidad (ATR de $3,569.96 US
+  COMPRA Bitcoin  a 45046.19 €  por 33.65 €
+Capital simulado (agente IA): 100.91 €
+  Oro      valor 34.10 €  (+2.0 %)
+  Bitcoin  valor 33.61 €  (-0.1 %)
