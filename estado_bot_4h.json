@@ -1,20 +1,20 @@
 {
   "cash": 100.0,
   "positions": {},
-  "last_bar": "2026-12-13 04:00:00",
+  "last_bar": "2026-12-13 08:00:00",
   "start": "2026-11-08T12:41:16.122462+00:00",
   "prices": {
-    "BTC": 47704.62
+    "BTC": 47575.95
   },
-  "actualizado": "2026-12-13T11:07:39+00:00",
+  "actualizado": "2026-12-13T12:07:36+00:00",
   "analisis": {
-    "fecha": "2026-12-13T11:07:39+00:00",
+    "fecha": "2026-12-13T12:07:36+00:00",
     "resumen": "0 de 1 en tendencia alcista. Compra solo si adem\u00e1s el precio rompe el m\u00e1ximo de 55 velas de 4h.",
     "filas": [
       [
         "BTC",
         "no",
-        "Tendencia bajista (media 50 46968.8 por debajo de la media 200 58610.5): no compra aunque rompa m\u00e1ximos."
+        "Tendencia bajista (media 50 47039.8 por debajo de la media 200 58476.1): no compra aunque rompa m\u00e1ximos."
       ]
     ]
   }
