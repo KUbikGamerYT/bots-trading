@@ -335,3 +335,7 @@ Crumb fetch rate-limited (HTTP 429), continuing without crumb
 Capital simulado (agente IA acciones): 99.91 €
   Apple    valor 19.95 €  (-0.2 %)
   Microsoft valor 19.95 €  (-0.2 %)
+--- 14/12/2026 14:07
+Capital simulado (agente IA acciones): 99.94 €
+  Apple    valor 19.97 €  (-0.2 %)
+  Microsoft valor 19.97 €  (-0.2 %)
