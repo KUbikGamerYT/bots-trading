@@ -1,29 +1,22 @@
 {
-  "cash": 33.19581343950539,
+  "cash": 65.91126550939714,
   "positions": {
     "GLD": {
       "units": 0.10768653318741737,
       "entry": 310.36304896760777,
       "time": "2026-12-02",
       "stop": 0
-    },
-    "BTC-USD": {
-      "units": 0.0007469672646338802,
-      "entry": 45046.1883662112,
-      "time": "2026-12-12",
-      "stop": 0
     }
   },
   "last_bar": "2026-12-14",
-  "ultima_decision": "2026-12-13T22:08:57+00:00",
+  "ultima_decision": "2026-12-14T05:48:05+00:00",
   "start": "2026-11-12T20:02:09.612120+00:00",
   "prices": {
-    "GLD": 315.84419220890334,
-    "BTC-USD": 43843.95191065181
+    "GLD": 315.91232285726915
   },
-  "actualizado": "2026-12-14T05:08:15+00:00",
+  "actualizado": "2026-12-14T05:48:05+00:00",
   "decididos": {
-    "BTC-USD": "2026-12-13T06:02:12+00:00",
+    "BTC-USD": "2026-12-14T05:48:05+00:00",
     "SPY": "2026-12-13T22:06:37+00:00",
     "GLD": "2026-12-13T22:08:57+00:00"
   },
@@ -32,8 +25,8 @@
     "filas": [
       [
         "Bitcoin",
-        "si",
-        "Nota de la IA: Overweight (compra / mantiene su parte). An\u00e1lisis del 2026-12-12:\n\n**Rating**: Overweight\n\n**Executive Summary**: Se recomienda una postura de Overweight para iniciar una acumulaci\u00f3n escalonada en BTC-USD. Utilice tramos fraccionados con una asignaci\u00f3n menor al 5% para mitigar la alta volatilidad (ATR de $3,569.96 USD), estableciendo un stop-loss estricto en $40,500.0 USD ante la presi\u00f3n bajista estructural.\n\n**Investment Thesis**: El caso alcista y moderado gana tracci\u00f3n gracias a la combinaci\u00f3n de un RSI en sobreventa extrema (30.32), la proximidad a la banda inferior de Bollinger en $41,235.58 USD y la persistencia de flujos institucionales positivos en ETFs (superiores a $570 millones). Aunque el analista conservador advierte justificadamente sobre el momentum negativo del MACD y la presi\u00f3n de venta de mineros como MARA Holdings, la capitulaci\u00f3n de mineros hist\u00f3ricamente marca los tramos finales de un suelo de mercado. La postura neutral aporta el equilibrio necesario para no sobreexponer el portafolio de un solo golpe, validando una acumulaci\u00f3n fraccionada y t\u00e1ctica. Lo que cambiar\u00eda esta tesis es una ruptura consolidada por debajo de los $40,500.0 USD que invalide el soporte t\u00e9cnico actual.\n\n**Price Target**: not provided\n\n**Time Horizon**: 3-6 months"
+        "no",
+        "Nota de la IA: Underweight (vende / no compra). An\u00e1lisis del 2026-12-13:\n\n**Rating**: Underweight\n\n**Executive Summary**: Reducir progresivamente la exposici\u00f3n en BTC-USD acorde con una postura de cautela (Underweight). Limitar la asignaci\u00f3n de riesgo al 25% o menos de una asignaci\u00f3n est\u00e1ndar, utilizando cualquier rebote t\u00e9cnico hacia la EMA de 10 periodos (49,150.82 USD) para recortar posiciones y proteger el capital ante una prueba de la banda inferior de Bollinger en 40,638.38 USD.\n\n**Investment Thesis**: El an\u00e1lisis t\u00e9cnico y macroecon\u00f3mico demuestra que BTC-USD cotiza masivamente por debajo de las medias m\u00f3viles de 50 y 200 periodos, en un r\u00e9gimen bajista con un MACD profundamente negativo y un ATR superior a 3,400 unidades que refleja una volatilidad desbocada. Los argumentos bajistas pesan m\u00e1s debido al deterioro t\u00e9cnico estructural, la p\u00e9rdida de respaldo corporativo y la falta de una fuerza compradora real. Lo que invalidar\u00eda esta tesis ser\u00eda un cambio dr\u00e1stico en las condiciones macroecon\u00f3micas globales, un retorno sostenido del precio por encima de las medias m\u00f3viles de referencia y una recuperaci\u00f3n clara del volumen institucional de compra.\n\n**Price Target**: 40638.38\n\n**Time Horizon**: 3-6 months"
       ],
       [
         "S&P 500",
@@ -46,10 +39,10 @@
         "Nota de la IA: Hold (no toca nada). An\u00e1lisis del 2026-12-12:\n\n**Rating**: Hold\n\n**Executive Summary**: Mantener la asignaci\u00f3n actual en GLD sin incrementar exposici\u00f3n, aprovechando la fase de consolidaci\u00f3n lateral neutra. Instruir al trader para supervisar estrictamente el soporte en la banda inferior de Bollinger en 320.69 USD y la resistencia de los 358-359 USD. Horizonte temporal a mediano plazo.\n\n**Investment Thesis**: La decisi\u00f3n de mantener se fundamenta en el equilibrio entre las se\u00f1ales t\u00e9cnicas contrapuestas expuestas en el debate. Por un lado, el analista agresivo destaca con acierto una ca\u00edda del 30% desde los m\u00e1ximos de enero, un histograma MACD positivo de +2.23 que evidencia una menor presi\u00f3n vendedora, y el respaldo institucional de Trefis y Saxo Bank sobre el oro como diversificador a largo plazo. Por otro lado, el analista conservador expone con solidez que GLD cotiza claramente por debajo de las medias m\u00f3viles de 50 periodos (359.94 USD) y de 200 periodos (396.94 USD), operando en un entorno macroecon\u00f3mico restrictivo por la pol\u00edtica de la Reserva Federal y con un RSI neutral en 45.33 que refleja la ausencia de una tendencia alcista definida. La evidencia sigue estando equilibrada entre un suelo t\u00e9cnico respetado y un momentum adverso, lo que justifica una postura neutral y defensiva para evitar sobreexposiciones o falsos rebotes.\n\n**Price Target**: not provided\n\n**Time Horizon**: 3-6 months"
       ]
     ],
-    "fecha": "2026-12-13T22:08:57+00:00"
+    "fecha": "2026-12-14T05:48:05+00:00"
   },
   "decidido_cierre": {
-    "BTC-USD": "2026-12-12",
+    "BTC-USD": "2026-12-13",
     "SPY": "2026-12-12",
     "GLD": "2026-12-12"
   }

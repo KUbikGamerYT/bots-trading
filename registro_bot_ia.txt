@@ -598,3 +598,15 @@ Capital simulado (agente IA): 99.98 €
 Capital simulado (agente IA): 99.96 €
   Oro      valor 34.01 €  (+1.8 %)
   Bitcoin  valor 32.75 €  (-2.7 %)
+--- 14/12/2026 06:47 DECISIÓN DIARIA
+Reddit RSS fetch failed for r/Bitcoin+CryptoCurrency+CryptoMarkets · BTC: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Decisión diaria: Bitcoin (cierre del 2026-12-13)
+  Bitcoin   nota de la IA: Underweight
+           **Rating**: Underweight **Executive Summary**: Reducir progresivamente la exposición en BTC-USD acorde con una postura de cautela (Underweight). Limitar la asignación de riesgo al 25% o menos de una asignación estándar, utilizando cualquier rebote té
+  VENTA  Bitcoin  a 43797.71 €  resultado -0.93 €
+Capital simulado (agente IA): 99.93 €
+  Oro      valor 34.02 €  (+1.8 %)
