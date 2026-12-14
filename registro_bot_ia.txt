@@ -1,7 +1,4 @@
   Oro      valor 34.93 €  (+4.5 %)
---- 10/12/2026 12:23
-Capital simulado (agente IA): 101.77 €
-  Oro      valor 34.93 €  (+4.5 %)
 --- 10/12/2026 12:38
 Capital simulado (agente IA): 101.79 €
   Oro      valor 34.95 €  (+4.6 %)
@@ -598,3 +595,6 @@ Capital simulado (agente IA): 99.93 €
 --- 14/12/2026 08:23
 Capital simulado (agente IA): 99.93 €
   Oro      valor 34.02 €  (+1.8 %)
+--- 14/12/2026 08:37
+Capital simulado (agente IA): 99.95 €
+  Oro      valor 34.04 €  (+1.9 %)
