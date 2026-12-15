@@ -20,16 +20,16 @@
       "stop": 0
     }
   },
-  "last_bar": "2026-12-14",
+  "last_bar": "2026-12-15",
   "start": "2026-11-12T19:38:36.588794+00:00",
   "prices": {
-    "SPY": 639.6815351265676,
-    "IWM": 238.3535361790922,
-    "EFA": 89.0167794830359
+    "SPY": 639.5438482972459,
+    "IWM": 238.302232302316,
+    "EFA": 88.99761926431702
   },
-  "actualizado": "2026-12-15T22:09:45+00:00",
+  "actualizado": "2026-12-15T23:08:07+00:00",
   "analisis": {
-    "fecha": "2026-12-15T22:09:45+00:00",
+    "fecha": "2026-12-15T23:08:07+00:00",
     "filas": [
       [
         "IBEX 35",
@@ -39,17 +39,17 @@
       [
         "S&P 500",
         "cartera",
-        "Comprado tras la ca\u00edda. Vende cuando cierre por encima de su media de 5 sesiones (656.24); ahora 646.67."
+        "Comprado tras la ca\u00edda. Vende cuando cierre por encima de su media de 5 sesiones (650.89); ahora 639.54."
       ],
       [
         "Peque\u00f1as EE.UU.",
         "cartera",
-        "Comprado tras la ca\u00edda. Vende cuando cierre por encima de su media de 5 sesiones (245.71); ahora 241.93."
+        "Comprado tras la ca\u00edda. Vende cuando cierre por encima de su media de 5 sesiones (243.61); ahora 238.30."
       ],
       [
         "Desarrollados ex-EE.UU.",
         "cartera",
-        "Comprado tras la ca\u00edda. Vende cuando cierre por encima de su media de 5 sesiones (91.89); ahora 90.43."
+        "Comprado tras la ca\u00edda. Vende cuando cierre por encima de su media de 5 sesiones (91.00); ahora 89.00."
       ],
       [
         "Nasdaq 100",
