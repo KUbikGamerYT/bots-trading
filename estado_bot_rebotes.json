@@ -23,33 +23,33 @@
   "last_bar": "2026-12-14",
   "start": "2026-11-12T19:38:36.588794+00:00",
   "prices": {
-    "SPY": 656.5544406082682,
-    "IWM": 245.0594250233707,
-    "EFA": 91.63779828144433
+    "SPY": 649.4468005086372,
+    "IWM": 242.96871325992396,
+    "EFA": 90.81993365070431
   },
-  "actualizado": "2026-12-15T02:08:05+00:00",
+  "actualizado": "2026-12-15T03:08:09+00:00",
   "analisis": {
-    "fecha": "2026-12-15T02:08:05+00:00",
+    "fecha": "2026-12-15T03:08:09+00:00",
     "filas": [
       [
         "IBEX 35",
         "si",
-        "RSI(2) 6 < 10 en tendencia alcista: ca\u00edda fuerte, se\u00f1al de compra."
+        "RSI(2) 5 < 10 en tendencia alcista: ca\u00edda fuerte, se\u00f1al de compra."
       ],
       [
         "S&P 500",
         "cartera",
-        "Comprado tras la ca\u00edda. Vende cuando cierre por encima de su media de 5 sesiones (657.70); ahora 653.96."
+        "Comprado tras la ca\u00edda. Vende cuando cierre por encima de su media de 5 sesiones (656.24); ahora 646.67."
       ],
       [
         "Peque\u00f1as EE.UU.",
         "cartera",
-        "Comprado tras la ca\u00edda. Vende cuando cierre por encima de su media de 5 sesiones (246.15); ahora 244.09."
+        "Comprado tras la ca\u00edda. Vende cuando cierre por encima de su media de 5 sesiones (245.71); ahora 241.93."
       ],
       [
         "Desarrollados ex-EE.UU.",
         "cartera",
-        "Comprado tras la ca\u00edda. Vende cuando cierre por encima de su media de 5 sesiones (92.06); ahora 91.28."
+        "Comprado tras la ca\u00edda. Vende cuando cierre por encima de su media de 5 sesiones (91.89); ahora 90.43."
       ],
       [
         "Nasdaq 100",
@@ -69,7 +69,7 @@
       [
         "Bonos EE.UU. 20+",
         "no",
-        "Tendencia alcista, pero RSI(2) 78: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
+        "Tendencia alcista, pero RSI(2) 97: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
       ],
       [
         "Euro Stoxx 50",

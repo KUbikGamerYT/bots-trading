@@ -1,38 +1,3 @@
-  Oro      valor 33.60 €  (+0.5 %)
---- 11/12/2026 10:23
-Capital simulado (agente IA): 100.46 €
-  Oro      valor 33.62 €  (+0.6 %)
---- 11/12/2026 10:38
-Capital simulado (agente IA): 100.47 €
-  Oro      valor 33.63 €  (+0.6 %)
---- 11/12/2026 10:53
-Capital simulado (agente IA): 100.44 €
-  Oro      valor 33.60 €  (+0.5 %)
---- 11/12/2026 11:08
-Capital simulado (agente IA): 100.40 €
-  Oro      valor 33.55 €  (+0.4 %)
---- 11/12/2026 11:23
-Capital simulado (agente IA): 100.45 €
-  Oro      valor 33.60 €  (+0.5 %)
---- 11/12/2026 11:38
-Capital simulado (agente IA): 100.44 €
-  Oro      valor 33.60 €  (+0.5 %)
---- 11/12/2026 11:53
-Capital simulado (agente IA): 100.46 €
-  Oro      valor 33.61 €  (+0.6 %)
---- 11/12/2026 12:08
-Capital simulado (agente IA): 100.45 €
-  Oro      valor 33.61 €  (+0.5 %)
---- 11/12/2026 12:23
-Capital simulado (agente IA): 100.47 €
-  Oro      valor 33.62 €  (+0.6 %)
---- 11/12/2026 12:38
-Capital simulado (agente IA): 100.47 €
-  Oro      valor 33.62 €  (+0.6 %)
---- 11/12/2026 12:53
-Capital simulado (agente IA): 100.46 €
-  Oro      valor 33.62 €  (+0.6 %)
---- 11/12/2026 13:08
 Capital simulado (agente IA): 100.46 €
   Oro      valor 33.62 €  (+0.6 %)
 --- 11/12/2026 13:23
@@ -630,3 +595,6 @@ Decisión diaria: Bitcoin (cierre del 2026-12-14), S&P 500 (cierre del 2026-12-1
            **Rating**: Hold **Executive Summary**: Mantener la asignación actual en GLD sin realizar nuevas compras ni reducir exposición. Esperar una ruptura confirmada por encima de la SMA de 50 días (359.94) para incrementar la posición, o vigilar el soporte
 Capital simulado (agente IA): 100.07 €
   Oro      valor 34.16 €  (+2.2 %)
+--- 15/12/2026 04:08
+Capital simulado (agente IA): 99.54 €
+  Oro      valor 33.63 €  (+0.6 %)
