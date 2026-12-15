@@ -1,8 +1,5 @@
 Capital simulado (agente IA): 100.46 €
   Oro      valor 33.62 €  (+0.6 %)
---- 11/12/2026 13:23
-Capital simulado (agente IA): 100.46 €
-  Oro      valor 33.62 €  (+0.6 %)
 --- 11/12/2026 13:38
 Capital simulado (agente IA): 100.49 €
   Oro      valor 33.64 €  (+0.7 %)
@@ -596,5 +593,8 @@ Decisión diaria: Bitcoin (cierre del 2026-12-14), S&P 500 (cierre del 2026-12-1
 Capital simulado (agente IA): 100.07 €
   Oro      valor 34.16 €  (+2.2 %)
 --- 15/12/2026 04:08
+Capital simulado (agente IA): 99.54 €
+  Oro      valor 33.63 €  (+0.6 %)
+--- 15/12/2026 05:08
 Capital simulado (agente IA): 99.54 €
   Oro      valor 33.63 €  (+0.6 %)
