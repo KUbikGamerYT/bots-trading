@@ -1,8 +1,5 @@
 Capital simulado (agente IA): 100.85 €
   Oro      valor 34.01 €  (+1.8 %)
---- 12/12/2026 00:18
-Capital simulado (agente IA): 100.85 €
-  Oro      valor 34.01 €  (+1.8 %)
 --- 12/12/2026 00:50 DECISIÓN SEMANAL
 Los 3 activos ya tienen decisión esta semana. Nada que hacer.
 Capital simulado (agente IA): 100.85 €
@@ -596,5 +593,8 @@ La IA ya analizó el último cierre de los 3 activos. Nada que hacer.
 Capital simulado (agente IA): 99.57 €
   Oro      valor 33.65 €  (+0.7 %)
 --- 15/12/2026 13:09
+Capital simulado (agente IA): 99.57 €
+  Oro      valor 33.66 €  (+0.7 %)
+--- 15/12/2026 13:23
 Capital simulado (agente IA): 99.57 €
   Oro      valor 33.66 €  (+0.7 %)
