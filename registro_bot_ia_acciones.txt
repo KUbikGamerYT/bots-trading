@@ -1,9 +1,4 @@
 Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
-Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · MSFT: HTTP Error 404: Not Found
-Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
-Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
-Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
-Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
 Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · NVDA: HTTP Error 404: Not Found
 Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
 Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
@@ -594,6 +589,11 @@ Capital simulado (agente IA acciones): 99.10 €
   Microsoft valor 19.47 €  (-2.6 %)
   Amazon   valor 19.79 €  (-0.1 %)
 --- 15/12/2026 12:53
+Capital simulado (agente IA acciones): 99.11 €
+  Apple    valor 19.66 €  (-1.7 %)
+  Microsoft valor 19.48 €  (-2.6 %)
+  Amazon   valor 19.80 €  (-0.1 %)
+--- 15/12/2026 12:54
 Capital simulado (agente IA acciones): 99.11 €
   Apple    valor 19.66 €  (-1.7 %)
   Microsoft valor 19.48 €  (-2.6 %)
