@@ -598,3 +598,35 @@ Capital simulado (agente IA): 100.07 €
 --- 15/12/2026 03:08
 Capital simulado (agente IA): 100.07 €
   Oro      valor 34.16 €  (+2.2 %)
+--- 15/12/2026 03:28 DECISIÓN DIARIA
+StockTwits fetch failed for BTC-USD: HTTP Error 403: Forbidden
+Reddit RSS fetch failed for r/Bitcoin+CryptoCurrency+CryptoMarkets · BTC: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+StockTwits fetch failed for SPY: HTTP Error 403: Forbidden
+Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · SPY: HTTP Error 404: Not Found
+SPY: 1 trailing bar(s) through 2026-12-14 have no closing price; using 2026-12-11 as the latest close.
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+SPY: 1 trailing bar(s) through 2026-12-14 have no closing price; using 2026-12-11 as the latest close.
+SPY: 1 trailing bar(s) through 2026-12-14 have no closing price; using 2026-12-11 as the latest close.
+SPY: 1 trailing bar(s) through 2026-12-14 have no closing price; using 2026-12-11 as the latest close.
+SPY: 1 trailing bar(s) through 2026-12-14 have no closing price; using 2026-12-11 as the latest close.
+SPY: 1 trailing bar(s) through 2026-12-14 have no closing price; using 2026-12-11 as the latest close.
+StockTwits fetch failed for GLD: HTTP Error 403: Forbidden
+Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · GLD: HTTP Error 404: Not Found
+GLD: 1 trailing bar(s) through 2026-12-14 have no closing price; using 2026-12-11 as the latest close.
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+GLD: 1 trailing bar(s) through 2026-12-14 have no closing price; using 2026-12-11 as the latest close.
+Decisión diaria: Bitcoin (cierre del 2026-12-14), S&P 500 (cierre del 2026-12-14), Oro (cierre del 2026-12-14)
+  Bitcoin   nota de la IA: Hold
+           **Rating**: Hold **Executive Summary**: Mantener la asignación actual en BTC-USD sin realizar nuevas compras ni aperturas de posiciones cortas. Se aconseja esperar a una confirmación técnica más clara, como la ruptura sólida de la resistencia de la m
+  S&P 500   nota de la IA: Hold
+           **Rating**: Hold **Executive Summary**: Mantener una postura neutral de espera con una asignación del 0% en SPY hasta obtener confirmación técnica. Se debe vigilar la estabilización cerca de la banda inferior de Bollinger en 696.50 o una ruptura alci
+  Oro       nota de la IA: Hold
+           **Rating**: Hold **Executive Summary**: Mantener la asignación actual en GLD sin realizar nuevas compras ni reducir exposición. Esperar una ruptura confirmada por encima de la SMA de 50 días (359.94) para incrementar la posición, o vigilar el soporte
+Capital simulado (agente IA): 100.07 €
+  Oro      valor 34.16 €  (+2.2 %)
