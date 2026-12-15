@@ -24,11 +24,11 @@
   "ultima_decision": "2026-12-15T02:43:30+00:00",
   "start": "2026-12-12T13:08:10.337014+00:00",
   "prices": {
-    "AAPL": 306.24766917577887,
-    "MSFT": 394.6457303267676,
-    "AMZN": 235.90620048005187
+    "AAPL": 306.73128134947683,
+    "MSFT": 393.5687993325975,
+    "AMZN": 236.61451202167333
   },
-  "actualizado": "2026-12-15T17:09:46+00:00",
+  "actualizado": "2026-12-15T18:08:08+00:00",
   "analisis": {
     "resumen": "\u00daltimo an\u00e1lisis del equipo de IAs para cada empresa (se renueva cada d\u00eda de bolsa).",
     "filas": [
