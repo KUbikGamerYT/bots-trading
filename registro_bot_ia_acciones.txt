@@ -1,8 +1,3 @@
-Capital simulado (agente IA acciones): 99.10 €
-  Apple    valor 19.64 €  (-1.8 %)
-  Microsoft valor 19.46 €  (-2.7 %)
---- 15/12/2026 01:08
-Capital simulado (agente IA acciones): 99.10 €
   Apple    valor 19.64 €  (-1.8 %)
   Microsoft valor 19.46 €  (-2.7 %)
 --- 15/12/2026 02:08
@@ -598,3 +593,8 @@ Capital simulado (agente IA acciones): 98.52 €
   Apple    valor 19.42 €  (-2.9 %)
   Microsoft valor 19.26 €  (-3.7 %)
   Amazon   valor 19.66 €  (-0.8 %)
+--- 16/12/2026 14:53
+Capital simulado (agente IA acciones): 98.47 €
+  Apple    valor 19.40 €  (-3.0 %)
+  Microsoft valor 19.24 €  (-3.8 %)
+  Amazon   valor 19.65 €  (-0.9 %)
