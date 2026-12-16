@@ -18,7 +18,7 @@
     "risk_pct": 0.01233701442416622,
     "time": "2026-12-15 20:00"
   },
-  "last_bar": "2026-12-16 12:00:00+00:00",
+  "last_bar": "2026-12-16 16:00:00+00:00",
   "start": "2026-11-12T13:22:10.669641+00:00",
   "cash": 180.1732569472701,
   "positions": {
@@ -30,11 +30,11 @@
     }
   },
   "prices": {
-    "ORO": 3652.10009765625
+    "ORO": 3664.5
   },
-  "actualizado": "2026-12-16T19:08:13+00:00",
+  "actualizado": "2026-12-16T20:08:06+00:00",
   "analisis": {
-    "fecha": "2026-12-16T19:08:13+00:00",
+    "fecha": "2026-12-16T20:08:06+00:00",
     "filas": [
       [
         "Oro",
@@ -42,6 +42,6 @@
         "Posici\u00f3n en corto (apuesta a que baja) desde 3717.30. Stop 3763.16, objetivo final 3579.72. Cierra antes si sale la se\u00f1al contraria."
       ]
     ],
-    "resumen": "Opera cuando las medias de 5 y 13 velas de 4h se cruzan con una vela que lo confirma. \u00daltima vela cerrada: 16/12 12:00 UTC, cierre 3637.60."
+    "resumen": "Opera cuando las medias de 5 y 13 velas de 4h se cruzan con una vela que lo confirma. \u00daltima vela cerrada: 16/12 16:00 UTC, cierre 3664.50."
   }
 }
