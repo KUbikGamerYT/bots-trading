@@ -1,7 +1,3 @@
-  Bitcoin   nota de la IA: Underweight
-           **Rating**: Underweight **Executive Summary**: Reducir progresivamente la exposición en BTC-USD acorde con una postura de cautela (Underweight). Limitar la asignación de riesgo al 25% o menos de una asignación estándar, utilizando cualquier rebote té
-  VENTA  Bitcoin  a 43797.71 €  resultado -0.93 €
-Capital simulado (agente IA): 99.93 €
   Oro      valor 34.02 €  (+1.8 %)
 --- 14/12/2026 07:08
 Capital simulado (agente IA): 99.94 €
@@ -598,3 +594,7 @@ Capital simulado (agente IA): 98.20 €
 Capital simulado (agente IA): 98.25 €
   Oro      valor 33.45 €  (+0.1 %)
   Bitcoin  valor 32.07 €  (-3.3 %)
+--- 16/12/2026 17:08
+Capital simulado (agente IA): 98.18 €
+  Oro      valor 33.44 €  (+0.0 %)
+  Bitcoin  valor 32.01 €  (-3.5 %)
