@@ -1,47 +1,47 @@
 {
-  "equity": 99.98460441479713,
+  "equity": 99.51195927969002,
   "trade": {
-    "dir": 1,
-    "entry": 3735.39990234375,
-    "sl": 3693.9502069838627,
+    "dir": -1,
+    "entry": 3717.300048828125,
+    "sl": 3763.1604331494714,
     "tps": [
-      3776.8495977036373,
-      3818.2992930635246,
-      3859.748988423412
+      3671.4396645067786,
+      3625.5792801854323,
+      3579.718895864086
     ],
     "hit": [
       false,
       false,
       false
     ],
-    "notional": 90.10500036831324,
-    "risk_pct": 0.011096454581443873,
-    "time": "2026-12-15 16:00"
+    "notional": 80.66129766758006,
+    "risk_pct": 0.01233701442416622,
+    "time": "2026-12-15 20:00"
   },
-  "last_bar": "2026-12-15 16:00:00+00:00",
+  "last_bar": "2026-12-15 20:00:00+00:00",
   "start": "2026-11-12T13:22:10.669641+00:00",
-  "cash": 9.879604046483891,
+  "cash": 180.1732569472701,
   "positions": {
     "ORO": {
-      "units": 0.024121915383618634,
-      "entry": 3735.39990234375,
-      "stop": 3693.9502069838627,
-      "time": "2026-12-15 16:00"
+      "units": -0.021698893446335722,
+      "entry": 3717.300048828125,
+      "stop": 3763.1604331494714,
+      "time": "2026-12-15 20:00"
     }
   },
   "prices": {
-    "ORO": 3724.89990234375
+    "ORO": 3717.300048828125
   },
-  "actualizado": "2026-12-15T23:08:06+00:00",
+  "actualizado": "2026-12-16T00:08:05+00:00",
   "analisis": {
-    "fecha": "2026-12-15T23:08:06+00:00",
+    "fecha": "2026-12-16T00:08:05+00:00",
     "filas": [
       [
         "Oro",
         "cartera",
-        "Posici\u00f3n en largo (apuesta a que sube) desde 3735.40. Stop 3693.95, objetivo final 3859.75. Cierra antes si sale la se\u00f1al contraria."
+        "Posici\u00f3n en corto (apuesta a que baja) desde 3717.30. Stop 3763.16, objetivo final 3579.72. Cierra antes si sale la se\u00f1al contraria."
       ]
     ],
-    "resumen": "Opera cuando las medias de 5 y 13 velas de 4h se cruzan con una vela que lo confirma. \u00daltima vela cerrada: 15/12 16:00 UTC, cierre 3736.10."
+    "resumen": "Opera cuando las medias de 5 y 13 velas de 4h se cruzan con una vela que lo confirma. \u00daltima vela cerrada: 15/12 20:00 UTC, cierre 3717.30."
   }
 }
