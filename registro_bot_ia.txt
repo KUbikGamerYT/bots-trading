@@ -1,40 +1,5 @@
 Capital simulado (agente IA): 100.94 €
   Oro      valor 34.10 €  (+2.0 %)
---- 12/12/2026 17:07
-Capital simulado (agente IA): 100.94 €
-  Oro      valor 34.10 €  (+2.0 %)
---- 12/12/2026 17:09
-Capital simulado (agente IA): 100.94 €
-  Oro      valor 34.10 €  (+2.0 %)
---- 12/12/2026 18:08
-Capital simulado (agente IA): 100.94 €
-  Oro      valor 34.10 €  (+2.0 %)
---- 12/12/2026 19:08
-Capital simulado (agente IA): 100.94 €
-  Oro      valor 34.10 €  (+2.0 %)
---- 12/12/2026 20:08
-Capital simulado (agente IA): 100.94 €
-  Oro      valor 34.10 €  (+2.0 %)
---- 12/12/2026 21:08
-Capital simulado (agente IA): 100.94 €
-  Oro      valor 34.10 €  (+2.0 %)
---- 12/12/2026 22:08
-Capital simulado (agente IA): 100.94 €
-  Oro      valor 34.10 €  (+2.0 %)
---- 12/12/2026 22:09
-Crumb fetch rate-limited (HTTP 429), continuing without crumb
-Capital simulado (agente IA): 100.94 €
-  Oro      valor 34.10 €  (+2.0 %)
---- 12/12/2026 23:08
-Capital simulado (agente IA): 100.94 €
-  Oro      valor 34.10 €  (+2.0 %)
---- 12/12/2026 23:36 DECISIÓN DIARIA
-La IA ya analizó el último cierre de los 3 activos. Nada que hacer.
-Capital simulado (agente IA): 100.94 €
-  Oro      valor 34.10 €  (+2.0 %)
---- 13/12/2026 00:08
-Capital simulado (agente IA): 100.94 €
-  Oro      valor 34.10 €  (+2.0 %)
 --- 13/12/2026 01:07
 Capital simulado (agente IA): 100.94 €
   Oro      valor 34.10 €  (+2.0 %)
@@ -629,3 +594,7 @@ Decisión diaria: Bitcoin (cierre del 2026-12-15), S&P 500 (cierre del 2026-12-1
 Capital simulado (agente IA): 99.48 €
   Oro      valor 33.60 €  (+0.5 %)
   Bitcoin  valor 33.14 €  (-0.1 %)
+--- 16/12/2026 04:08
+Capital simulado (agente IA): 99.58 €
+  Oro      valor 33.60 €  (+0.5 %)
+  Bitcoin  valor 33.24 €  (+0.2 %)
