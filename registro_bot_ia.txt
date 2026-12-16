@@ -1,12 +1,3 @@
-  Bitcoin   nota de la IA: Overweight
-           **Rating**: Overweight **Executive Summary**: Se recomienda una postura de Overweight para iniciar una acumulación escalonada en BTC-USD. Utilice tramos fraccionados con una asignación menor al 5% para mitigar la alta volatilidad (ATR de $3,569.96 US
-  COMPRA Bitcoin  a 45046.19 €  por 33.65 €
-Capital simulado (agente IA): 100.91 €
-  Oro      valor 34.10 €  (+2.0 %)
-  Bitcoin  valor 33.61 €  (-0.1 %)
---- 13/12/2026 07:07
-Capital simulado (agente IA): 100.88 €
-  Oro      valor 34.10 €  (+2.0 %)
   Bitcoin  valor 33.58 €  (-0.2 %)
 --- 13/12/2026 07:24
 Capital simulado (agente IA): 100.96 €
@@ -603,3 +594,7 @@ La IA ya analizó el último cierre de los 3 activos. Nada que hacer.
 Capital simulado (agente IA): 99.21 €
   Oro      valor 33.60 €  (+0.5 %)
   Bitcoin  valor 32.87 €  (-0.9 %)
+--- 16/12/2026 08:37
+Capital simulado (agente IA): 99.28 €
+  Oro      valor 33.61 €  (+0.6 %)
+  Bitcoin  valor 32.92 €  (-0.8 %)
