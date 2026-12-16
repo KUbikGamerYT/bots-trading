@@ -1,9 +1,3 @@
-  Google    nota de la IA: Underweight
-           **Rating**: Underweight **Executive Summary**: Reducir la exposición actual a GOOGL en un 50% respecto al tamaño de asignación estándar, evitando nuevas compras en el nivel actual de 266.59. Se establece un stop loss protector en 278.50 para mitigar 
-Capital simulado (agente IA acciones): 99.06 €
-  Apple    valor 19.64 €  (-1.8 %)
-  Microsoft valor 19.46 €  (-2.7 %)
-  Amazon   valor 19.78 €  (-0.2 %)
 --- 15/12/2026 04:08
 Capital simulado (agente IA acciones): 99.09 €
   Apple    valor 19.65 €  (-1.8 %)
@@ -598,3 +592,9 @@ Capital simulado (agente IA acciones): 97.83 €
   Apple    valor 19.18 €  (-4.1 %)
   Microsoft valor 19.16 €  (-4.2 %)
   Amazon   valor 19.31 €  (-2.6 %)
+--- 16/12/2026 17:23
+Crumb fetch rate-limited (HTTP 429), continuing without crumb
+Capital simulado (agente IA acciones): 98.09 €
+  Apple    valor 19.28 €  (-3.6 %)
+  Microsoft valor 19.25 €  (-3.8 %)
+  Amazon   valor 19.38 €  (-2.2 %)
