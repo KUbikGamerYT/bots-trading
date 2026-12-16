@@ -598,3 +598,64 @@ Capital simulado (agente IA acciones): 99.00 €
   Apple    valor 19.62 €  (-1.9 %)
   Microsoft valor 19.44 €  (-2.8 %)
   Amazon   valor 19.76 €  (-0.3 %)
+--- 16/12/2026 03:37 DECISIÓN DIARIA
+Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · AAPL: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+AAPL: 1 trailing bar(s) through 2026-12-15 have no closing price; using 2026-12-14 as the latest close.
+AAPL: 1 trailing bar(s) through 2026-12-15 have no closing price; using 2026-12-14 as the latest close.
+AAPL: 1 trailing bar(s) through 2026-12-15 have no closing price; using 2026-12-14 as the latest close.
+AAPL: 1 trailing bar(s) through 2026-12-15 have no closing price; using 2026-12-14 as the latest close.
+AAPL: 1 trailing bar(s) through 2026-12-15 have no closing price; using 2026-12-14 as the latest close.
+AAPL: 1 trailing bar(s) through 2026-12-15 have no closing price; using 2026-12-14 as the latest close.
+AAPL: 1 trailing bar(s) through 2026-12-15 have no closing price; using 2026-12-14 as the latest close.
+AAPL: 1 trailing bar(s) through 2026-12-15 have no closing price; using 2026-12-14 as the latest close.
+AAPL: 1 trailing bar(s) through 2026-12-15 have no closing price; using 2026-12-14 as the latest close.
+Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · MSFT: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+MSFT: 1 trailing bar(s) through 2026-12-15 have no closing price; using 2026-12-14 as the latest close.
+Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · NVDA: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+NVDA: 1 trailing bar(s) through 2026-12-15 have no closing price; using 2026-12-14 as the latest close.
+NVDA: 1 trailing bar(s) through 2026-12-15 have no closing price; using 2026-12-14 as the latest close.
+NVDA: 1 trailing bar(s) through 2026-12-15 have no closing price; using 2026-12-14 as the latest close.
+Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · AMZN: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+AMZN: 1 trailing bar(s) through 2026-12-15 have no closing price; using 2026-12-14 as the latest close.
+AMZN: 1 trailing bar(s) through 2026-12-15 have no closing price; using 2026-12-14 as the latest close.
+AMZN: 1 trailing bar(s) through 2026-12-15 have no closing price; using 2026-12-14 as the latest close.
+Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · GOOGL: HTTP Error 404: Not Found
+GOOGL: 1 trailing bar(s) through 2026-12-15 have no closing price; using 2026-12-14 as the latest close.
+GOOGL: 1 trailing bar(s) through 2026-12-15 have no closing price; using 2026-12-14 as the latest close.
+GOOGL: 1 trailing bar(s) through 2026-12-15 have no closing price; using 2026-12-14 as the latest close.
+GOOGL: 1 trailing bar(s) through 2026-12-15 have no closing price; using 2026-12-14 as the latest close.
+GOOGL: 1 trailing bar(s) through 2026-12-15 have no closing price; using 2026-12-14 as the latest close.
+GOOGL: 1 trailing bar(s) through 2026-12-15 have no closing price; using 2026-12-14 as the latest close.
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Decisión diaria: Apple (cierre del 2026-12-15), Microsoft (cierre del 2026-12-15), Nvidia (cierre del 2026-12-15), Amazon (cierre del 2026-12-15), Google (cierre del 2026-12-15)
+  Apple     nota de la IA: Hold
+           **Rating**: Hold **Executive Summary**: Mantener la posicion actual en AAPL sin realizar nuevas compras en este periodo de transicion. Vigilar de cerca la reaccion del precio en torno al soporte de la media movil de 200 periodos en 308.90 USD y esper
+  Microsoft nota de la IA: Overweight
+           **Rating**: Overweight **Executive Summary**: Inicie una acumulación gradual de MSFT utilizando un dimensionamiento conservador del 50% de la asignación estándar, aprovechando la zona de sobreventa actual entre $422.00 y $429.20. Establezca un stop l
+  Nvidia    nota de la IA: Sell
+           **Rating**: Sell **Executive Summary**: Se recomienda la salida o la venta de posiciones en NVDA debido a una tendencia bajista confirmada y riesgos fundamentales severos. La estrategia táctica consiste en evitar nuevas compras y aprovechar pullbacks
+  Amazon    nota de la IA: Overweight
+           **Rating**: Overweight **Executive Summary**: Inicie una acumulación escalonada de AMZN en el rango actual de $250 - $253, utilizando una asignación controlada del 5% y promediando si toca el soporte de la SMA de 200 días ($248.85). Establezca un sto
+  Google    nota de la IA: Hold
+           **Rating**: Hold **Executive Summary**: Mantener la asignación actual en GOOGL sin incrementar ni reducir la exposición. Evitar comprar el dip técnico dada la debilidad de las medias móviles y la tendencia bajista principal, pero abstenerse de abrir 
+Capital simulado (agente IA acciones): 99.03 €
+  Apple    valor 19.63 €  (-1.8 %)
+  Microsoft valor 19.45 €  (-2.7 %)
+  Amazon   valor 19.77 €  (-0.3 %)
