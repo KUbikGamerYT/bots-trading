@@ -598,3 +598,8 @@ Capital simulado (agente IA): 98.44 €
 Capital simulado (agente IA): 98.32 €
   Oro      valor 33.49 €  (+0.2 %)
   Bitcoin  valor 32.09 €  (-3.3 %)
+--- 16/12/2026 18:28 DECISIÓN DIARIA
+La IA ya analizó el último cierre de los 3 activos. Nada que hacer.
+Capital simulado (agente IA): 98.37 €
+  Oro      valor 33.48 €  (+0.2 %)
+  Bitcoin  valor 32.15 €  (-3.1 %)
