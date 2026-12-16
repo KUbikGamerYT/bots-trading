@@ -1,18 +1,6 @@
 {
-  "cash": 0.3663581795021926,
+  "cash": 64.76313748665733,
   "positions": {
-    "SPY": {
-      "units": 0.04971271319890628,
-      "entry": 663.7084150659231,
-      "time": "2026-12-07",
-      "stop": 0
-    },
-    "IWM": {
-      "units": 0.13207274683918957,
-      "entry": 249.82251732862758,
-      "time": "2026-12-07",
-      "stop": 0
-    },
     "EFA": {
       "units": 0.3564292423391003,
       "entry": 91.54239896884954,
@@ -20,34 +8,32 @@
       "stop": 0
     }
   },
-  "last_bar": "2026-12-15",
+  "last_bar": "2026-12-16",
   "start": "2026-11-12T19:38:36.588794+00:00",
   "prices": {
-    "SPY": 651.9445048972342,
-    "IWM": 242.12272061444594,
-    "EFA": 89.59495425180714
+    "EFA": 89.65235439920247
   },
-  "actualizado": "2026-12-16T22:08:06+00:00",
+  "actualizado": "2026-12-16T23:08:11+00:00",
   "analisis": {
-    "fecha": "2026-12-16T22:08:06+00:00",
+    "fecha": "2026-12-16T23:08:11+00:00",
     "filas": [
-      [
-        "S&P 500",
-        "cartera",
-        "Comprado tras la ca\u00edda. Vende cuando cierre por encima de su media de 5 sesiones (651.17); ahora 640.93."
-      ],
-      [
-        "Peque\u00f1as EE.UU.",
-        "cartera",
-        "Comprado tras la ca\u00edda. Vende cuando cierre por encima de su media de 5 sesiones (242.93); ahora 238.82."
-      ],
       [
         "Desarrollados ex-EE.UU.",
         "cartera",
-        "Comprado tras la ca\u00edda. Vende cuando cierre por encima de su media de 5 sesiones (90.59); ahora 89.19."
+        "Comprado tras la ca\u00edda. Vende cuando cierre por encima de su media de 5 sesiones (89.90); ahora 89.65."
+      ],
+      [
+        "S&P 500",
+        "no",
+        "Tendencia alcista, pero RSI(2) 66: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
       ],
       [
         "Nasdaq 100",
+        "no",
+        "Por debajo de su media de 200 sesiones (tendencia bajista): no compra ca\u00eddas aqu\u00ed."
+      ],
+      [
+        "Peque\u00f1as EE.UU.",
         "no",
         "Por debajo de su media de 200 sesiones (tendencia bajista): no compra ca\u00eddas aqu\u00ed."
       ],
@@ -64,7 +50,7 @@
       [
         "Bonos EE.UU. 20+",
         "no",
-        "Tendencia alcista, pero RSI(2) 98: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
+        "Tendencia alcista, pero RSI(2) 75: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
       ],
       [
         "IBEX 35",
