@@ -27,22 +27,22 @@
     }
   },
   "last_bar": "2026-12-17",
-  "ultima_decision": "2026-12-17T14:41:20+00:00",
+  "ultima_decision": "2026-12-17T19:53:34+00:00",
   "start": "2026-12-12T13:08:10.337014+00:00",
   "prices": {
-    "AAPL": 306.31323995482154,
-    "MSFT": 410.32409435875076,
-    "AMZN": 241.94082152106466,
-    "GOOGL": 260.731512884266
+    "AAPL": 306.7031414797725,
+    "MSFT": 410.4383598513611,
+    "AMZN": 241.97116901390766,
+    "GOOGL": 261.1465304902774
   },
-  "actualizado": "2026-12-17T19:08:11+00:00",
+  "actualizado": "2026-12-17T19:53:34+00:00",
   "analisis": {
     "resumen": "\u00daltimo an\u00e1lisis del equipo de IAs para cada empresa (se renueva cada d\u00eda de bolsa).",
     "filas": [
       [
         "Apple",
         "cartera",
-        "Nota de la IA: ERROR (error: se reintenta ma\u00f1ana). An\u00e1lisis del 2026-12-16:\n\nGoogleAPIError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+        "Nota de la IA: Hold (no toca nada). An\u00e1lisis del 2026-12-16:\n\n**Rating**: Hold\n\n**Executive Summary**: Mantener la posici\u00f3n actual en AAPL sin incrementarla debido a la evidencia t\u00e9cnica mixta y la fragilidad del momento actual. Se recomienda configurar una orden de entrada t\u00e1ctica en las inmediaciones del soporte clave de 326.57 USD y establecer un Stop-Loss estricto en 319.36 USD para un horizonte temporal de corto a mediano plazo.\n\n**Investment Thesis**: La decisi\u00f3n de mantener se basa en el peso equilibrado de los argumentos t\u00e9cnicos expuestos en el debate. Por un lado, el analista agresivo destaca el RSI en 32.43 y la perforaci\u00f3n de la banda inferior de Bollinger en 328.898 USD como se\u00f1ales de agotamiento bajista, respaldadas por la tendencia alcista de largo plazo anclada en la media de 200 sesiones a 309.535 USD. Por otro lado, el analista conservador y el analista neutral advierten sobre los riesgos de un MACD profundamente negativo en -3.82 y una cotizaci\u00f3n muy por debajo de la EMA de 10 sesiones y la SMA de 50 sesiones, lo que refleja una presi\u00f3n vendedora sostenida que desaconseja aumentar exposici\u00f3n de inmediato. La evidencia mixta y la ausencia de una confirmaci\u00f3n clara de reversi\u00f3n exigen mantener una postura neutral de espera hasta que el precio demuestre estabilizaci\u00f3n y supere las resistencias din\u00e1micas.\n\n**Price Target**: 345.57\n\n**Time Horizon**: 3-6 months"
       ],
       [
         "Microsoft",
@@ -65,17 +65,17 @@
         "Nota de la IA: Overweight (compra / mantiene su parte). An\u00e1lisis del 2026-12-16:\n\n**Rating**: Overweight\n\n**Executive Summary**: Ejecutar una entrada fraccionada en GOOGL aprovechando el nivel actual de sobreventa en 266.00, asignando inicialmente un 50% de la asignaci\u00f3n est\u00e1ndar prevista para mitigar la presi\u00f3n t\u00e9cnica a corto plazo. Establecer un stop loss en 246.08 para absorber la volatilidad del ATR de 9.91 y mantener un horizonte de mediano a largo plazo.\n\n**Investment Thesis**: El an\u00e1lisis ponderado de los analistas demuestra que, si bien existen riesgos t\u00e9cnicos importantes reflejados por el analista conservador y el neutral (precio por debajo de las medias m\u00f3viles de 50 y 200 periodos y un MACD en -8.01), la tesis alcista liderada por los fundamentos s\u00f3lidos de la compa\u00f1\u00eda, el flujo de caja, el impulso de Google Cloud y la inteligencia artificial predomina al encontrarse el activo en una zona de sobreventa atractiva con un RSI de 37.24 y testeando la banda inferior de Bollinger en 258.07. Para equilibrar las preocupaciones sobre la tendencia bajista de mediano plazo y el riesgo regulatorio, se adopta una recomendaci\u00f3n de Overweight mediante una entrada fraccionada y escalonada, protegiendo el capital ante la volatilidad sin perder la oportunidad de acumulaci\u00f3n a largo plazo.\n\n**Price Target**: not provided\n\n**Time Horizon**: 3-6 meses"
       ]
     ],
-    "fecha": "2026-12-17T14:41:20+00:00"
+    "fecha": "2026-12-17T19:53:34+00:00"
   },
   "decididos": {
-    "AAPL": "2026-12-16T02:38:51+00:00",
+    "AAPL": "2026-12-17T19:53:34+00:00",
     "MSFT": "2026-12-17T14:26:00+00:00",
     "NVDA": "2026-12-17T14:32:17+00:00",
     "AMZN": "2026-12-17T14:36:53+00:00",
     "GOOGL": "2026-12-17T14:41:20+00:00"
   },
   "decidido_cierre": {
-    "AAPL": "2026-12-15",
+    "AAPL": "2026-12-16",
     "MSFT": "2026-12-16",
     "NVDA": "2026-12-16",
     "AMZN": "2026-12-16",

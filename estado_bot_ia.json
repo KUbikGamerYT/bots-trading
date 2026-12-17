@@ -1,12 +1,6 @@
 {
-  "cash": 0.0,
+  "cash": 34.0781592137308,
   "positions": {
-    "GLD": {
-      "units": 0.10768653318741737,
-      "entry": 310.36304896760777,
-      "time": "2026-12-02",
-      "stop": 0
-    },
     "BTC-USD": {
       "units": 0.0008001062560769198,
       "entry": 41459.12373682647,
@@ -21,18 +15,17 @@
     }
   },
   "last_bar": "2026-12-17",
-  "ultima_decision": "2026-12-17T14:10:56+00:00",
+  "ultima_decision": "2026-12-17T19:51:21+00:00",
   "start": "2026-11-12T20:02:09.612120+00:00",
   "prices": {
-    "GLD": 316.5482515024739,
-    "BTC-USD": 43083.4889510127,
-    "SPY": 668.2985761880902
+    "BTC-USD": 42749.815867388264,
+    "SPY": 668.7043956580052
   },
-  "actualizado": "2026-12-17T19:08:09+00:00",
+  "actualizado": "2026-12-17T19:51:21+00:00",
   "decididos": {
     "BTC-USD": "2026-12-17T13:47:18+00:00",
     "SPY": "2026-12-17T13:56:50+00:00",
-    "GLD": "2026-12-16T02:36:57+00:00"
+    "GLD": "2026-12-17T19:51:21+00:00"
   },
   "analisis": {
     "resumen": "\u00daltimo an\u00e1lisis del equipo de IAs para cada activo (se renueva cada d\u00eda: Bitcoin a diario, S&P 500 y oro cada d\u00eda de bolsa).",
@@ -49,15 +42,15 @@
       ],
       [
         "Oro",
-        "cartera",
-        "Nota de la IA: ERROR (error: se reintenta ma\u00f1ana). An\u00e1lisis del 2026-12-16:\n\nGoogleAPIError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+        "no",
+        "Nota de la IA: Underweight (vende / no compra). An\u00e1lisis del 2026-12-16:\n\n**Rating**: Underweight\n\n**Executive Summary**: Reducir la exposici\u00f3n actual en GLD en un 50% respecto a la asignaci\u00f3n est\u00e1ndar para mitigar el riesgo de la tendencia bajista estructural. Establecer un stop-loss estricto en 314.58 USD basado en el ATR de 7.67 USD y vigilar el soporte clave de la banda inferior de Bollinger en 322.25 USD. Horizonte temporal de 3 a 6 meses.\n\n**Investment Thesis**: La decisi\u00f3n se inclina hacia la recomendaci\u00f3n de Underweight porque los argumentos t\u00e9cnicos bajistas pesan m\u00e1s que el potencial rebote t\u00e1ctico. GLD cotiza actualmente a 335.09 USD, muy por debajo de su SMA de 50 periodos (357.29 USD) y de su SMA de 200 periodos (394.78 USD), lo que confirma una tendencia bajista estructural y un entorno macroecon\u00f3mico adverso en su peor a\u00f1o en una d\u00e9cada. Aunque el analista agresivo destaca un RSI en 42.57 y un histograma MACD positivo de 1.13 como se\u00f1ales de agotamiento de la ca\u00edda, y se\u00f1ala compras institucionales como las de Texas, la inercia de la tendencia principal y los vientos en contra de la pol\u00edtica de la Reserva Federal justifican recortar la posici\u00f3n a la mitad para proteger el capital. Lo que cambiar\u00eda esta tesis ser\u00eda una ruptura confirmada al alza de la media m\u00f3vil de 50 periodos acompa\u00f1ada de un debilitamiento sostenido del d\u00f3lar y rendimientos reales.\n\n**Price Target**: not provided\n\n**Time Horizon**: 3-6 months"
       ]
     ],
-    "fecha": "2026-12-17T14:10:56+00:00"
+    "fecha": "2026-12-17T19:51:21+00:00"
   },
   "decidido_cierre": {
     "BTC-USD": "2026-12-16",
     "SPY": "2026-12-16",
-    "GLD": "2026-12-15"
+    "GLD": "2026-12-16"
   }
 }
