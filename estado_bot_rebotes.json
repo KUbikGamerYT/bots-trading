@@ -11,21 +11,21 @@
   "last_bar": "2026-12-16",
   "start": "2026-11-12T19:38:36.588794+00:00",
   "prices": {
-    "EFA": 89.61408280126685
+    "EFA": 89.73543068230825
   },
-  "actualizado": "2026-12-17T00:08:07+00:00",
+  "actualizado": "2026-12-17T01:07:56+00:00",
   "analisis": {
-    "fecha": "2026-12-17T00:08:07+00:00",
+    "fecha": "2026-12-17T01:07:56+00:00",
     "filas": [
       [
         "Desarrollados ex-EE.UU.",
         "cartera",
-        "Comprado tras la ca\u00edda. Vende cuando cierre por encima de su media de 5 sesiones (89.75); ahora 88.92."
+        "Comprado tras la ca\u00edda. Vende cuando cierre por encima de su media de 5 sesiones (89.78); ahora 89.06."
       ],
       [
         "S&P 500",
         "no",
-        "Tendencia alcista, pero RSI(2) 53: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
+        "Por debajo de su media de 200 sesiones (tendencia bajista): no compra ca\u00eddas aqu\u00ed."
       ],
       [
         "Nasdaq 100",
@@ -50,7 +50,7 @@
       [
         "Bonos EE.UU. 20+",
         "no",
-        "Tendencia alcista, pero RSI(2) 35: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
+        "Tendencia alcista, pero RSI(2) 77: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
       ],
       [
         "IBEX 35",
