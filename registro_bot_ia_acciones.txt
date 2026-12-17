@@ -1,9 +1,3 @@
-  Amazon    nota de la IA: Overweight
-           **Rating**: Overweight **Executive Summary**: Inicie una acumulación escalonada de AMZN en el rango actual de $250 - $253, utilizando una asignación controlada del 5% y promediando si toca el soporte de la SMA de 200 días ($248.85). Establezca un sto
-  Google    nota de la IA: Hold
-           **Rating**: Hold **Executive Summary**: Mantener la asignación actual en GOOGL sin incrementar ni reducir la exposición. Evitar comprar el dip técnico dada la debilidad de las medias móviles y la tendencia bajista principal, pero abstenerse de abrir 
-Capital simulado (agente IA acciones): 99.03 €
-  Apple    valor 19.63 €  (-1.8 %)
   Microsoft valor 19.45 €  (-2.7 %)
   Amazon   valor 19.77 €  (-0.3 %)
 --- 16/12/2026 04:08
@@ -598,3 +592,9 @@ Capital simulado (agente IA acciones): 100.62 €
   Microsoft valor 20.01 €  (+0.1 %)
   Amazon   valor 20.23 €  (+2.1 %)
   Google   valor 20.49 €  (+4.1 %)
+--- 17/12/2026 17:23
+Capital simulado (agente IA acciones): 100.73 €
+  Apple    valor 19.42 €  (-2.9 %)
+  Microsoft valor 20.04 €  (+0.2 %)
+  Amazon   valor 20.23 €  (+2.1 %)
+  Google   valor 20.56 €  (+4.4 %)
