@@ -1,7 +1,3 @@
-SPY: 1 trailing bar(s) through 2026-12-14 have no closing price; using 2026-12-11 as the latest close.
-SPY: 1 trailing bar(s) through 2026-12-14 have no closing price; using 2026-12-11 as the latest close.
-SPY: 1 trailing bar(s) through 2026-12-14 have no closing price; using 2026-12-11 as the latest close.
-StockTwits fetch failed for GLD: HTTP Error 403: Forbidden
 Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · GLD: HTTP Error 404: Not Found
 GLD: 1 trailing bar(s) through 2026-12-14 have no closing price; using 2026-12-11 as the latest close.
 Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
@@ -598,3 +594,7 @@ Capital simulado (agente IA): 100.58 €
 Capital simulado (agente IA): 100.57 €
   Oro      valor 33.71 €  (+0.9 %)
   Bitcoin  valor 34.13 €  (+2.9 %)
+--- 17/12/2026 12:54
+Capital simulado (agente IA): 100.63 €
+  Oro      valor 33.71 €  (+0.9 %)
+  Bitcoin  valor 34.18 €  (+3.0 %)
