@@ -1,9 +1,9 @@
 {
   "start": "2026-11-17T00:45:55.426962+00:00",
-  "last_bar": "2026-12-16",
+  "last_bar": "2026-12-17",
   "v4h": 100.0,
   "btc_dentro": false,
-  "ultima_vez": "2026-12-18T02:07:41.359539+00:00",
+  "ultima_vez": "2026-12-18T03:07:47.782112+00:00",
   "cobrado": 0.0,
   "cobros": 0,
   "fase": 1,
@@ -33,7 +33,7 @@
   "prices": {},
   "cash": 9773.70284656024,
   "analisis": {
-    "fecha": "2026-12-18T02:07:41+00:00",
+    "fecha": "2026-12-18T03:07:47+00:00",
     "filas": [
       [
         "Situaci\u00f3n",
@@ -58,25 +58,25 @@
       [
         "S&P 500",
         "no",
-        "Fuera: \u00faltimo cierre 696.15, media de 200 sesiones 734.85."
+        "Fuera: \u00faltimo cierre 719.14, media de 200 sesiones 735.09."
       ],
       [
         "Nasdaq 100",
         "no",
-        "Fuera: \u00faltimo cierre 638.94, media de 200 sesiones 687.62."
+        "Fuera: \u00faltimo cierre 667.39, media de 200 sesiones 687.93."
       ],
       [
         "Oro",
         "no",
-        "Fuera: \u00faltimo cierre 335.09, media de 200 sesiones 392.86."
+        "Fuera: \u00faltimo cierre 339.19, media de 200 sesiones 392.17."
       ],
       [
         "Euro Stoxx 50",
         "no",
-        "Fuera: \u00faltimo cierre 5948.72, media de 200 sesiones 6135.68."
+        "Fuera: \u00faltimo cierre 6051.28, media de 200 sesiones 6136.75."
       ]
     ],
     "resumen": "Simulaci\u00f3n de la prueba FTMO de 10.000 $ con el bot combinado (BTC 4h + \u00edndices y oro). Backtest: ~40-65 % de aprobar las 2 fases en 12 meses, unos 7-8 meses de media."
   },
-  "actualizado": "2026-12-18T02:07:41+00:00"
+  "actualizado": "2026-12-18T03:07:47+00:00"
 }
