@@ -545,7 +545,7 @@ CSS = """
 --pos:#078a55;--neg:#d6283f;--ok-bg:#e1f5ec;--ok:#05663f;--warn-bg:#fff2d2;--warn:#7a5200;--crit-bg:#fde3e6;--crit:#a3182b;
 --neu-bg:#ececf0;--neu:#3a3d44;--accent:#494fdf;--accent-bg:rgba(73,79,223,.12);--white:#0d0e10;--on-white:#fff;--shadow:0 10px 24px rgba(20,22,40,.14)}
 *{box-sizing:border-box}
-html{background:var(--bg)}
+html{background:var(--bg);-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 Inter,"Segoe UI",system-ui,-apple-system,Roboto,sans-serif;
   font-feature-settings:"ss03","cv11";-webkit-font-smoothing:antialiased}
 button{font:inherit;color:inherit}
@@ -584,7 +584,7 @@ button.chip{cursor:pointer}button.chip:hover{color:var(--ink)}
 .cinta button{all:unset;cursor:pointer;margin:0 20px;display:inline-flex;align-items:center;gap:7px}
 .cinta b{color:var(--ink);font-weight:600}.cinta em{font-style:normal;font-weight:600}
 .cinta button:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
-main{min-width:0}
+main{min-width:0;overflow-x:clip}
 .aviso{margin:14px 32px 0;padding:10px 14px;border-radius:12px;background:var(--warn-bg);color:var(--warn)}
 /* ---- cabecera con el número grande (Revolut) ---- */
 .hero{display:grid;grid-template-columns:minmax(300px,360px) minmax(0,1fr);gap:24px;padding:24px 32px 6px;align-items:start}
@@ -715,7 +715,7 @@ td small{display:block;color:var(--ink3);font-size:11px;font-weight:400}
 footer{margin:28px 32px 40px;color:var(--ink3);font-size:12px;line-height:1.6}
 /* ---- gráficos ---- */
 .chart,.graf{position:relative}
-.chart svg,.graf svg{display:block;width:100%;height:auto;overflow:visible}
+.chart svg,.graf svg{display:block;width:100%;height:auto;overflow:visible;touch-action:pan-y}
 .grid line{stroke:var(--line);stroke-width:1}.cero{stroke:var(--ink4);stroke-width:1;stroke-dasharray:3 4}
 .eje{fill:var(--ink3);font-size:11px}
 .ln{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
@@ -728,7 +728,7 @@ footer{margin:28px 32px 40px;color:var(--ink3);font-size:12px;line-height:1.6}
 .dot.tot{fill:var(--tot)}.dot.s1{fill:var(--s1)}.dot.s2{fill:var(--s2)}.dot.s3{fill:var(--s3)}.dot.s4{fill:var(--s4)}.dot.s5{fill:var(--s5)}.dot.s6{fill:var(--s6)}.dot.s7{fill:var(--s7)}.dot.s8{fill:var(--s8)}.dot.s9{fill:var(--s9)}
 .cruz{stroke:var(--ink4);stroke-width:1;stroke-dasharray:3 3}
 .tip{position:absolute;pointer-events:none;display:none;background:var(--card2);color:var(--ink);border:1px solid var(--line3);
-  box-shadow:0 10px 30px rgba(0,0,0,.35);padding:8px 10px;border-radius:10px;font-size:12px;min-width:150px;z-index:2}
+  box-shadow:0 10px 30px rgba(0,0,0,.35);padding:8px 10px;border-radius:10px;font-size:12px;min-width:150px;max-width:calc(100% - 8px);z-index:2}
 .tip .f{color:var(--ink3);margin-bottom:4px}.tip .r{white-space:nowrap;display:flex;justify-content:space-between;gap:12px;font-variant-numeric:tabular-nums}
 .tip .r span{display:inline-flex;align-items:center;gap:6px;color:var(--ink2)}
 .vacio-graf{color:var(--ink3);font-size:13px;padding:30px 12px;text-align:center;border:1px dashed var(--line3);border-radius:10px}
@@ -745,12 +745,39 @@ footer{margin:28px 32px 40px;color:var(--ink3);font-size:12px;line-height:1.6}
 .cmd-p{padding:8px 18px;border-top:1px solid var(--line2);color:var(--ink4);font-size:12px;display:flex;gap:16px}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 /* ---- móvil ---- */
-@media (max-width:1100px){.grid2{grid-template-columns:1fr}.det-grid{grid-template-columns:1fr}}
+@media (max-width:1100px){.grid2{grid-template-columns:minmax(0,1fr)}.det-grid{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:900px){.app{grid-template-columns:1fr}.sb{display:none}.chip.solo-movil{display:inline-flex}
-  .hero{grid-template-columns:1fr}.top,.sec,.grid2{padding-left:16px;padding-right:16px}.hero{padding-left:16px;padding-right:16px}
+  .hero{grid-template-columns:minmax(0,1fr)}.top,.sec,.grid2{padding-left:16px;padding-right:16px}.hero{padding-left:16px;padding-right:16px}
   .det{margin-left:16px;margin-right:16px;padding:14px}.aviso,footer{margin-left:16px;margin-right:16px}
   .grande{font-size:64px;letter-spacing:-3px}.kpis{grid-template-columns:1fr 1fr}
   .is{grid-template-columns:14px minmax(0,1fr) auto 64px}.is .id,.is .lb,.is .spark{display:none}}
+@media (max-width:640px){
+  .top{padding-top:10px;padding-bottom:10px}.top .miga{display:none}.top .r{margin-left:0;width:100%}.chip{padding:6px 11px}
+  .hero{padding-top:18px;gap:16px}.grande{font-size:56px;letter-spacing:-2.5px}.grande span{font-size:28px}
+  .mini b{font-size:16px}
+  .graf-cab{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+  .leyenda{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:2px;-webkit-mask:linear-gradient(90deg,#000 85%,transparent);mask:linear-gradient(90deg,#000 85%,transparent)}
+  .leyenda::-webkit-scrollbar{display:none}.leyenda button{white-space:nowrap}
+  .per{justify-content:flex-start}
+  h2{font-size:21px}.card{width:190px;height:140px}.cv{font-size:23px}
+  .det{padding:14px 12px}.det-cab{gap:8px}.det-val{font-size:28px}.det-nav{width:100%}.det-nav .badge{margin-right:auto}
+  .det-r .an-lista{max-height:none;overflow:visible}
+  .tx{padding:8px 14px}.bh{padding:12px 14px 0}.gh button{padding:3px 7px}
+  /* tablas -> tarjetas: cada fila es un bloque y cada dato lleva su nombre encima */
+  .tabla{overflow:visible}.tabla table,.tabla tbody,.tabla tr,.tabla td{display:block}.tabla thead{display:none}
+  .tabla tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 10px;padding:11px 4px;border-bottom:1px solid var(--line)}
+  .tabla tbody tr:last-child{border-bottom:0}
+  .tabla td{border:0;padding:0;text-align:left!important;white-space:normal!important;overflow-wrap:anywhere;min-width:0}
+  .tabla td::before{content:attr(data-l);display:block;color:var(--ink3);font-size:10.5px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;margin-bottom:1px}
+  .tabla td:first-child{grid-column:1/-1;font-size:14px}.tabla td:first-child::before{display:none}
+  .tabla td:first-child small{display:inline;margin-left:6px}
+  .tabla td:nth-child(5):last-child{grid-column:1/-1}
+  .tabla .barra{margin-left:0}
+  .rve td:first-child{grid-column:1/3}.rve td:last-child{grid-column:3;grid-row:1;text-align:right!important;align-self:center}
+  .rve td:last-child::before{display:none}
+  .rve-box{padding:2px 12px}
+}
+@media (max-width:380px){.grande{font-size:50px}.kpi b{font-size:15px}.chip{font-size:12px}}
 """
 
 JS = r"""
@@ -815,7 +842,7 @@ function multi(box,series,opt){
       marks[i].setAttribute('cx',X(p.t));marks[i].setAttribute('cy',Y(val(p)));
       h+='<div class="r"><span><i class="sw '+s.cls+'" style="margin:0"></i>'+s.name+'</span><b>'+(opt.eur?fmtE(p.e)+' '+opt.m:fmtP(p.v))+'</b></div>';});
     tip.innerHTML=h;tip.style.display='block';
-    var px=x*r.width/W;tip.style.left=Math.max(0,Math.min(px+12,r.width-175))+'px';tip.style.top='8px';
+    var px=x*r.width/W,tw=tip.offsetWidth;tip.style.left=Math.max(0,Math.min(px+14>r.width-tw?px-tw-14:px+14,r.width-tw))+'px';tip.style.top='8px';
   });
   svg.addEventListener('pointerleave',function(){tip.style.display='none';cruz.setAttribute('visibility','hidden');marks.forEach(function(m){m.setAttribute('visibility','hidden');});});
 }
@@ -841,6 +868,9 @@ function spark(box){var pts=conv(JSON.parse(box.dataset.pts));if(pts.length<2)pt
   if(box.dataset.blanco)el('path',{d:d+'L'+(W-2)+','+H+'L2,'+H+'Z','class':'ar blanco'},svg);
   el('path',{d:d,'class':'ln '+c,'vector-effect':'non-scaling-stroke'},svg);}
 $$('.spark').forEach(spark);
+/* nombre de columna en cada celda: en el móvil las tablas se ven como tarjetas */
+$$('table').forEach(function(t){var h=$$('thead th',t).map(function(th){return th.textContent;});
+  $$('tbody tr',t).forEach(function(tr){$$('td',tr).forEach(function(td,i){if(h[i])td.setAttribute('data-l',h[i]);});});});
 /* ---- bot seleccionado: tarjetas, lista, menú, cinta y detalle ---- */
 var dets=$$('.det'),N=dets.length;
 function dibujaDet(){var d=dets[V.sel];if(!d)return;var g=$('.graf',d);
