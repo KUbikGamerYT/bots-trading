@@ -1,7 +1,3 @@
-           **Rating**: Buy **Executive Summary**: Se recomienda ejecutar una compra escalonada en BTC-USD utilizando una asignación estándar de riesgo, con un precio de entrada objetivo entre $45,000 y $46,000. Se debe establecer un stop-loss estricto en $39,40
-  COMPRA Bitcoin  a 41459.12 €  por 33.17 €
-  S&P 500   nota de la IA: Sell
-           **Rating**: Sell **Executive Summary**: Se recomienda una postura de venta (Sell) en SPY, ejecutando la salida de posiciones largas o reduciendo la exposición actual en al menos un 50% de la asignación estándar. La estrategia prioriza la preservación
   Oro       nota de la IA: Hold
            **Rating**: Hold **Executive Summary**: Mantener la posición actual en GLD sin realizar nuevas compras ni ventas precipitadas, preservando la asignación estándar. Establecer stops de protección estrictos utilizando el ATR de 7.75 en caso de una ruptu
 Capital simulado (agente IA): 99.48 €
@@ -597,4 +593,8 @@ Capital simulado (agente IA): 101.16 €
 --- 18/12/2026 06:06
 Capital simulado (agente IA): 100.99 €
   Bitcoin  valor 33.20 €  (+0.1 %)
+  S&P 500  valor 33.71 €  (+3.0 %)
+--- 18/12/2026 06:08
+Capital simulado (agente IA): 101.00 €
+  Bitcoin  valor 33.21 €  (+0.1 %)
   S&P 500  valor 33.71 €  (+3.0 %)
