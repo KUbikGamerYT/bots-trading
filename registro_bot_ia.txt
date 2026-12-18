@@ -1,9 +1,5 @@
 Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
 Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
-Reddit RSS fetch failed for r/Bitcoin+CryptoCurrency+CryptoMarkets · BTC: HTTP Error 404: Not Found
-Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · SPY: HTTP Error 404: Not Found
-Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
-Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
 Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
 Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
 Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
@@ -597,4 +593,8 @@ Capital simulado (agente IA): 101.43 €
 --- 18/12/2026 02:08
 Capital simulado (agente IA): 100.37 €
   Bitcoin  valor 33.68 €  (+1.5 %)
+  S&P 500  valor 32.62 €  (-0.4 %)
+--- 18/12/2026 03:08
+Capital simulado (agente IA): 100.21 €
+  Bitcoin  valor 33.51 €  (+1.0 %)
   S&P 500  valor 32.62 €  (-0.4 %)
