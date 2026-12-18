@@ -598,3 +598,41 @@ Capital simulado (agente IA acciones): 100.98 €
   Microsoft valor 20.03 €  (+0.2 %)
   Amazon   valor 20.33 €  (+2.6 %)
   Google   valor 20.66 €  (+4.9 %)
+--- 18/12/2026 14:20 DECISIÓN DIARIA
+Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · AAPL: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · MSFT: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · NVDA: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · AMZN: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · GOOGL: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Decisión diaria: Apple (cierre del 2026-12-17), Microsoft (cierre del 2026-12-17), Nvidia (cierre del 2026-12-17), Amazon (cierre del 2026-12-17), Google (cierre del 2026-12-17)
+  Apple     nota de la IA: Hold
+           **Rating**: Hold **Executive Summary**: Mantener la posicion actual en AAPL sin desplegar nuevo capital. Esperar una confirmacion tecnica clara de reversion alcista en el MACD y una ruptura de la SMA de 50 periodos antes de realizar nuevas compras. *
+  Microsoft nota de la IA: Hold
+           **Rating**: Hold **Executive Summary**: Mantener la exposición existente y evitar nuevas acumulaciones en MSFT debido a la falta de un catalizador direccional definitivo. Se establece un stop loss dinámico con un búfer de 1.5x ATR en torno a 415.90 y
+  Nvidia    nota de la IA: Hold
+           **Rating**: Hold **Executive Summary**: Mantener una postura neutral en NVDA sin realizar compras netas ni ventas agresivas. Monitorear de cerca la reacción del precio frente a la media móvil y el soporte de corto plazo antes de comprometer nuevo cap
+  Amazon    nota de la IA: Hold
+           **Rating**: Hold **Executive Summary**: Mantener la posición actual en AMZN sin realizar nuevas compras ni incrementar exposición. Se recomienda una estrecha vigilancia sobre el soporte de la media móvil de 200 periodos en 249.48 y la banda inferior 
+  Google    nota de la IA: Hold
+           **Rating**: Hold **Executive Summary**: Mantener la exposición actual en GOOGL sin realizar nuevas ampliaciones de cartera ante la indefinición técnica del activo. Se recomienda una entrada táctica limitada en el rango de $270.00 - $280.00 con un tam
+Capital simulado (agente IA acciones): 100.94 €
+  Apple    valor 19.47 €  (-2.7 %)
+  Microsoft valor 20.02 €  (+0.1 %)
+  Amazon   valor 20.32 €  (+2.5 %)
+  Google   valor 20.65 €  (+4.8 %)
