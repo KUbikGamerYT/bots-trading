@@ -1,8 +1,4 @@
   Oro      valor 33.70 €  (+0.8 %)
-  Bitcoin  valor 32.88 €  (-0.9 %)
---- 16/12/2026 10:23
-Capital simulado (agente IA): 99.06 €
-  Oro      valor 33.70 €  (+0.8 %)
   Bitcoin  valor 32.62 €  (-1.7 %)
 --- 16/12/2026 10:38
 Capital simulado (agente IA): 99.09 €
@@ -598,3 +594,7 @@ Capital simulado (agente IA): 100.83 €
 Capital simulado (agente IA): 100.88 €
   Bitcoin  valor 33.06 €  (-0.3 %)
   S&P 500  valor 33.74 €  (+3.1 %)
+--- 18/12/2026 11:53
+Capital simulado (agente IA): 101.06 €
+  Bitcoin  valor 33.23 €  (+0.2 %)
+  S&P 500  valor 33.75 €  (+3.1 %)
