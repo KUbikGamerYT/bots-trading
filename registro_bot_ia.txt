@@ -1,7 +1,3 @@
-Capital simulado (agente IA): 99.49 €
-  Oro      valor 33.58 €  (+0.5 %)
---- 16/12/2026 03:31 DECISIÓN DIARIA
-Reddit RSS 429 for r/Bitcoin+CryptoCurrency+CryptoMarkets · BTC — backing off 59.7s then retrying once
 Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
 Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
 Reddit RSS fetch failed for r/Bitcoin+CryptoCurrency+CryptoMarkets · BTC: HTTP Error 404: Not Found
@@ -598,3 +594,7 @@ Capital simulado (agente IA): 101.22 €
 Capital simulado (agente IA): 101.43 €
   Bitcoin  valor 33.63 €  (+1.4 %)
   S&P 500  valor 33.72 €  (+3.0 %)
+--- 18/12/2026 02:08
+Capital simulado (agente IA): 100.37 €
+  Bitcoin  valor 33.68 €  (+1.5 %)
+  S&P 500  valor 32.62 €  (-0.4 %)
