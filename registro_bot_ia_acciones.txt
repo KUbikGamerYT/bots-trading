@@ -1,11 +1,5 @@
 Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
 Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
-Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
-Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · NVDA: HTTP Error 404: Not Found
-Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
-Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
-Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
-Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
 Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · AMZN: HTTP Error 404: Not Found
 Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
 Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
@@ -593,6 +587,12 @@ Capital simulado (agente IA acciones): 100.80 €
   Amazon   valor 20.29 €  (+2.3 %)
   Google   valor 20.61 €  (+4.7 %)
 --- 19/12/2026 02:10
+Capital simulado (agente IA acciones): 100.80 €
+  Apple    valor 19.43 €  (-2.8 %)
+  Microsoft valor 19.99 €  (-0.1 %)
+  Amazon   valor 20.29 €  (+2.3 %)
+  Google   valor 20.61 €  (+4.7 %)
+--- 19/12/2026 03:08
 Capital simulado (agente IA acciones): 100.80 €
   Apple    valor 19.43 €  (-2.8 %)
   Microsoft valor 19.99 €  (-0.1 %)
