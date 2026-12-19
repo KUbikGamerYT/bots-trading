@@ -598,3 +598,45 @@ Capital simulado (agente IA acciones): 102.97 €
   Microsoft valor 20.69 €  (+3.5 %)
   Amazon   valor 20.79 €  (+4.9 %)
   Google   valor 20.92 €  (+6.2 %)
+--- 19/12/2026 13:46 DECISIÓN DIARIA
+Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · AAPL: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · MSFT: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · NVDA: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · AMZN: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · GOOGL: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Decisión diaria: Apple (cierre del 2026-12-18), Microsoft (cierre del 2026-12-18), Nvidia (cierre del 2026-12-18), Amazon (cierre del 2026-12-18), Google (cierre del 2026-12-18)
+  Apple     nota de la IA: Hold
+           **Rating**: Hold **Executive Summary**: Mantener la posicion actual de AAPL sin realizar adiciones ni recortes, respetando una asignacion estandar de cartera dentro de la zona de consolidacion de 332.00 a 338.00 USD. Se establece un stop-loss estrict
+  Microsoft nota de la IA: Hold
+           **Rating**: Hold **Executive Summary**: Mantener la posición actual en MSFT sin realizar nuevas compras ni ventas. Se recomienda vigilar la capacidad de la acción para consolidarse por encima de la media móvil de 200 periodos en 447.95 y esperar una 
+  Nvidia    nota de la IA: Overweight
+           **Rating**: Overweight **Executive Summary**: Inicia una acumulación gradual de NVDA mediante órdenes limitadas cercanas a los 140.50 USD. Asigna una posición moderada equivalente al 75% de una asignación estándar, protegiendo el capital con un stop-
+  COMPRA Nvidia   a 132.63 €  por 20.48 €
+  Amazon    nota de la IA: Overweight
+           **Rating**: Overweight **Executive Summary**: Inicie una posición escalonada en AMZN utilizando el nivel actual de 264.38 USD con una asignación prudente del 75%. Coloque un stop-loss protector en 255.97 USD y apunte a un objetivo de toma de benefici
+  Google    nota de la IA: Hold
+           **Rating**: Hold **Executive Summary**: Mantener la exposición actual en GOOGL sin incrementar posiciones compradoras, equilibrando los riesgos estructurales bajistas con el reciente rebote técnico. Establecer un stop-loss estricto en 262.00 respalda
+Capital simulado (agente IA acciones): 102.93 €
+  Apple    valor 20.08 €  (+0.4 %)
+  Microsoft valor 20.69 €  (+3.5 %)
+  Amazon   valor 20.79 €  (+4.9 %)
+  Google   valor 20.92 €  (+6.2 %)
+  Nvidia   valor 20.44 €  (-0.2 %)
