@@ -1,9 +1,3 @@
-           (se reintentará en la próxima ejecución diaria)
-  Microsoft nota de la IA: Overweight
-           **Rating**: Overweight **Executive Summary**: Inicie compras escalonadas de MSFT para incrementar gradualmente la exposición aprovechando la sobreventa actual cercana a la banda inferior de Bollinger (416.18). Utilice un tamaño de posición prudente d
-  Nvidia    nota de la IA: Hold
-           **Rating**: Hold **Executive Summary**: Mantener la posición actual en NVDA sin incrementar la exposición larga ni abrir nuevas posiciones hasta obtener confirmación técnica. La estrategia requiere esperar una recuperación sostenible de la EMA de 10 
-  Amazon    nota de la IA: Hold
            **Rating**: Hold **Executive Summary**: Mantener la exposición actual en AMZN sin abrir nuevas posiciones (0% de asignación adicional). Monitorear de cerca si el precio respeta el soporte de la SMA de 200 días en 249.26 o si rompe hacia la banda infe
   Google    nota de la IA: Overweight
            **Rating**: Overweight **Executive Summary**: Ejecutar una entrada fraccionada en GOOGL aprovechando el nivel actual de sobreventa en 266.00, asignando inicialmente un 50% de la asignación estándar prevista para mitigar la presión técnica a corto pla
@@ -593,6 +587,12 @@ Capital simulado (agente IA acciones): 102.50 €
   Amazon   valor 20.67 €  (+4.3 %)
   Google   valor 20.80 €  (+5.6 %)
 --- 19/12/2026 05:08
+Capital simulado (agente IA acciones): 102.50 €
+  Apple    valor 19.97 €  (-0.2 %)
+  Microsoft valor 20.58 €  (+2.9 %)
+  Amazon   valor 20.67 €  (+4.3 %)
+  Google   valor 20.80 €  (+5.6 %)
+--- 19/12/2026 05:59
 Capital simulado (agente IA acciones): 102.50 €
   Apple    valor 19.97 €  (-0.2 %)
   Microsoft valor 20.58 €  (+2.9 %)
