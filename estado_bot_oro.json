@@ -30,11 +30,11 @@
     }
   },
   "prices": {
-    "ORO": 3675.10009765625
+    "ORO": 3677.89990234375
   },
-  "actualizado": "2026-12-19T06:08:15+00:00",
+  "actualizado": "2026-12-19T06:09:50+00:00",
   "analisis": {
-    "fecha": "2026-12-19T06:08:15+00:00",
+    "fecha": "2026-12-19T06:09:50+00:00",
     "filas": [
       [
         "Oro",
@@ -42,6 +42,6 @@
         "Posici\u00f3n en corto (apuesta a que baja) desde 3688.10. Stop 3714.92, objetivo final 3607.63. Cierra antes si sale la se\u00f1al contraria."
       ]
     ],
-    "resumen": "Opera cuando las medias de 5 y 13 velas de 4h se cruzan con una vela que lo confirma. \u00daltima vela cerrada: 18/12 20:00 UTC, cierre 3675.10."
+    "resumen": "Opera cuando las medias de 5 y 13 velas de 4h se cruzan con una vela que lo confirma. \u00daltima vela cerrada: 18/12 20:00 UTC, cierre 3677.90."
   }
 }
