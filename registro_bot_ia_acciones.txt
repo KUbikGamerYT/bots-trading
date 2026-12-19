@@ -1,11 +1,5 @@
 Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
 Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
-Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · AMZN: HTTP Error 404: Not Found
-Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
-Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
-Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · GOOGL: HTTP Error 404: Not Found
-Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
-Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
 Decisión diaria: Apple (cierre del 2026-12-16), Microsoft (cierre del 2026-12-16), Nvidia (cierre del 2026-12-16), Amazon (cierre del 2026-12-16), Google (cierre del 2026-12-16)
   Apple    fallo de la IA, reintento en 2 min: GoogleAPIError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. S
   Apple     nota de la IA: ERROR
@@ -598,3 +592,9 @@ Capital simulado (agente IA acciones): 100.80 €
   Microsoft valor 19.99 €  (-0.1 %)
   Amazon   valor 20.29 €  (+2.3 %)
   Google   valor 20.61 €  (+4.7 %)
+--- 19/12/2026 04:08
+Capital simulado (agente IA acciones): 102.50 €
+  Apple    valor 19.97 €  (-0.2 %)
+  Microsoft valor 20.58 €  (+2.9 %)
+  Amazon   valor 20.67 €  (+4.3 %)
+  Google   valor 20.80 €  (+5.6 %)
