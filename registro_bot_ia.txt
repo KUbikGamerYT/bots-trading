@@ -1,6 +1,3 @@
-  COMPRA S&P 500  a 650.71 €  por 32.74 €
-  Oro      fallo de la IA, reintento en 2 min: GoogleAPIError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. S
-  Oro       nota de la IA: ERROR
            GoogleAPIError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
            (se reintentará en la próxima ejecución diaria)
 Capital simulado (agente IA): 100.38 €
@@ -596,5 +593,8 @@ Capital simulado (agente IA): 103.66 €
 Capital simulado (agente IA): 103.66 €
   S&P 500  valor 34.30 €  (+4.8 %)
 --- 20/12/2026 13:08
+Capital simulado (agente IA): 103.66 €
+  S&P 500  valor 34.30 €  (+4.8 %)
+--- 20/12/2026 13:09
 Capital simulado (agente IA): 103.66 €
   S&P 500  valor 34.30 €  (+4.8 %)
