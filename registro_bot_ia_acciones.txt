@@ -1,10 +1,3 @@
-  Amazon    nota de la IA: Hold
-           **Rating**: Hold **Executive Summary**: Mantener la posición actual en AMZN sin realizar nuevas compras ni incrementar exposición. Se recomienda una estrecha vigilancia sobre el soporte de la media móvil de 200 periodos en 249.48 y la banda inferior 
-  Google    nota de la IA: Hold
-           **Rating**: Hold **Executive Summary**: Mantener la exposición actual en GOOGL sin realizar nuevas ampliaciones de cartera ante la indefinición técnica del activo. Se recomienda una entrada táctica limitada en el rango de $270.00 - $280.00 con un tam
-Capital simulado (agente IA acciones): 100.94 €
-  Apple    valor 19.47 €  (-2.7 %)
-  Microsoft valor 20.02 €  (+0.1 %)
   Amazon   valor 20.32 €  (+2.5 %)
   Google   valor 20.65 €  (+4.8 %)
 --- 18/12/2026 14:39
@@ -592,6 +585,13 @@ Capital simulado (agente IA acciones): 102.93 €
   Google   valor 20.92 €  (+6.2 %)
   Nvidia   valor 20.44 €  (-0.2 %)
 --- 20/12/2026 15:08
+Capital simulado (agente IA acciones): 102.93 €
+  Apple    valor 20.08 €  (+0.4 %)
+  Microsoft valor 20.69 €  (+3.5 %)
+  Amazon   valor 20.79 €  (+4.9 %)
+  Google   valor 20.92 €  (+6.2 %)
+  Nvidia   valor 20.44 €  (-0.2 %)
+--- 20/12/2026 15:25
 Capital simulado (agente IA acciones): 102.93 €
   Apple    valor 20.08 €  (+0.4 %)
   Microsoft valor 20.69 €  (+3.5 %)
