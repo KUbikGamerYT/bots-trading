@@ -9,41 +9,41 @@
     }
   },
   "last_bar": "2026-12-20",
-  "ultima_decision": "2026-12-19T12:45:07+00:00",
+  "ultima_decision": "2026-12-20T12:50:53+00:00",
   "start": "2026-11-12T20:02:09.612120+00:00",
   "prices": {
     "SPY": 681.7826466369258
   },
-  "actualizado": "2026-12-20T12:09:57+00:00",
+  "actualizado": "2026-12-20T12:50:53+00:00",
   "decididos": {
-    "BTC-USD": "2026-12-19T12:40:38+00:00",
-    "SPY": "2026-12-19T12:43:40+00:00",
-    "GLD": "2026-12-19T12:45:07+00:00"
+    "BTC-USD": "2026-12-20T12:46:49+00:00",
+    "SPY": "2026-12-20T12:48:55+00:00",
+    "GLD": "2026-12-20T12:50:53+00:00"
   },
   "analisis": {
     "resumen": "\u00daltimo an\u00e1lisis del equipo de IAs para cada activo (se renueva cada d\u00eda: Bitcoin a diario, S&P 500 y oro cada d\u00eda de bolsa).",
     "filas": [
       [
         "Bitcoin",
-        "no",
-        "Nota de la IA: Sell (vende / no compra). An\u00e1lisis del 2026-12-18:\n\n**Rating**: Sell\n\n**Executive Summary**: Reducir la exposici\u00f3n en BTC-USD en un 50% de la asignaci\u00f3n est\u00e1ndar a los precios actuales cercanos a 45,702.83 USD para proteger el capital frente a la tendencia bajista correctiva. Evitar nuevas compras especulativas y mantener \u00f3rdenes de control de riesgo estrictas ante la alta volatilidad y el riesgo de perforar el soporte cr\u00edtico de 43,817.82 USD.\n\n**Investment Thesis**: La tesis bajista se impone de manera contundente al analizar la estructura macroecon\u00f3mica y t\u00e9cnica del activo. Como se\u00f1ala el analista conservador y respalda la postura neutral, el precio cotiza dr\u00e1sticamente por debajo de sus medias m\u00f3viles clave (SMA de 50 en 60,820.38 y SMA de 200 en 68,996.29), lo que invalida las esperanzas de un rebote r\u00e1pido sustentado \u00fanicamente en un RSI de 33.36 o un histograma MACD menor. Asimismo, un ATR extremo de 3,044.62 y las presiones estacionales negativas del mes de diciembre aumentan considerablemente la vulnerabilidad hacia la banda inferior de Bollinger en 38,083.83 USD. La evidencia demuestra que la tendencia correctiva profunda y el riesgo de ruptura superan con creces los argumentos especulativos del analista agresivo, justificando plenamente una salida parcial y una postura de venta t\u00e1ctica. Lo que cambiar\u00eda esta tesis ser\u00eda la recuperaci\u00f3n sostenida de las medias m\u00f3viles a medio plazo y la consolidaci\u00f3n de un suelo de volumen s\u00f3lido por encima de los soportes clave.\n\n**Price Target**: 38083.83\n\n**Time Horizon**: 1-3 months"
+        "cerca",
+        "Nota de la IA: Hold (no toca nada). An\u00e1lisis del 2026-12-19:\n\n**Rating**: Hold\n\n**Executive Summary**: Mantener la posici\u00f3n actual en BTC-USD sin realizar nuevas entradas en largo. Es necesario asegurar un stop loss estricto por debajo de los $43,000 debido a la alta volatilidad (ATR de $2,951.58), esperando una recuperaci\u00f3n estructural por encima de los $50,000 o la Banda Media de Bollinger en $48,556.47 antes de incrementar exposici\u00f3n.\n\n**Investment Thesis**: La decisi\u00f3n de mantener se basa en que la evidencia sigue equilibrada entre un rebote t\u00e9cnico de corto plazo y una tendencia bajista estructural s\u00f3lida a medio plazo. Aunque el analista agresivo destaca la salida del RSI desde sobreventa (37.86), un giro positivo en el histograma del MACD (+603.58) y un soporte din\u00e1mico en la EMA de 10 periodos ($46,492.18) y el VWMA ($46,491.49), el analista conservador y el neutral argumentan con mayor solidez que el activo cotiza muy por debajo de las medias m\u00f3viles clave de 50 y 200 periodos ($60,217.35 y $68,898.01). Adem\u00e1s, los riesgos estacionales negativos de fin de a\u00f1o y el sentimiento institucional 'Mildly Bearish' advierten sobre posibles trampas alcistas. Lo que cambiar\u00eda esta postura hacia un sesgo de compra o sobreponderaci\u00f3n ser\u00eda una ruptura consolidada por encima de la Banda Media de Bollinger en $48,556.47 y una reconquista firme de la media m\u00f3vil de 50 periodos.\n\n**Price Target**: not provided\n\n**Time Horizon**: 3-6 months"
       ],
       [
         "S&P 500",
         "cartera",
-        "Nota de la IA: Hold (no toca nada). An\u00e1lisis del 2026-12-18:\n\n**Rating**: Hold\n\n**Executive Summary**: Mantener la asignaci\u00f3n actual en SPY sin incrementar la exposici\u00f3n neta debido a un equilibrio entre los flujos t\u00e9cnicos alcistas de corto plazo y las presiones macroecon\u00f3micas estructurales. Operar dentro del rango de entrada de 715.00 a 727.00, protegiendo con un stop loss en 701.00 y buscando beneficios entre 745.00 y 747.00.\n\n**Investment Thesis**: La evidencia recopilada por el analista alcista muestra un rebote t\u00e9cnico s\u00f3lido desde 727.39, un RSI en recuperaci\u00f3n neutral-alcista (52.40), un cruce MACD alcista y proyecciones de una inyecci\u00f3n institucional de hasta $140 mil millones por rebalanceo de fin de a\u00f1o. Sin embargo, el analista conservador fundamenta correctamente que SPY sigue cotizando por debajo de sus medias m\u00f3viles clave de 50 periodos (739.63) y de 200 periodos (731.55), operando en un entorno de tipos de inter\u00e9s restrictivos para 2027 y con una alta volatilidad reflejada en un ATR de 13.62 bajo condiciones de quad witching. Tras sopesar ambas posturas, la evidencia se mantiene equilibrada entre el impulso t\u00e1ctico de corto plazo y la debilidad macroecon\u00f3mica de medio plazo, justificando una postura neutral de mantenimiento. Un cambio de tendencia requerir\u00eda la ruptura confirmada de las medias m\u00f3viles clave y la superaci\u00f3n de las resistencias t\u00e9cnicas.\n\n**Price Target**: 746.0\n\n**Time Horizon**: 1-3 months"
+        "Nota de la IA: Hold (no toca nada). An\u00e1lisis del 2026-12-19:\n\n**Rating**: Hold\n\n**Executive Summary**: Mantener la exposici\u00f3n actual en SPY sin incrementar ni reducir la posici\u00f3n existente. Esperar a una ruptura confirmada y con fuerte volumen por encima de la media m\u00f3vil de 200 d\u00edas ($731.55) y la SMA de 50 d\u00edas ($739.63) antes de comprometer nuevo capital.\n\n**Investment Thesis**: La decisi\u00f3n de mantener una postura neutral y de espera se basa en la confrontaci\u00f3n equilibrada de argumentos t\u00e9cnicos y macroecon\u00f3micos presentados en el debate. Por un lado, el analista agresivo destaca catalizadores s\u00f3lidos como los flujos institucionales de rebalanceo proyectados en hasta 140 mil millones de d\u00f3lares y un rebote t\u00e9cnico desde los m\u00ednimos de $686.33 hasta los $727.39, respaldado por un histograma MACD positivo de +1.10 y un RSI neutral en 52.39. Por otro lado, los analistas conservador y neutral argumentan con firmeza que el precio de SPY contin\u00faa operando por debajo de resistencias estructurales clave, como la media m\u00f3vil de 200 d\u00edas ($731.55) y la de 50 d\u00edas ($739.63), mientras que el MACD general permanece profundamente en terreno negativo (-8.69) en un entorno de alta volatilidad (ATR de $13.62) y presiones macroecon\u00f3micas mixtas. La evidencia actual muestra un equilibrio entre las se\u00f1ales de alivio a corto plazo y la tendencia de fondo bajista o lateral, lo que justifica no forzar una entrada agresiva ni abdicar de la vigilancia t\u00e1ctica hasta que ocurra una ruptura consolidada.\n\n**Price Target**: not provided\n\n**Time Horizon**: 3-6 meses"
       ],
       [
         "Oro",
         "no",
-        "Nota de la IA: Underweight (vende / no compra). An\u00e1lisis del 2026-12-18:\n\n**Rating**: Underweight\n\n**Executive Summary**: Reducir gradualmente la exposici\u00f3n actual en GLD o recortar posiciones existentes en un 50% de la asignaci\u00f3n est\u00e1ndar. Evitar compras en el rango actual de 333 - 337 USD y aprovechar rebotes t\u00e9cnicos hacia la EMA de 10 d\u00edas en 338.45 USD para aligerar carga, manteniendo una vigilancia estricta sobre el soporte inferior en 322.00 USD.\n\n**Investment Thesis**: El an\u00e1lisis conjunto demuestra que, aunque GLD cuenta con un respaldo institucional a largo plazo, el contexto t\u00e9cnico y macroecon\u00f3mico a corto plazo inclina la balanza hacia la cautela defensiva. El analista agresivo se\u00f1ala correctamente la tendencia bajista y el impulso con un RSI de 42.53 y precios cotizando por debajo de sus medias m\u00f3viles clave de 50 d\u00edas (355.66 USD) y 200 d\u00edas (393.46 USD), lo que justifica una reducci\u00f3n de exposici\u00f3n. Sin embargo, dado que se trata de un activo refugio con riesgos de rebotes violentos se\u00f1alados por los analistas conservador y neutral, no se justifica una venta total agresiva (Sell), sino una desinversi\u00f3n moderada y escalonada (Underweight) para proteger el capital de la firma sin asumir riesgos excesivos.\n\n**Price Target**: 322.0\n\n**Time Horizon**: 3-6 months"
+        "Nota de la IA: Underweight (vende / no compra). An\u00e1lisis del 2026-12-19:\n\n**Rating**: Underweight\n\n**Executive Summary**: Reducir gradualmente la exposici\u00f3n actual en GLD aprovechando cualquier repunte t\u00e1ctico hacia la EMA de 10 (338.45 USD) o la banda media de Bollinger (336.82 USD). Se recomienda un tama\u00f1o de posici\u00f3n inferior al est\u00e1ndar y un stop-loss din\u00e1mico basado en el ATR (7.47) para proteger el capital ante la tendencia bajista de mediano plazo.\n\n**Investment Thesis**: La decisi\u00f3n est\u00e1 fundamentada en la s\u00f3lida evidencia t\u00e9cnica y macroecon\u00f3mica expuesta por el analista conservador y respaldada por la s\u00edntesis del Research Manager. El activo cotiza a 333.99 USD, muy por debajo de su media m\u00f3vil de 50 periodos (355.66 USD) y de la media m\u00f3vil de 200 periodos (393.46 USD), operando adem\u00e1s en la mitad inferior de las Bandas de Bollinger. Aunque el analista agresivo se\u00f1ala un leve alivio en el histograma MACD (+0.83) y un RSI de 42.53 como indicios de suelo, la l\u00ednea principal del MACD profundamente en terreno negativo (-4.76) y la persistencia de un entorno macroecon\u00f3mico restrictivo con altas tasas de inter\u00e9s anulan la hip\u00f3tesis de un giro alcista inminente. El escenario cambiar\u00eda y obligar\u00eda a reconsiderar la postura si se observa una consolidaci\u00f3n sostenible por encima de las medias m\u00f3viles clave y un cambio de tendencia en el sesgo macroecon\u00f3mico de la Reserva Federal.\n\n**Price Target**: 322.14\n\n**Time Horizon**: 1-3 meses"
       ]
     ],
-    "fecha": "2026-12-19T12:45:07+00:00"
+    "fecha": "2026-12-20T12:50:53+00:00"
   },
   "decidido_cierre": {
-    "BTC-USD": "2026-12-18",
-    "SPY": "2026-12-18",
-    "GLD": "2026-12-18"
+    "BTC-USD": "2026-12-19",
+    "SPY": "2026-12-19",
+    "GLD": "2026-12-19"
   }
 }
