@@ -1,6 +1,3 @@
-  S&P 500  valor 33.50 €  (+2.3 %)
---- 17/12/2026 17:23
-Capital simulado (agente IA): 101.43 €
   Oro      valor 33.86 €  (+1.3 %)
   Bitcoin  valor 34.02 €  (+2.6 %)
   S&P 500  valor 33.55 €  (+2.5 %)
@@ -596,5 +593,8 @@ Crumb fetch rate-limited (HTTP 429), continuing without crumb
 Capital simulado (agente IA): 103.66 €
   S&P 500  valor 34.30 €  (+4.8 %)
 --- 20/12/2026 18:08
+Capital simulado (agente IA): 103.66 €
+  S&P 500  valor 34.30 €  (+4.8 %)
+--- 20/12/2026 18:09
 Capital simulado (agente IA): 103.66 €
   S&P 500  valor 34.30 €  (+4.8 %)
