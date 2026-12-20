@@ -4,9 +4,9 @@
   "last_bar": "2026-12-20",
   "start": "2026-11-12T19:38:36.588794+00:00",
   "prices": {},
-  "actualizado": "2026-12-20T23:08:10+00:00",
+  "actualizado": "2026-12-20T23:27:52+00:00",
   "analisis": {
-    "fecha": "2026-12-20T23:08:10+00:00",
+    "fecha": "2026-12-20T23:27:52+00:00",
     "filas": [
       [
         "S&P 500",
@@ -41,7 +41,7 @@
       [
         "Bonos EE.UU. 20+",
         "no",
-        "Tendencia alcista, pero RSI(2) 55: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
+        "Tendencia alcista, pero RSI(2) 56: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
       ],
       [
         "IBEX 35",
