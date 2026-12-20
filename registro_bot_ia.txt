@@ -1,6 +1,3 @@
-  S&P 500  fallo de la IA, reintento en 2 min: GoogleAPIError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. S
-  S&P 500   nota de la IA: Overweight
-           **Rating**: Overweight **Executive Summary**: Inicie una acumulación gradual en SPY utilizando una asignación moderada del 50% de la asignación estándar para aprovechar la sobreventa extrema actual. Establezca un stop loss estricto en 675.0 y escale 
   COMPRA S&P 500  a 650.71 €  por 32.74 €
   Oro      fallo de la IA, reintento en 2 min: GoogleAPIError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. S
   Oro       nota de la IA: ERROR
@@ -596,5 +593,8 @@ Capital simulado (agente IA): 103.66 €
 Capital simulado (agente IA): 103.66 €
   S&P 500  valor 34.30 €  (+4.8 %)
 --- 20/12/2026 12:08
+Capital simulado (agente IA): 103.66 €
+  S&P 500  valor 34.30 €  (+4.8 %)
+--- 20/12/2026 13:08
 Capital simulado (agente IA): 103.66 €
   S&P 500  valor 34.30 €  (+4.8 %)
