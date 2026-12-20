@@ -1,27 +1,3 @@
-           GoogleAPIError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-           (se reintentará en la próxima ejecución diaria)
-Capital simulado (agente IA): 100.38 €
-  Oro      valor 33.70 €  (+0.8 %)
-  Bitcoin  valor 33.98 €  (+2.4 %)
-  S&P 500  valor 32.71 €  (-0.1 %)
---- 17/12/2026 15:42
-Capital simulado (agente IA): 100.98 €
-  Oro      valor 33.85 €  (+1.3 %)
-  Bitcoin  valor 33.83 €  (+2.0 %)
-  S&P 500  valor 33.29 €  (+1.7 %)
---- 17/12/2026 15:53
-Capital simulado (agente IA): 101.28 €
-  Oro      valor 33.87 €  (+1.3 %)
-  Bitcoin  valor 34.02 €  (+2.6 %)
-  S&P 500  valor 33.39 €  (+2.0 %)
---- 17/12/2026 16:08
-Capital simulado (agente IA): 101.40 €
-  Oro      valor 33.76 €  (+1.0 %)
-  Bitcoin  valor 34.15 €  (+3.0 %)
-  S&P 500  valor 33.48 €  (+2.3 %)
---- 17/12/2026 16:23
-Capital simulado (agente IA): 101.17 €
-  Oro      valor 33.79 €  (+1.1 %)
   Bitcoin  valor 33.92 €  (+2.3 %)
   S&P 500  valor 33.46 €  (+2.2 %)
 --- 17/12/2026 16:38
@@ -617,5 +593,8 @@ Decisión diaria: Bitcoin (cierre del 2026-12-19), S&P 500 (cierre del 2026-12-1
            **Rating**: Hold **Executive Summary**: Mantener la exposición actual en SPY sin incrementar ni reducir la posición existente. Esperar a una ruptura confirmada y con fuerte volumen por encima de la media móvil de 200 días ($731.55) y la SMA de 50 día
   Oro       nota de la IA: Underweight
            **Rating**: Underweight **Executive Summary**: Reducir gradualmente la exposición actual en GLD aprovechando cualquier repunte táctico hacia la EMA de 10 (338.45 USD) o la banda media de Bollinger (336.82 USD). Se recomienda un tamaño de posición inf
+Capital simulado (agente IA): 103.66 €
+  S&P 500  valor 34.30 €  (+4.8 %)
+--- 20/12/2026 14:08
 Capital simulado (agente IA): 103.66 €
   S&P 500  valor 34.30 €  (+4.8 %)
