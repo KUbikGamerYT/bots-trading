@@ -1,6 +1,4 @@
 Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,773.70 $, intento 1
---- 16/12/2026 13:22
-Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,773.70 $, intento 1
 --- 16/12/2026 13:37
 Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,773.70 $, intento 1
 --- 16/12/2026 13:52
@@ -598,3 +596,5 @@ La IA ya analizó el último cierre de los 5 activos propios. Nada que hacer.
 Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 9,988.40 $, intento 1
 --- 21/12/2026 17:22
 Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 9,981.09 $, intento 1
+--- 21/12/2026 17:37
+Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 9,978.76 $, intento 1

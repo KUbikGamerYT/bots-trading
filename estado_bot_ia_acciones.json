@@ -36,13 +36,13 @@
   "ultima_decision": "2026-12-20T12:59:45+00:00",
   "start": "2026-12-12T13:08:10.337014+00:00",
   "prices": {
-    "AAPL": 318.37910844151645,
-    "MSFT": 434.002198077923,
-    "AMZN": 249.67009127934347,
-    "GOOGL": 272.8096531977158,
-    "NVDA": 132.0861015152222
+    "AAPL": 317.71003841366684,
+    "MSFT": 433.8512736348311,
+    "AMZN": 249.9987154601698,
+    "GOOGL": 272.61120748749045,
+    "NVDA": 132.18957277132006
   },
-  "actualizado": "2026-12-21T16:23:18+00:00",
+  "actualizado": "2026-12-21T16:38:27+00:00",
   "analisis": {
     "resumen": "\u00daltimo an\u00e1lisis del equipo de IAs para cada empresa (se renueva cada d\u00eda de bolsa).",
     "filas": [
