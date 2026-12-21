@@ -2,9 +2,9 @@
   "start": "2026-12-21T09:43:28.352089+00:00",
   "cobrado": 0.0,
   "cobros": 0,
-  "ultima_vela": "2026-12-21T14:00:00+00:00",
+  "ultima_vela": "2026-12-21T14:30:00+00:00",
   "fase": 1,
-  "balance": 9999.015971073348,
+  "balance": 9998.329083951423,
   "positions": {
     "BTC-USD": {
       "units": 0.021827758038327694,
@@ -12,25 +12,16 @@
       "time": "2026-12-21 12:00",
       "stop": 40500.2165,
       "motivo": "IA: Overweight (2026-12-20)"
-    }
-  },
-  "pendientes": {
+    },
     "QQQ": {
-      "nota": "Overweight",
-      "fecha": "2026-12-18",
-      "desde": "2026-12-21T10:04:48+00:00"
-    },
-    "USO": {
-      "nota": "Underweight",
-      "fecha": "2026-12-18",
-      "desde": "2026-12-21T10:04:48+00:00"
-    },
-    "FXE": {
-      "nota": "Underweight",
-      "fecha": "2026-12-18",
-      "desde": "2026-12-21T10:04:48+00:00"
+      "units": 3.3672669171486396,
+      "entry": 679.9650268554688,
+      "time": "2026-12-21 15:30",
+      "stop": 650.2674,
+      "motivo": "IA: Overweight (2026-12-18)"
     }
   },
+  "pendientes": {},
   "inicio_fase": "2026-12-21",
   "dias_op": [
     "2026-12-21"
@@ -93,16 +84,17 @@
     "FXE": "2026-12-18 Underweight"
   },
   "prices": {
-    "BTC-USD": 45062.73828125
+    "BTC-USD": 44960.44140625,
+    "QQQ": 675.7999877929688
   },
-  "cash": 9014.98704442168,
+  "cash": 6724.676417551249,
   "analisis": {
-    "fecha": "2026-12-21T15:22:48+00:00",
+    "fecha": "2026-12-21T15:37:44+00:00",
     "filas": [
       [
         "Situaci\u00f3n",
         "cerca",
-        "Fase 1 (objetivo +10 %). Cuenta: 9.999 $, faltan 1.001 $ para el objetivo (11.000 $). D\u00edas con operaciones en esta fase: 1 (m\u00ednimo 4)."
+        "Fase 1 (objetivo +10 %). Cuenta: 9.982 $, faltan 1.018 $ para el objetivo (11.000 $). D\u00edas con operaciones en esta fase: 1 (m\u00ednimo 4)."
       ],
       [
         "L\u00edmites",
@@ -131,8 +123,8 @@
       ],
       [
         "Nasdaq 100",
-        "si",
-        "Orden pendiente: se ejecuta en la pr\u00f3xima vela de 1 hora. \u00daltima nota de la IA: Overweight (cierre del 2026-12-18).\n\n**Rating**: Overweight\n\n**Executive Summary**: Se adopta una recomendaci\u00f3n de Overweight sobre QQQ para capturar el impulso alcista actual mediante una posici\u00f3n moderada y escalonada. Se sugiere entrar cerca de los niveles actuales de 677.90 o en correcciones hacia la banda media de Bollinger en 648.34, utilizando un stop loss defensivo en 642.34 y un horizonte temporal de corto a mediano plazo.\n\n**Investment Thesis**: La tesis alcista se impone gracias al s\u00f3lido rebote t\u00e9cnico desde los m\u00ednimos de 626.53 hasta los 677.90, respaldado por un RSI neutral-alcista de 56.17 y un histograma MACD positivo de +4.26 que neutraliza la presi\u00f3n vendedora institucional a corto plazo. Aunque los analistas conservadores se\u00f1alan correctamente la cautela ante la media m\u00f3vil de 200 periodos en 686.35 y el elevado ATR de 17.78, el peso del flujo institucional inminente impulsado por la inclusi\u00f3n de Anthropic en el \u00edndice Nasdaq-100 supera los riesgos de concentraci\u00f3n temporal. La estrategia equilibra la ambici\u00f3n de crecimiento con la protecci\u00f3n mediante un stop loss estricto. La tesis cambiar\u00eda si el precio perfora de forma sostenida el soporte cr\u00edtico de 642.34 o si se deterioran dr\u00e1sticamente los m\u00e1rgenes del sector tecnol\u00f3gico.\n\n**Price Target**: 682.52\n\n**Time Horizon**: 3-6 months"
+        "cartera",
+        "Comprado desde 2026-12-21 15:30 a 679.97, stop 650.27. \u00daltima nota de la IA: Overweight (cierre del 2026-12-18).\n\n**Rating**: Overweight\n\n**Executive Summary**: Se adopta una recomendaci\u00f3n de Overweight sobre QQQ para capturar el impulso alcista actual mediante una posici\u00f3n moderada y escalonada. Se sugiere entrar cerca de los niveles actuales de 677.90 o en correcciones hacia la banda media de Bollinger en 648.34, utilizando un stop loss defensivo en 642.34 y un horizonte temporal de corto a mediano plazo.\n\n**Investment Thesis**: La tesis alcista se impone gracias al s\u00f3lido rebote t\u00e9cnico desde los m\u00ednimos de 626.53 hasta los 677.90, respaldado por un RSI neutral-alcista de 56.17 y un histograma MACD positivo de +4.26 que neutraliza la presi\u00f3n vendedora institucional a corto plazo. Aunque los analistas conservadores se\u00f1alan correctamente la cautela ante la media m\u00f3vil de 200 periodos en 686.35 y el elevado ATR de 17.78, el peso del flujo institucional inminente impulsado por la inclusi\u00f3n de Anthropic en el \u00edndice Nasdaq-100 supera los riesgos de concentraci\u00f3n temporal. La estrategia equilibra la ambici\u00f3n de crecimiento con la protecci\u00f3n mediante un stop loss estricto. La tesis cambiar\u00eda si el precio perfora de forma sostenida el soporte cr\u00edtico de 642.34 o si se deterioran dr\u00e1sticamente los m\u00e1rgenes del sector tecnol\u00f3gico.\n\n**Price Target**: 682.52\n\n**Time Horizon**: 3-6 months"
       ],
       [
         "DAX (Alemania)",
@@ -147,16 +139,16 @@
       [
         "Petr\u00f3leo",
         "no",
-        "Orden pendiente: se ejecuta en la pr\u00f3xima vela de 1 hora. \u00daltima nota de la IA: Underweight (cierre del 2026-12-18).\n\n**Rating**: Underweight\n\n**Executive Summary**: Reducir la exposicion actual en USO en un 50% respecto al tama\u00f1o est\u00e1ndar para mitigar el riesgo bajista estructural. Se establece un stop loss en 145.26 con un horizonte temporal de corto a mediano plazo.\n\n**Investment Thesis**: A pesar de que el analista agresivo destaca un rebote t\u00e9cnico desde los 127.39 y la reconquista temporal de la media de 200 d\u00edas y la EMA de 10 d\u00edas, el argumento bajista prevalece debido a que el precio sigue masivamente por debajo de la media m\u00f3vil de 50 d\u00edas (146.58). El activo se encuentra atrapado en un mercado bajista del 25% desde octubre, agravado por la p\u00e9rdida de la prima de riesgo geopol\u00edtico y las advertencias de la AIE sobre una demanda debilitada y sobreoferta. Esto invalida el optimismo t\u00e1ctico de corto plazo y justifica una reducci\u00f3n prudente del riesgo.\n\n**Price Target**: not provided\n\n**Time Horizon**: 3-6 months"
+        "Sin posici\u00f3n. \u00daltima nota de la IA: Underweight (cierre del 2026-12-18).\n\n**Rating**: Underweight\n\n**Executive Summary**: Reducir la exposicion actual en USO en un 50% respecto al tama\u00f1o est\u00e1ndar para mitigar el riesgo bajista estructural. Se establece un stop loss en 145.26 con un horizonte temporal de corto a mediano plazo.\n\n**Investment Thesis**: A pesar de que el analista agresivo destaca un rebote t\u00e9cnico desde los 127.39 y la reconquista temporal de la media de 200 d\u00edas y la EMA de 10 d\u00edas, el argumento bajista prevalece debido a que el precio sigue masivamente por debajo de la media m\u00f3vil de 50 d\u00edas (146.58). El activo se encuentra atrapado en un mercado bajista del 25% desde octubre, agravado por la p\u00e9rdida de la prima de riesgo geopol\u00edtico y las advertencias de la AIE sobre una demanda debilitada y sobreoferta. Esto invalida el optimismo t\u00e1ctico de corto plazo y justifica una reducci\u00f3n prudente del riesgo.\n\n**Price Target**: not provided\n\n**Time Horizon**: 3-6 months"
       ],
       [
         "Euro/d\u00f3lar",
         "no",
-        "Orden pendiente: se ejecuta en la pr\u00f3xima vela de 1 hora. \u00daltima nota de la IA: Underweight (cierre del 2026-12-18).\n\n**Rating**: Underweight\n\n**Executive Summary**: Reducir la exposici\u00f3n actual en FXE de manera gradual situ\u00e1ndola en Underweight. Evitar compras t\u00e1cticas de rebote y recortar posiciones largas existentes, implementando \u00f3rdenes de stop-loss estrictas en repuntes hacia la EMA de 10 d\u00edas (99.27).\n\n**Investment Thesis**: La estructura de FXE es firmemente bajista, con el precio cotizando a 98.44, muy por debajo de la SMA de 50 d\u00edas (101.65) y de la SMA de 200 d\u00edas (104.98), junto con un MACD negativo en -0.0631 que confirma la fuerza del impulso a la baja. Aunque el analista agresivo defiende un posicionamiento corto m\u00e1s agresivo con un 3% de riesgo y los analistas conservador y neutral advierten sobre la sobreventa t\u00e9cnica (RSI en 31.55 y banda inferior de Bollinger en 98.31) y el riesgo de un rebote por mean reversion, la recomendaci\u00f3n se alinea con una postura de Underweight que equilibra la inercia bajista estructural macroecon\u00f3mica con la cautela ante posibles latigazos a corto plazo.\n\n**Price Target**: not provided\n\n**Time Horizon**: 3-6 months"
+        "Sin posici\u00f3n. \u00daltima nota de la IA: Underweight (cierre del 2026-12-18).\n\n**Rating**: Underweight\n\n**Executive Summary**: Reducir la exposici\u00f3n actual en FXE de manera gradual situ\u00e1ndola en Underweight. Evitar compras t\u00e1cticas de rebote y recortar posiciones largas existentes, implementando \u00f3rdenes de stop-loss estrictas en repuntes hacia la EMA de 10 d\u00edas (99.27).\n\n**Investment Thesis**: La estructura de FXE es firmemente bajista, con el precio cotizando a 98.44, muy por debajo de la SMA de 50 d\u00edas (101.65) y de la SMA de 200 d\u00edas (104.98), junto con un MACD negativo en -0.0631 que confirma la fuerza del impulso a la baja. Aunque el analista agresivo defiende un posicionamiento corto m\u00e1s agresivo con un 3% de riesgo y los analistas conservador y neutral advierten sobre la sobreventa t\u00e9cnica (RSI en 31.55 y banda inferior de Bollinger en 98.31) y el riesgo de un rebote por mean reversion, la recomendaci\u00f3n se alinea con una postura de Underweight que equilibra la inercia bajista estructural macroecon\u00f3mica con la cautela ante posibles latigazos a corto plazo.\n\n**Price Target**: not provided\n\n**Time Horizon**: 3-6 months"
       ]
     ],
     "resumen": "Prueba FTMO de 10.000 $ con las notas del equipo de IAs en 8 activos (compra con Buy/Overweight, corto con Sell, cierra con Underweight). Sin backtest posible."
   },
-  "last_bar": "2026-12-21 14:00",
-  "actualizado": "2026-12-21T15:22:48+00:00"
+  "last_bar": "2026-12-21 14:30",
+  "actualizado": "2026-12-21T15:37:44+00:00"
 }
