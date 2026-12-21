@@ -80,8 +80,8 @@ BOTS = [
                   "Santander cae más de lo que suele moverse. Buy abre una operación arriesgando el 3 % del capital y "
                   "Overweight el 1,5 %. Cada operación compra en 3 tramos (al entrar y, para promediar, a 1,5 y 3 veces "
                   "el movimiento normal de un día si la IA sigue en Buy) con stop de todo a 4,5 veces ese movimiento: un "
-                  "vaivén normal no lo saca, y nunca pierde más de ese 3 %. Puede tener varias operaciones a la vez (máx. "
-                  "90 % invertido). Sell o Underweight vende todo. Coste 0,2 % por lado. SIN BACKTEST posible. "
+                  "vaivén normal no lo saca, y nunca pierde más de ese 3 %. Puede tener varias operaciones a la vez "
+                  "(hasta todo el capital). Sell o Underweight vende todo. Coste 0,2 % por lado. SIN BACKTEST posible. "
                   "No cuenta en la cartera combinada.",
          ret_anual=0.0, dd=-0.15, experimento=True, moneda="€", activo="Operación", inicial=1000.0),
 ]

@@ -25,7 +25,7 @@ Qué hace con la nota:
     comprados, tocar el stop nunca cueste más de ese 3 % (o 1,5 %) del capital.
   - Más de una operación a la vez: si ya hay una abierta y la IA vuelve a dar Buy/Overweight
     cuando el precio está al menos un 3 % por encima de la última entrada (la anterior va ganando),
-    abre otra con su propio stop.  Nunca más del 90 % del capital invertido.
+    abre otra con su propio stop.  Puede llegar a tener todo el capital invertido.
   - Underweight o Sell -> vende todo.  Hold -> no abre nada nuevo ni promedia, pero los stops siguen.
   - Stops y tramos se vigilan en cada pasada del bot (cada 15 min con la bolsa abierta).
   - Coste simulado 0,2 % por lado (horquilla + impuesto español del 0,2 % al comprar).
@@ -55,7 +55,7 @@ STOP_ATR = -4.5                                 # stop de toda la operación, en
 AVISO_ATR = 2.0                                 # caída en el día que se considera fuera de lo normal
 MAX_TRAMO = 0.25                                # ningún tramo de más del 25 % del capital
 NUEVA_SI_SUBE = 0.03                            # otra operación solo si el precio está un 3 % sobre la última entrada
-MAX_INVERTIDO = 0.90
+MAX_INVERTIDO = 1.00                            # puede invertirlo todo si hay varias operaciones buenas
 
 ia.NOMBRE[SAN] = "Santander"
 ia.TIPO[SAN] = "stock"
