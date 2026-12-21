@@ -1,10 +1,57 @@
 {
-  "cash": 1000.0,
-  "ops": [],
-  "positions": {},
+  "cash": 934.2,
+  "ops": [
+    {
+      "id": 1,
+      "p0": 10.430000305175781,
+      "atr": 0.02342,
+      "stop": 9.3309,
+      "units": 6.296132382859403,
+      "coste": 65.8,
+      "niveles": [
+        10.43,
+        10.0636,
+        9.6973
+      ],
+      "tramo_eur": 65.8,
+      "tramos": [
+        10.4509,
+        null,
+        null
+      ],
+      "nota": "Overweight",
+      "time": "2026-12-21 23:44"
+    }
+  ],
+  "positions": {
+    "SAN.MC": {
+      "units": 6.296132382859403,
+      "entry": 10.450860305786133,
+      "time": "2026-12-21 23:44",
+      "stop": 9.3309
+    }
+  },
   "last_bar": "2026-12-21",
-  "ultima_nota": null,
+  "ultima_nota": "Overweight",
   "start": "2026-12-21T19:44:45.762914+00:00",
-  "prices": {},
-  "actualizado": "2026-12-21T22:08:22+00:00"
+  "prices": {
+    "SAN.MC": 10.430000305175781
+  },
+  "actualizado": "2026-12-21T22:44:49+00:00",
+  "analisis": {
+    "resumen": "\u00daltimo an\u00e1lisis del equipo de IAs sobre Banco Santander (dos veces cada d\u00eda de bolsa: antes de abrir y por la tarde).",
+    "filas": [
+      [
+        "Santander",
+        "si",
+        "Nota de la IA: Overweight (compra / mantiene su parte). An\u00e1lisis del 2026-12-21 (tarde):\n\n**Rating**: Overweight\n\n**Executive Summary**: Iniciar una acumulaci\u00f3n gradual en SAN.MC con una ponderaci\u00f3n moderada del 3%, aprovechando el soporte actual y el rebote sobre la EMA de 10 sesiones en 10.35. Establecer un stop-loss ajustado en 9.90 para mitigar la tendencia bajista de medio plazo, planificando incrementos de posici\u00f3n cuando el precio consolide firmemente por encima de la media m\u00f3vil de 50 sesiones (10.83) en un horizonte de 3 a 6 meses.\n\n**Investment Thesis**: La tesis alcista se impone al sopesar los argumentos de los analistas, respaldada por un abrumador apoyo institucional del 99.86% en los aumentos de capital para Santander Brasil, un atractivo descuento fundamental cercano al 29% frente a su valor razonable, y la proyecci\u00f3n de beneficios subyacentes superiores a 15.000 millones de euros para el cierre de 2026 junto al objetivo de duplicar el dividendo. Aunque el analista conservador advierte acertadamente sobre la estructura correctiva de medio plazo (con el precio por debajo de las medias m\u00f3viles de 50 y 200 sesiones) y el riesgo de un value trap, la evidencia demuestra que la presi\u00f3n vendedora en SAN.MC se ha agotado con un RSI neutral en 46.57 y un soporte s\u00f3lido en la banda inferior de Bollinger (9.90). La postura de cautela es atendida mediante una estricta gesti\u00f3n del riesgo y un tama\u00f1o de posici\u00f3n contenido, priorizando el valor a largo plazo frente a los temores de corto plazo. Lo que cambiar\u00eda esta tesis ser\u00eda una ruptura confirmada a la baja del soporte cr\u00edtico de 9.90 o un deterioro macroecon\u00f3mico imprevisto en la eurozona que invalide los fundamentales de la entidad.\n\n**Price Target**: not provided\n\n**Time Horizon**: 3-6 months"
+      ]
+    ],
+    "fecha": "2026-12-21T22:44:49+00:00"
+  },
+  "turnos_hechos": [
+    "2026-12-21 tarde"
+  ],
+  "ultima_decision": "2026-12-21T22:44:49+00:00",
+  "n_ops": 1
 }

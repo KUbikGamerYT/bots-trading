@@ -598,3 +598,11 @@ Capital simulado (agente IA acciones): 104.16 €
   Amazon   valor 21.14 €  (+6.6 %)
   Google   valor 21.42 €  (+8.8 %)
   Nvidia   valor 20.41 €  (-0.4 %)
+--- 21/12/2026 23:42 DECISIÓN DIARIA
+La IA ya analizó el último cierre de los 5 activos. Nada que hacer.
+Capital simulado (agente IA acciones): 104.12 €
+  Apple    valor 20.26 €  (+1.3 %)
+  Microsoft valor 20.92 €  (+4.6 %)
+  Amazon   valor 21.13 €  (+6.6 %)
+  Google   valor 21.41 €  (+8.7 %)
+  Nvidia   valor 20.40 €  (-0.4 %)
