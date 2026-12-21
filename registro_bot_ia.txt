@@ -1,6 +1,3 @@
-  VENTA  Oro      a 316.46 €  resultado +0.66 €
-Capital simulado (agente IA): 101.93 €
-  Bitcoin  valor 34.20 €  (+3.1 %)
   S&P 500  valor 33.64 €  (+2.8 %)
 --- 17/12/2026 21:08
 Capital simulado (agente IA): 101.86 €
@@ -598,3 +595,6 @@ Capital simulado (agente IA): 103.62 €
 --- 21/12/2026 05:08
 Capital simulado (agente IA): 103.61 €
   S&P 500  valor 34.25 €  (+4.6 %)
+--- 21/12/2026 06:08
+Capital simulado (agente IA): 103.62 €
+  S&P 500  valor 34.26 €  (+4.6 %)
