@@ -598,3 +598,4 @@ Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,773.70 $, intento 1
 Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,773.70 $, intento 1
 --- 21/12/2026 10:07
 Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,773.70 $, intento 1
+--- 21/12/2026 10:30 La prueba FTMO anterior (BTC 4h + índices, cuenta en 9.773,70 $) se sustituye por la prueba FTMO con el Agente IA. Empieza de cero.

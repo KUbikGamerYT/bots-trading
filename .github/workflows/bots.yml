@@ -40,7 +40,7 @@ jobs:
         run: |
           { echo "--- $(date '+%d/%m/%Y %H:%M')"; python paper_bot_4h.py; } >> registro_bot_4h.txt 2>&1 || echo "El bot 4h falló (ver registro_bot_4h.txt)"
 
-      - name: Prueba FTMO simulada (usa el resultado del bot 4h)
+      - name: Prueba FTMO simulada (Agente IA, ejecuta sus notas, stops y reglas FTMO)
         run: |
           { echo "--- $(date '+%d/%m/%Y %H:%M')"; python paper_bot_ftmo.py; } >> registro_bot_ftmo.txt 2>&1 || echo "La prueba FTMO falló (ver registro_bot_ftmo.txt)"
 
