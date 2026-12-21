@@ -1,7 +1,3 @@
-  S&P 500  valor 33.78 €  (+3.2 %)
---- 18/12/2026 14:08
-Capital simulado (agente IA): 100.93 €
-  Bitcoin  valor 33.05 €  (-0.4 %)
   S&P 500  valor 33.79 €  (+3.2 %)
 --- 18/12/2026 14:11 DECISIÓN DIARIA
 Reddit RSS fetch failed for r/Bitcoin+CryptoCurrency+CryptoMarkets · BTC: HTTP Error 404: Not Found
@@ -598,3 +594,7 @@ Capital simulado (agente IA): 103.39 €
 Capital simulado (agente IA): 103.34 €
   S&P 500  valor 34.35 €  (+4.9 %)
   Bitcoin  valor 34.16 €  (-1.1 %)
+--- 21/12/2026 16:53
+Capital simulado (agente IA): 103.55 €
+  S&P 500  valor 34.41 €  (+5.1 %)
+  Bitcoin  valor 34.30 €  (-0.6 %)

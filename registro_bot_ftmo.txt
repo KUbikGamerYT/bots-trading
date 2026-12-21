@@ -1,6 +1,4 @@
 Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,773.70 $, intento 1
---- 16/12/2026 12:22
-Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,773.70 $, intento 1
 --- 16/12/2026 12:37
 Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,773.70 $, intento 1
 --- 16/12/2026 12:52
@@ -598,3 +596,5 @@ Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 9,998.61 $, intento 1
 --- 21/12/2026 16:37
   COMPRA Nasdaq 100     a 679.97  por 2.290 $  stop 650.27 (IA: Overweight (2026-12-18))
 Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 9,981.66 $, intento 1
+--- 21/12/2026 16:52
+Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 9,988.84 $, intento 1
