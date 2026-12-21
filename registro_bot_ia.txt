@@ -1,6 +1,3 @@
-Decisión diaria: Oro (cierre del 2026-12-16)
-  Oro       nota de la IA: Underweight
-           **Rating**: Underweight **Executive Summary**: Reducir la exposición actual en GLD en un 50% respecto a la asignación estándar para mitigar el riesgo de la tendencia bajista estructural. Establecer un stop-loss estricto en 314.58 USD basado en el ATR
   VENTA  Oro      a 316.46 €  resultado +0.66 €
 Capital simulado (agente IA): 101.93 €
   Bitcoin  valor 34.20 €  (+3.1 %)
@@ -598,3 +595,6 @@ Capital simulado (agente IA): 103.62 €
 --- 21/12/2026 04:09
 Capital simulado (agente IA): 103.62 €
   S&P 500  valor 34.26 €  (+4.6 %)
+--- 21/12/2026 05:08
+Capital simulado (agente IA): 103.61 €
+  S&P 500  valor 34.25 €  (+4.6 %)
