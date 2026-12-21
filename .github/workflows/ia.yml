@@ -21,7 +21,7 @@ concurrency:
 jobs:
   decidir:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 120
     env:
       TZ: Europe/Madrid
       GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
@@ -50,6 +50,13 @@ jobs:
           sleep 60   # respiro para el límite gratis por minuto de Gemini
           { echo "--- $(date '+%d/%m/%Y %H:%M') DECISIÓN DIARIA"; python paper_bot_ia_acciones.py --decidir $FORZAR; } >> registro_bot_ia_acciones.txt 2>&1 || echo "El agente IA de acciones falló (ver registro_bot_ia_acciones.txt)"
           tail -n 30 registro_bot_ia_acciones.txt
+
+      - name: Decisión de la IA (prueba FTMO, 5 activos más)
+        run: |
+          FORZAR=""; [ "${{ inputs.forzar }}" = "true" ] && FORZAR="--forzar"
+          sleep 60   # respiro para el límite gratis por minuto de Gemini
+          { echo "--- $(date '+%d/%m/%Y %H:%M') DECISIÓN DIARIA"; python paper_bot_ftmo.py --decidir $FORZAR; } >> registro_bot_ftmo.txt 2>&1 || echo "La IA de la prueba FTMO falló (ver registro_bot_ftmo.txt)"
+          tail -n 30 registro_bot_ftmo.txt
 
       - name: Guardar resultados
         run: |

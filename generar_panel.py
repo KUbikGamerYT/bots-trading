@@ -50,13 +50,14 @@ BOTS = [
                   "que siguen en tendencia alcista y vende en el rebote. Backtest 2010–2026: ~70 % de aciertos, "
                   "+6 a +7 % al año, peor caída −14 %, unas 3–4 operaciones al mes.",
          ret_anual=0.065, dd=-0.15, moneda="€", activo="Índice"),
-    dict(id="ftmo", nombre="Prueba FTMO · cuenta 10.000 $ (simulada)", estado="estado_bot_ftmo.json",
+    dict(id="ftmo", nombre="Prueba FTMO · Agente IA · cuenta 10.000 $ (simulada)", estado="estado_bot_ftmo.json",
          capital="capital_ftmo.csv", ops="operaciones_ftmo.csv", registro="registro_bot_ftmo.txt",
-         esperado="Simula la prueba de fondeo de FTMO (fase 1 +10 %, fase 2 +5 %, sin perder 500 $ en un día ni bajar "
-                  "de 9.000 $) con el bot combinado: 75 % sigue al bot BTC 4h y 75 % tendencia en S&P 500, Nasdaq, oro y "
-                  "Euro Stoxx. Backtest: 40-65 % de aprobar en 12 meses, unos 7-8 meses de media. Si suspende, empieza "
-                  "otra (155 € simulados). No cuenta en la cartera combinada.",
-         ret_anual=0.15, dd=-0.10, experimento=True, moneda="$", activo="Mercado", inicial=10000.0),
+         esperado="EXPERIMENTO: simula la prueba de fondeo de FTMO (fase 1 +10 %, fase 2 +5 %, sin perder 500 $ en un día "
+                  "ni bajar de 9.000 $) operando con las notas diarias del equipo de IAs en 8 activos (Bitcoin, Ethereum, "
+                  "S&P 500, Nasdaq, DAX, oro, petróleo y euro/dólar): compra con Buy/Overweight, corto con Sell, cierra con "
+                  "Underweight. Stop a 2 ATR arriesgando 100 $ por operación, freno a −4 % en el día y −8 % en total. "
+                  "SIN BACKTEST posible. Si suspende, empieza otra (155 € simulados). No cuenta en la cartera combinada.",
+         ret_anual=0.0, dd=-0.10, experimento=True, moneda="$", activo="Mercado", inicial=10000.0),
     dict(id="ia", nombre="Agente IA · TradingAgents (€)", estado="estado_bot_ia.json",
          capital="capital_ia.csv", ops="operaciones_ia.csv", registro="registro_bot_ia.txt",
          esperado="EXPERIMENTO: un equipo de IAs (Gemini) lee gráficos, noticias y redes cada día (Bitcoin a diario, S&P 500 y oro cada día de bolsa) y da una nota "
@@ -79,7 +80,7 @@ CORTO = {"diario": ("12 criptos", "Cripto · diario"), "4h": ("BTC 4h", "Cripto 
          "acciones": ("Acciones €", "Bolsa · mensual"), "etf": ("ETF 12 mercados", "Multiactivo · mensual"),
          "oro": ("Oro 4h", "Materias primas · 4 horas"),
          "rebotes": ("Rebotes índices", "Índices · RSI 2 diario"),
-         "ftmo": ("Prueba FTMO", "BTC 4h + índices · reglas FTMO · no cuenta"),
+         "ftmo": ("Prueba FTMO", "Agente IA en 8 activos · reglas FTMO · no cuenta"),
          "ia": ("Agente IA", "BTC, S&P 500, oro · diario · no cuenta"),
          "ia_acc": ("Agente IA acciones", "Apple, Microsoft, Nvidia, Amazon, Google · no cuenta")}
 INICIAL = 100.0
