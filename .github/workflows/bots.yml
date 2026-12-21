@@ -17,7 +17,7 @@ concurrency:
 jobs:
   ejecutar:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     env:
       TZ: Europe/Madrid
     steps:
@@ -68,11 +68,25 @@ jobs:
         run: |
           { echo "--- $(date '+%d/%m/%Y %H:%M')"; python paper_bot_ia_acciones.py; } >> registro_bot_ia_acciones.txt 2>&1 || echo "El agente IA de acciones falló (ver registro_bot_ia_acciones.txt)"
 
+      - name: Agente IA Santander (solo valorar; la IA decide cada día en ia.yml)
+        run: |
+          { echo "--- $(date '+%d/%m/%Y %H:%M')"; python paper_bot_ia_santander.py; } >> registro_bot_ia_santander.txt 2>&1 || echo "El agente IA de Santander falló (ver registro_bot_ia_santander.txt)"
+
+      - name: Agente IA Santander (análisis urgente si hoy cae más de lo normal)
+        env:
+          GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
+          TRADINGAGENTS_NO_UPDATE_CHECK: "1"
+        run: |
+          python -c "import json,sys; sys.exit(0 if json.load(open('estado_bot_ia_santander.json')).get('pedir_ia') else 1)" 2>/dev/null || exit 0
+          pip install -q "tradingagents @ git+https://github.com/TauricResearch/TradingAgents@9fa1196fffbcfd9de5146d2dd2869df84ab99838"
+          { echo "--- $(date '+%d/%m/%Y %H:%M') ANÁLISIS URGENTE"; python paper_bot_ia_santander.py --decidir; } >> registro_bot_ia_santander.txt 2>&1 || echo "El análisis urgente de Santander falló"
+          tail -n 15 registro_bot_ia_santander.txt
+
       - name: Panel
         run: |
           python generar_panel.py
-          for f in registro_bot.txt registro_bot_4h.txt registro_bot_acciones.txt registro_bot_etf.txt registro_bot_oro.txt registro_bot_rebotes.txt registro_bot_ia.txt registro_bot_ia_acciones.txt registro_bot_ftmo.txt; do tail -n 600 "$f" > "$f.tmp" && mv "$f.tmp" "$f"; done
-          tail -n 8 registro_bot.txt registro_bot_4h.txt registro_bot_acciones.txt registro_bot_etf.txt registro_bot_oro.txt registro_bot_rebotes.txt registro_bot_ia.txt registro_bot_ia_acciones.txt registro_bot_ftmo.txt
+          for f in registro_bot.txt registro_bot_4h.txt registro_bot_acciones.txt registro_bot_etf.txt registro_bot_oro.txt registro_bot_rebotes.txt registro_bot_ia.txt registro_bot_ia_acciones.txt registro_bot_ia_santander.txt registro_bot_ftmo.txt; do tail -n 600 "$f" > "$f.tmp" && mv "$f.tmp" "$f"; done
+          tail -n 8 registro_bot.txt registro_bot_4h.txt registro_bot_acciones.txt registro_bot_etf.txt registro_bot_oro.txt registro_bot_rebotes.txt registro_bot_ia.txt registro_bot_ia_acciones.txt registro_bot_ia_santander.txt registro_bot_ftmo.txt
 
       - name: Guardar resultados
         run: |

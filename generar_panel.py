@@ -73,6 +73,17 @@ BOTS = [
                   "Coste 0,2 % por lado (como Trading 212). SIN BACKTEST posible: solo vale lo que haga de hoy en "
                   "adelante. No cuenta en la cartera combinada.",
          ret_anual=0.0, dd=-0.30, experimento=True, moneda="€", activo="Empresa"),
+    dict(id="ia_san", nombre="Agente IA · Santander · 1.000 € (€)", estado="estado_bot_ia_santander.json",
+         capital="capital_ia_santander.csv", ops="operaciones_ia_santander.csv", registro="registro_bot_ia_santander.txt",
+         esperado="EXPERIMENTO: el mismo equipo de IAs que el Agente IA, con 1.000 € propios y solo Banco Santander. "
+                  "La IA analiza dos veces cada día de bolsa (antes de abrir y por la tarde) y otra vez al momento si "
+                  "Santander cae más de lo que suele moverse. Buy abre una operación arriesgando el 3 % del capital y "
+                  "Overweight el 1,5 %. Cada operación compra en 3 tramos (al entrar y, para promediar, a 1,5 y 3 veces "
+                  "el movimiento normal de un día si la IA sigue en Buy) con stop de todo a 4,5 veces ese movimiento: un "
+                  "vaivén normal no lo saca, y nunca pierde más de ese 3 %. Puede tener varias operaciones a la vez "
+                  "(hasta todo el capital). Sell o Underweight vende todo. Coste 0,2 % por lado. SIN BACKTEST posible. "
+                  "No cuenta en la cartera combinada.",
+         ret_anual=0.0, dd=-0.15, experimento=True, moneda="€", activo="Operación", inicial=1000.0),
 ]
 
 
@@ -82,7 +93,8 @@ CORTO = {"diario": ("12 criptos", "Cripto · diario"), "4h": ("BTC 4h", "Cripto 
          "rebotes": ("Rebotes índices", "Índices · RSI 2 diario"),
          "ftmo": ("Prueba FTMO", "Agente IA en 8 activos · reglas FTMO · no cuenta"),
          "ia": ("Agente IA", "BTC, S&P 500, oro · diario · no cuenta"),
-         "ia_acc": ("Agente IA acciones", "Apple, Microsoft, Nvidia, Amazon, Google · no cuenta")}
+         "ia_acc": ("Agente IA acciones", "Apple, Microsoft, Nvidia, Amazon, Google · no cuenta"),
+         "ia_san": ("Agente IA Santander", "Banco Santander · 2 análisis al día · stops · no cuenta")}
 INICIAL = 100.0
 
 
