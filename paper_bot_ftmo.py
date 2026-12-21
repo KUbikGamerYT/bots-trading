@@ -213,7 +213,8 @@ def ejecutar_notas(st, notas, ahora, log):
         if vistas.get(t) == clave:
             continue
         vistas[t] = clave
-        if fecha < limite or nota == "Hold":
+        if fecha < limite or nota == "Hold" or (nota == "Underweight" and t not in st["positions"]):
+            st["pendientes"].pop(t, None)   # Hold: nada; Underweight sin posición: no hay nada que cerrar
             continue
         st["pendientes"][t] = dict(nota=nota, fecha=fecha, desde=ahora.isoformat(timespec="seconds"))
         log(f"  Nota nueva de la IA para {NOMBRE[t]}: {nota} (cierre del {fecha}); se ejecuta en la próxima vela de 1 h")
@@ -223,7 +224,7 @@ def procesar_velas(st, h, d, ahora, log):
     """Recorre las velas de 1 hora ya terminadas y nuevas: ejecuta órdenes pendientes y stops.
     Devuelve el peor valor que tuvo la cuenta en esas horas (o None)."""
     peor = None
-    desde = pd.Timestamp(st.get("ultima_vela") or (ahora - timedelta(hours=1)).isoformat())
+    desde = pd.Timestamp(st.get("ultima_vela") or st["start"])   # sin velas procesadas aún: desde el inicio del bot
     terminadas = h.index[(h.index > desde) & (h.index + pd.Timedelta(hours=1) <= pd.Timestamp(ahora))]
     for ts in terminadas:
         o, hi, lo = h["Open"].loc[ts], h["High"].loc[ts], h["Low"].loc[ts]
