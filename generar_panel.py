@@ -73,6 +73,14 @@ BOTS = [
                   "Coste 0,2 % por lado (como Trading 212). SIN BACKTEST posible: solo vale lo que haga de hoy en "
                   "adelante. No cuenta en la cartera combinada.",
          ret_anual=0.0, dd=-0.30, experimento=True, moneda="€", activo="Empresa"),
+    dict(id="ia_san", nombre="Agente IA · Santander (€)", estado="estado_bot_ia_santander.json",
+         capital="capital_ia_santander.csv", ops="operaciones_ia_santander.csv", registro="registro_bot_ia_santander.txt",
+         esperado="EXPERIMENTO: el mismo equipo de IAs que el Agente IA, con sus propios 100 €, pero solo para una acción: "
+                  "Banco Santander (Bolsa de Madrid). Cada día de bolsa lee el gráfico, las noticias y las redes; si la nota "
+                  "es Buy u Overweight mete todo el capital, si es Underweight o Sell vende todo, con Hold no toca nada. "
+                  "Coste 0,2 % por lado. SIN BACKTEST posible: solo vale lo que haga de hoy en adelante. "
+                  "No cuenta en la cartera combinada.",
+         ret_anual=0.0, dd=-0.35, experimento=True, moneda="€", activo="Empresa"),
 ]
 
 
@@ -82,7 +90,8 @@ CORTO = {"diario": ("12 criptos", "Cripto · diario"), "4h": ("BTC 4h", "Cripto 
          "rebotes": ("Rebotes índices", "Índices · RSI 2 diario"),
          "ftmo": ("Prueba FTMO", "Agente IA en 8 activos · reglas FTMO · no cuenta"),
          "ia": ("Agente IA", "BTC, S&P 500, oro · diario · no cuenta"),
-         "ia_acc": ("Agente IA acciones", "Apple, Microsoft, Nvidia, Amazon, Google · no cuenta")}
+         "ia_acc": ("Agente IA acciones", "Apple, Microsoft, Nvidia, Amazon, Google · no cuenta"),
+         "ia_san": ("Agente IA Santander", "Banco Santander · diario · no cuenta")}
 INICIAL = 100.0
 
 
