@@ -90,7 +90,7 @@
   "prices": {},
   "cash": 10000.0,
   "analisis": {
-    "fecha": "2026-12-21T11:07:53+00:00",
+    "fecha": "2026-12-21T11:22:43+00:00",
     "filas": [
       [
         "Situaci\u00f3n",
@@ -151,5 +151,5 @@
     "resumen": "Prueba FTMO de 10.000 $ con las notas del equipo de IAs en 8 activos (compra con Buy/Overweight, corto con Sell, cierra con Underweight). Sin backtest posible."
   },
   "last_bar": "2026-12-21 10:00",
-  "actualizado": "2026-12-21T11:07:53+00:00"
+  "actualizado": "2026-12-21T11:22:43+00:00"
 }
