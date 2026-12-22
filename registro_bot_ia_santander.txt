@@ -32,3 +32,6 @@ Capital simulado (agente IA Santander): 998.75 €  (precio 10.252 €, hoy +0.0
 --- 22/12/2026 02:08
 Capital simulado (agente IA Santander): 998.75 €  (precio 10.252 €, hoy +0.0 %, lo normal ±2.3 %)
   op. 1: 1/3 tramos, invertido 65.80 €, valor 64.55 €, stop 9.331 €
+--- 22/12/2026 02:09
+Capital simulado (agente IA Santander): 998.75 €  (precio 10.252 €, hoy +0.0 %, lo normal ±2.3 %)
+  op. 1: 1/3 tramos, invertido 65.80 €, valor 64.55 €, stop 9.331 €
