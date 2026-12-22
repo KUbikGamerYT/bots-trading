@@ -95,17 +95,17 @@
     "FXE": "2026-12-21 Sell"
   },
   "prices": {
-    "BTC-USD": 45514.53125,
-    "QQQ": 667.8875732421875
+    "BTC-USD": 45520.03125,
+    "QQQ": 667.3800048828125
   },
   "cash": 6723.895645596776,
   "analisis": {
-    "fecha": "2026-12-22T15:49:14+00:00",
+    "fecha": "2026-12-22T15:52:47+00:00",
     "filas": [
       [
         "Situaci\u00f3n",
         "cerca",
-        "Fase 1 (objetivo +10 %). Cuenta: 9.966 $, faltan 1.034 $ para el objetivo (11.000 $). D\u00edas con operaciones en esta fase: 1 (m\u00ednimo 4)."
+        "Fase 1 (objetivo +10 %). Cuenta: 9.965 $, faltan 1.035 $ para el objetivo (11.000 $). D\u00edas con operaciones en esta fase: 1 (m\u00ednimo 4)."
       ],
       [
         "L\u00edmites",
@@ -161,5 +161,5 @@
     "resumen": "Prueba FTMO de 10.000 $ con las notas del equipo de IAs en 8 activos (compra con Buy/Overweight, corto con Sell, cierra con Underweight). Sin backtest posible."
   },
   "last_bar": "2026-12-22 14:30",
-  "actualizado": "2026-12-22T15:49:14+00:00"
+  "actualizado": "2026-12-22T15:52:47+00:00"
 }
