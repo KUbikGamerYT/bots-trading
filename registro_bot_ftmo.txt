@@ -1,46 +1,4 @@
 Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,773.70 $, intento 1
---- 17/12/2026 10:52
-Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,773.70 $, intento 1
---- 17/12/2026 11:07
-Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,773.70 $, intento 1
---- 17/12/2026 11:22
-Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,773.70 $, intento 1
---- 17/12/2026 11:37
-Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,773.70 $, intento 1
---- 17/12/2026 11:52
-Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,773.70 $, intento 1
---- 17/12/2026 12:07
-Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,773.70 $, intento 1
---- 17/12/2026 12:22
-Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,773.70 $, intento 1
---- 17/12/2026 12:37
-Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,773.70 $, intento 1
---- 17/12/2026 12:52
-Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,773.70 $, intento 1
---- 17/12/2026 12:54
-Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,773.70 $, intento 1
---- 17/12/2026 13:07
-Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,773.70 $, intento 1
---- 17/12/2026 13:22
-Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,773.70 $, intento 1
---- 17/12/2026 13:37
-Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,773.70 $, intento 1
---- 17/12/2026 13:52
-Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,773.70 $, intento 1
---- 17/12/2026 13:54
-Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,773.70 $, intento 1
---- 17/12/2026 14:07
-Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,773.70 $, intento 1
---- 17/12/2026 14:22
-Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,773.70 $, intento 1
---- 17/12/2026 14:37
-Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,773.70 $, intento 1
---- 17/12/2026 15:42
-Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,773.70 $, intento 1
---- 17/12/2026 15:52
-Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,773.70 $, intento 1
---- 17/12/2026 16:07
-Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,773.70 $, intento 1
 --- 17/12/2026 16:22
 Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,773.70 $, intento 1
 --- 17/12/2026 16:37
@@ -636,3 +594,7 @@ Decisión diaria: Ethereum (cierre del 2026-12-21), Nasdaq 100 (cierre del 2026-
   DAX (Alemania) nota de la IA: Hold
   Petróleo       nota de la IA: Hold
   Euro/dólar     nota de la IA: Sell
+--- 22/12/2026 16:22
+  Nota nueva de la IA para S&P 500: Overweight (cierre del 2026-12-21); se ejecuta en la próxima vela de 1 h
+  Nota nueva de la IA para Euro/dólar: Sell (cierre del 2026-12-21); se ejecuta en la próxima vela de 1 h
+Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 9,966.68 $, intento 1
