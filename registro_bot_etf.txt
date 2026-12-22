@@ -2,12 +2,6 @@ Capital simulado (ETF): 99.54 EUR
   DBC  Materias primas              valor 32.73 €  (-1.8 %)
   SPY  Bolsa EE.UU. S&P 500         valor 33.13 €  (-0.6 %)
   VNQ  Inmobiliario                 valor 33.67 €  (+2.8 %)
---- 20/12/2026 15:25
-La sesión del 2026-12-19 ya está procesada. Nada que hacer.
-Capital simulado (ETF): 99.54 EUR
-  DBC  Materias primas              valor 32.73 €  (-1.8 %)
-  SPY  Bolsa EE.UU. S&P 500         valor 33.13 €  (-0.6 %)
-  VNQ  Inmobiliario                 valor 33.67 €  (+2.8 %)
 --- 20/12/2026 16:08
 La sesión del 2026-12-19 ya está procesada. Nada que hacer.
 Capital simulado (ETF): 99.54 EUR
@@ -598,3 +592,9 @@ Capital simulado (ETF): 98.34 EUR
   DBC  Materias primas              valor 31.81 €  (-4.6 %)
   SPY  Bolsa EE.UU. S&P 500         valor 33.18 €  (-0.5 %)
   VNQ  Inmobiliario                 valor 33.36 €  (+1.8 %)
+--- 22/12/2026 11:38
+La sesión del 2026-12-21 ya está procesada. Nada que hacer.
+Capital simulado (ETF): 98.41 EUR
+  DBC  Materias primas              valor 31.83 €  (-4.5 %)
+  SPY  Bolsa EE.UU. S&P 500         valor 33.20 €  (-0.4 %)
+  VNQ  Inmobiliario                 valor 33.38 €  (+1.8 %)
