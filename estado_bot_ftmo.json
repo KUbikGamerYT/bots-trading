@@ -2,17 +2,10 @@
   "start": "2026-12-21T09:43:28.352089+00:00",
   "cobrado": 0.0,
   "cobros": 0,
-  "ultima_vela": "2026-12-22T21:00:00+00:00",
+  "ultima_vela": "2026-12-22T22:00:00+00:00",
   "fase": 1,
-  "balance": 9993.625877256509,
+  "balance": 10054.18492024787,
   "positions": {
-    "BTC-USD": {
-      "units": 0.021827758038327694,
-      "entry": 45081.5390625,
-      "time": "2026-12-21 12:00",
-      "stop": 40500.2165,
-      "motivo": "IA: Overweight (2026-12-20)"
-    },
     "QQQ": {
       "units": 3.3672669171486396,
       "entry": 679.9650268554688,
@@ -35,21 +28,16 @@
       "motivo": "IA: Sell (2026-12-21)"
     }
   },
-  "pendientes": {
-    "BTC-USD": {
-      "nota": "Underweight",
-      "fecha": "2026-12-21",
-      "desde": "2026-12-22T21:07:46+00:00"
-    }
-  },
+  "pendientes": {},
   "inicio_fase": "2026-12-21",
   "dias_op": [
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
   ],
-  "dia": "2026-12-22",
-  "inicio_dia": 9988.317241726732,
-  "ultima_op": "2026-12-22",
+  "dia": "2026-12-23",
+  "inicio_dia": 10038.008910870123,
+  "ultima_op": "2026-12-23",
   "bloqueo_dia": null,
   "prudente": false,
   "intentos": 1,
@@ -105,24 +93,23 @@
     "FXE": "2026-12-21 Sell"
   },
   "prices": {
-    "BTC-USD": 48261.3984375,
     "QQQ": 669.1749877929688,
     "SPY": 728.6799926757812,
     "FXE": 98.78500366210938
   },
-  "cash": 13645.19074272076,
+  "cash": 14689.77871236379,
   "analisis": {
-    "fecha": "2026-12-22T22:09:43+00:00",
+    "fecha": "2026-12-22T23:07:45+00:00",
     "filas": [
       [
         "Situaci\u00f3n",
         "cerca",
-        "Fase 1 (objetivo +10 %). Cuenta: 10.032 $, faltan 968 $ para el objetivo (11.000 $). D\u00edas con operaciones en esta fase: 2 (m\u00ednimo 4)."
+        "Fase 1 (objetivo +10 %). Cuenta: 10.023 $, faltan 977 $ para el objetivo (11.000 $). D\u00edas con operaciones en esta fase: 3 (m\u00ednimo 4)."
       ],
       [
         "L\u00edmites",
         "info",
-        "Hoy no puede bajar de 9.488 $ (el freno cierra todo en 9.588 $). Nunca de 9.000 $ (freno en 9.200 $). Riesgo por operaci\u00f3n: 100 $."
+        "Hoy no puede bajar de 9.538 $ (el freno cierra todo en 9.638 $). Nunca de 9.000 $ (freno en 9.200 $). Riesgo por operaci\u00f3n: 100 $."
       ],
       [
         "Intentos",
@@ -131,8 +118,8 @@
       ],
       [
         "Bitcoin",
-        "cartera",
-        "Comprado desde 2026-12-21 12:00 a 45081.54, stop 40500.22. \u00daltima nota de la IA: Underweight (cierre del 2026-12-21).\n\n**Rating**: Underweight **Executive Summary**: BTC-USD cotiza en un entorno correctivo bajista, operando significativamente por debajo de sus medias m\u00f3viles de 50 y 200 d\u00edas. Se recomienda reducir la exposici\u00f3n actual entre un 25% y 50% de la asignaci\u00f3n est\u00e1ndar, aprovechando cualquier rebote t\u00e9cnico hacia la EMA de 10 periodos en 46,205.25 USD para mitigar ca\u00eddas hacia la banda inferior de Bollin"
+        "no",
+        "Sin posici\u00f3n. \u00daltima nota de la IA: Underweight (cierre del 2026-12-21).\n\n**Rating**: Underweight **Executive Summary**: BTC-USD cotiza en un entorno correctivo bajista, operando significativamente por debajo de sus medias m\u00f3viles de 50 y 200 d\u00edas. Se recomienda reducir la exposici\u00f3n actual entre un 25% y 50% de la asignaci\u00f3n est\u00e1ndar, aprovechando cualquier rebote t\u00e9cnico hacia la EMA de 10 periodos en 46,205.25 USD para mitigar ca\u00eddas hacia la banda inferior de Bollin"
       ],
       [
         "Ethereum",
@@ -172,6 +159,6 @@
     ],
     "resumen": "Prueba FTMO de 10.000 $ con las notas del equipo de IAs en 8 activos (compra con Buy/Overweight, corto con Sell, cierra con Underweight). Sin backtest posible."
   },
-  "last_bar": "2026-12-22 21:00",
-  "actualizado": "2026-12-22T22:09:43+00:00"
+  "last_bar": "2026-12-22 22:00",
+  "actualizado": "2026-12-22T23:07:45+00:00"
 }
