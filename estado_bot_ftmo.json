@@ -84,12 +84,12 @@
     "FXE": "2026-12-18 Underweight"
   },
   "prices": {
-    "BTC-USD": 45364.48828125,
+    "BTC-USD": 45349.19140625,
     "QQQ": 678.0
   },
-  "cash": 6723.895645596776,
+  "cash": 6723.8956455967755,
   "analisis": {
-    "fecha": "2026-12-22T11:52:48+00:00",
+    "fecha": "2026-12-22T11:54:20+00:00",
     "filas": [
       [
         "Situaci\u00f3n",
@@ -150,5 +150,5 @@
     "resumen": "Prueba FTMO de 10.000 $ con las notas del equipo de IAs en 8 activos (compra con Buy/Overweight, corto con Sell, cierra con Underweight). Sin backtest posible."
   },
   "last_bar": "2026-12-22 10:00",
-  "actualizado": "2026-12-22T11:52:48+00:00"
+  "actualizado": "2026-12-22T11:54:20+00:00"
 }
