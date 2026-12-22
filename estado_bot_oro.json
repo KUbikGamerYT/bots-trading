@@ -6,14 +6,14 @@
   "cash": 100.51285778121898,
   "positions": {},
   "prices": {},
-  "actualizado": "2026-12-22T10:53:19+00:00",
+  "actualizado": "2026-12-22T11:08:15+00:00",
   "analisis": {
-    "fecha": "2026-12-22T10:53:19+00:00",
+    "fecha": "2026-12-22T11:08:15+00:00",
     "filas": [
       [
         "Oro",
         "no",
-        "Media r\u00e1pida (EMA 5) 3632.57 por debajo de la lenta (EMA 13) 3653.02. Necesita que se crucen hacia arriba con vela verde para comprar. Diferencia 0.56 %."
+        "Media r\u00e1pida (EMA 5) 3632.57 por debajo de la lenta (EMA 13) 3653.00. Necesita que se crucen hacia arriba con vela verde para comprar. Diferencia 0.56 %."
       ]
     ],
     "resumen": "Opera cuando las medias de 5 y 13 velas de 4h se cruzan con una vela que lo confirma. \u00daltima vela cerrada: 22/12 04:00 UTC, cierre 3612.40."
