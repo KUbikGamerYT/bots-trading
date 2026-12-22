@@ -1,7 +1,3 @@
-  Bitcoin  valor 34.05 €  (+2.7 %)
-  S&P 500  valor 34.22 €  (+4.5 %)
---- 18/12/2026 21:11
-Capital simulado (agente IA): 102.46 €
   Bitcoin  valor 34.17 €  (+3.0 %)
   S&P 500  valor 34.22 €  (+4.5 %)
 --- 18/12/2026 22:08
@@ -598,3 +594,7 @@ Capital simulado (agente IA): 103.36 €
 Capital simulado (agente IA): 103.41 €
   S&P 500  valor 34.44 €  (+5.2 %)
   Bitcoin  valor 34.13 €  (-1.2 %)
+--- 22/12/2026 08:08
+Capital simulado (agente IA): 103.33 €
+  S&P 500  valor 34.44 €  (+5.2 %)
+  Bitcoin  valor 34.05 €  (-1.4 %)
