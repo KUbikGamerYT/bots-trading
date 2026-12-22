@@ -1,5 +1,3 @@
---- 16/12/2026 17:52
-Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,773.70 $, intento 1
 --- 16/12/2026 18:03
 Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,773.70 $, intento 1
 --- 16/12/2026 18:07
@@ -598,3 +596,5 @@ Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 10,005.59 $, intento 1
 Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 10,001.61 $, intento 1
 --- 22/12/2026 07:07
 Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 9,984.12 $, intento 1
+--- 22/12/2026 07:09
+Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 9,984.29 $, intento 1
