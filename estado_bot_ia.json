@@ -1,29 +1,22 @@
 {
-  "cash": 34.83516200559688,
+  "cash": 70.4918487653012,
   "positions": {
     "SPY": {
       "units": 0.05031321653450593,
       "entry": 650.7149312078195,
       "time": "2026-12-16",
       "stop": 0
-    },
-    "BTC-USD": {
-      "units": 0.0008135628297802344,
-      "entry": 42436.800323490286,
-      "time": "2026-12-20",
-      "stop": 0
     }
   },
   "last_bar": "2026-12-22",
-  "ultima_decision": "2026-12-22T14:43:13+00:00",
+  "ultima_decision": "2026-12-22T20:57:18+00:00",
   "start": "2026-11-12T20:02:09.612120+00:00",
   "prices": {
-    "SPY": 679.1000133846776,
-    "BTC-USD": 42465.34038126065
+    "SPY": 680.5852003770872
   },
-  "actualizado": "2026-12-22T20:08:25+00:00",
+  "actualizado": "2026-12-22T20:57:18+00:00",
   "decididos": {
-    "BTC-USD": "2026-12-21T09:29:36+00:00",
+    "BTC-USD": "2026-12-22T20:57:18+00:00",
     "SPY": "2026-12-22T14:38:24+00:00",
     "GLD": "2026-12-22T14:43:13+00:00"
   },
@@ -32,8 +25,8 @@
     "filas": [
       [
         "Bitcoin",
-        "cartera",
-        "Nota de la IA: ERROR (error: se reintenta ma\u00f1ana). An\u00e1lisis del 2026-12-21:\n\nGoogleAPIError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+        "no",
+        "Nota de la IA: Underweight (vende / no compra). An\u00e1lisis del 2026-12-21:\n\n**Rating**: Underweight\n\n**Executive Summary**: BTC-USD cotiza en un entorno correctivo bajista, operando significativamente por debajo de sus medias m\u00f3viles de 50 y 200 d\u00edas. Se recomienda reducir la exposici\u00f3n actual entre un 25% y 50% de la asignaci\u00f3n est\u00e1ndar, aprovechando cualquier rebote t\u00e9cnico hacia la EMA de 10 periodos en 46,205.25 USD para mitigar ca\u00eddas hacia la banda inferior de Bollinger en 40,319.46 USD.\n\n**Investment Thesis**: La decisi\u00f3n de mantener una postura Underweight est\u00e1 respaldada por la evidencia un\u00e1nime de los analistas sobre la tendencia bajista estructural del activo. BTC-USD se encuentra profundamente deprimido frente a la SMA de 200 d\u00edas (68,715.88 USD) y la SMA de 50 d\u00edas (58,931.50 USD). Aunque el RSI en 33.88 y un ATR elevado de 2,794.91 USD reflejan una presi\u00f3n vendedora masiva y alta volatilidad, la postura conservadora y neutral demuestra que operar en contra de esta estructura sin una reducci\u00f3n de riesgo expone a p\u00e9rdidas inaceptables. Lo que cambiar\u00eda esta tesis ser\u00eda la recuperaci\u00f3n sostenida de las medias m\u00f3viles clave y la reversi\u00f3n de la presi\u00f3n vendedora institucional.\n\n**Price Target**: 40319.46\n\n**Time Horizon**: 1-3 months"
       ],
       [
         "S&P 500",
@@ -46,10 +39,10 @@
         "Nota de la IA: Hold (no toca nada). An\u00e1lisis del 2026-12-21:\n\n**Rating**: Hold\n\n**Executive Summary**: Mantener la postura actual en GLD sin incrementar exposici\u00f3n, evitando nuevas entradas t\u00e1cticas largas mientras el precio cotice por debajo de sus medias m\u00f3viles clave. Utilizar cualquier rebote t\u00e9cnico menor hacia la zona de 337.15 para optimizar el riesgo, y esperar a que el instrumento supere de manera sostenida los 354.60 antes de considerar una expansi\u00f3n.\n\n**Investment Thesis**: El an\u00e1lisis conjunto de los argumentos revela que, aunque GLD cuenta con fundamentos s\u00f3lidos a largo plazo como el respaldo de los bancos centrales y su valor refugio, la evidencia t\u00e9cnica a corto plazo es categ\u00f3ricamente desfavorable. El instrumento opera en 331.29, muy por debajo de su media m\u00f3vil de 50 d\u00edas (354.60) y de la de 200 d\u00edas (392.75), con un RSI d\u00e9bil en 40.89 y un entorno macroecon\u00f3mico presionado por tasas restrictivas que elevan el costo de oportunidad. La postura neutral e intermedia prevalece: ni es prudente cazar un cuchillo cayendo con stops amplios basados en el ATR de 7.17 como suger\u00eda el analista agresivo, ni es necesario liquidar en p\u00e1nico ignorando el valor estructural del activo. La condici\u00f3n para cambiar esta postura a una calificaci\u00f3n de compra ser\u00e1 la recuperaci\u00f3n con volumen y confirmaci\u00f3n de la media m\u00f3vil de 50 d\u00edas.\n\n**Price Target**: not provided\n\n**Time Horizon**: 3-6 months"
       ]
     ],
-    "fecha": "2026-12-22T14:43:13+00:00"
+    "fecha": "2026-12-22T20:57:18+00:00"
   },
   "decidido_cierre": {
-    "BTC-USD": "2026-12-20",
+    "BTC-USD": "2026-12-21",
     "SPY": "2026-12-21",
     "GLD": "2026-12-21"
   }
