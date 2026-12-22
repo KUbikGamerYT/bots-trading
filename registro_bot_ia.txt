@@ -1,20 +1,5 @@
 Capital simulado (agente IA): 103.66 €
   S&P 500  valor 34.30 €  (+4.8 %)
---- 20/12/2026 10:08
-Capital simulado (agente IA): 103.66 €
-  S&P 500  valor 34.30 €  (+4.8 %)
---- 20/12/2026 11:08
-Capital simulado (agente IA): 103.66 €
-  S&P 500  valor 34.30 €  (+4.8 %)
---- 20/12/2026 12:08
-Capital simulado (agente IA): 103.66 €
-  S&P 500  valor 34.30 €  (+4.8 %)
---- 20/12/2026 13:08
-Capital simulado (agente IA): 103.66 €
-  S&P 500  valor 34.30 €  (+4.8 %)
---- 20/12/2026 13:09
-Capital simulado (agente IA): 103.66 €
-  S&P 500  valor 34.30 €  (+4.8 %)
 --- 20/12/2026 13:45 DECISIÓN DIARIA
 Reddit RSS fetch failed for r/Bitcoin+CryptoCurrency+CryptoMarkets · BTC: HTTP Error 404: Not Found
 Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
@@ -609,4 +594,7 @@ Decisión diaria: Bitcoin (cierre del 2026-12-21)
            **Rating**: Underweight **Executive Summary**: BTC-USD cotiza en un entorno correctivo bajista, operando significativamente por debajo de sus medias móviles de 50 y 200 días. Se recomienda reducir la exposición actual entre un 25% y 50% de la asignac
   VENTA  Bitcoin  a 43827.82 €  resultado +1.13 €
 Capital simulado (agente IA): 104.73 €
+  S&P 500  valor 34.24 €  (+4.6 %)
+--- 22/12/2026 22:08
+Capital simulado (agente IA): 104.74 €
   S&P 500  valor 34.24 €  (+4.6 %)
