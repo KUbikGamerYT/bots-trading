@@ -2,9 +2,9 @@
   "start": "2026-12-21T09:43:28.352089+00:00",
   "cobrado": 0.0,
   "cobros": 0,
-  "ultima_vela": "2026-12-22T15:00:00+00:00",
+  "ultima_vela": "2026-12-22T15:30:00+00:00",
   "fase": 1,
-  "balance": 9997.54831199695,
+  "balance": 9993.625877256509,
   "positions": {
     "BTC-USD": {
       "units": 0.021827758038327694,
@@ -19,27 +19,31 @@
       "time": "2026-12-21 15:30",
       "stop": 650.2674,
       "motivo": "IA: Overweight (2026-12-18)"
-    }
-  },
-  "pendientes": {
+    },
     "SPY": {
-      "nota": "Overweight",
-      "fecha": "2026-12-21",
-      "desde": "2026-12-22T15:22:46+00:00"
+      "units": 4.2201819333241035,
+      "entry": 728.5900268554688,
+      "time": "2026-12-22 16:30",
+      "stop": 704.8944,
+      "motivo": "IA: Overweight (2026-12-21)"
     },
     "FXE": {
-      "nota": "Sell",
-      "fecha": "2026-12-21",
-      "desde": "2026-12-22T15:22:46+00:00"
+      "units": -101.18384918270604,
+      "entry": 98.83000183105469,
+      "time": "2026-12-22 16:30",
+      "stop": 99.7543,
+      "motivo": "IA: Sell (2026-12-21)"
     }
   },
+  "pendientes": {},
   "inicio_fase": "2026-12-21",
   "dias_op": [
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22"
   ],
   "dia": "2026-12-22",
   "inicio_dia": 9988.317241726732,
-  "ultima_op": "2026-12-21",
+  "ultima_op": "2026-12-22",
   "bloqueo_dia": null,
   "prudente": false,
   "intentos": 1,
@@ -95,17 +99,19 @@
     "FXE": "2026-12-21 Sell"
   },
   "prices": {
-    "BTC-USD": 45331.8984375,
-    "QQQ": 665.375
+    "BTC-USD": 45468.2890625,
+    "QQQ": 665.4600219726562,
+    "SPY": 726.4450073242188,
+    "FXE": 98.75499725341797
   },
-  "cash": 6723.895645596776,
+  "cash": 13645.190742720763,
   "analisis": {
-    "fecha": "2026-12-22T16:22:39+00:00",
+    "fecha": "2026-12-22T16:37:45+00:00",
     "filas": [
       [
         "Situaci\u00f3n",
         "cerca",
-        "Fase 1 (objetivo +10 %). Cuenta: 9.954 $, faltan 1.046 $ para el objetivo (11.000 $). D\u00edas con operaciones en esta fase: 1 (m\u00ednimo 4)."
+        "Fase 1 (objetivo +10 %). Cuenta: 9.952 $, faltan 1.048 $ para el objetivo (11.000 $). D\u00edas con operaciones en esta fase: 2 (m\u00ednimo 4)."
       ],
       [
         "L\u00edmites",
@@ -129,8 +135,8 @@
       ],
       [
         "S&P 500",
-        "si",
-        "Orden pendiente: se ejecuta en la pr\u00f3xima vela de 1 hora. \u00daltima nota de la IA: Overweight (cierre del 2026-12-21).\n\n**Rating**: Overweight **Executive Summary**: Se recomienda una postura de Overweight para SPY mediante una entrada gradual fraccionada. El tama\u00f1o de la posici\u00f3n debe ajustarse de forma moderada entre 1.25x y 1.5x de la asignaci\u00f3n base, utilizando un stop-loss en $705.32 para gestionar la alta volatilidad reflejada por el ATR de 13.07 y la resistencia de la SMA de 50 sesiones en $738.74, con un ho"
+        "cartera",
+        "Comprado desde 2026-12-22 16:30 a 728.59, stop 704.89. \u00daltima nota de la IA: Overweight (cierre del 2026-12-21).\n\n**Rating**: Overweight **Executive Summary**: Se recomienda una postura de Overweight para SPY mediante una entrada gradual fraccionada. El tama\u00f1o de la posici\u00f3n debe ajustarse de forma moderada entre 1.25x y 1.5x de la asignaci\u00f3n base, utilizando un stop-loss en $705.32 para gestionar la alta volatilidad reflejada por el ATR de 13.07 y la resistencia de la SMA de 50 sesiones en $738.74, con un ho"
       ],
       [
         "Nasdaq 100",
@@ -154,12 +160,12 @@
       ],
       [
         "Euro/d\u00f3lar",
-        "no",
-        "Orden pendiente: se ejecuta en la pr\u00f3xima vela de 1 hora. \u00daltima nota de la IA: Sell (cierre del 2026-12-21).\n\n**Rating**: Sell\n\n**Executive Summary**: Se recomienda una postura bajista firme sobre FXE mediante una asignaci\u00f3n defensiva por debajo de una posici\u00f3n est\u00e1ndar. El plan de entrada consiste en aprovechar un pullback t\u00e1ctico hacia la zona de 99.17 o 99.85, manteniendo un stop-loss estricto en 101.56 y un horizonte de corto a mediano plazo.\n\n**Investment Thesis**: La tesis bajista se ancla en la fuerte presi\u00f3n estructural documentada en el debate, con FXE cotizando a 98.72, muy por debajo de su SMA de 50 (101.56) y de su SMA de 200 (104.94). El impulso negativo se ve respaldado por un MACD bajista y un RSI en 35.08 que anticipa continuidad en la presi\u00f3n vendedora. Aunque los analistas conservadores advierten sobre un soporte delgado y el riesgo de rebotes por cobertura de cortos cerca de la banda inferior de Bollinger en 98.18, la sincron\u00eda entre el an\u00e1lisis t\u00e9cnico y el plan del analista agresivo e inversor justifica la entrada corta bajo una gesti\u00f3n de riesgo disciplinada con stop loss en la SMA de 50. Lo que cambiar\u00eda esta tesis es una invalidaci\u00f3n t\u00e9cnica sostenida por encima de la media m\u00f3vil de 50 periodos o un cambio dr\u00e1stico en las directrices monetarias del BCE frente a la Fed.\n\n**Price Target**: 98.19\n\n**Time Horizon**: 1-3 months"
+        "cartera",
+        "Corto desde 2026-12-22 16:30 a 98.83, stop 99.75. \u00daltima nota de la IA: Sell (cierre del 2026-12-21).\n\n**Rating**: Sell\n\n**Executive Summary**: Se recomienda una postura bajista firme sobre FXE mediante una asignaci\u00f3n defensiva por debajo de una posici\u00f3n est\u00e1ndar. El plan de entrada consiste en aprovechar un pullback t\u00e1ctico hacia la zona de 99.17 o 99.85, manteniendo un stop-loss estricto en 101.56 y un horizonte de corto a mediano plazo.\n\n**Investment Thesis**: La tesis bajista se ancla en la fuerte presi\u00f3n estructural documentada en el debate, con FXE cotizando a 98.72, muy por debajo de su SMA de 50 (101.56) y de su SMA de 200 (104.94). El impulso negativo se ve respaldado por un MACD bajista y un RSI en 35.08 que anticipa continuidad en la presi\u00f3n vendedora. Aunque los analistas conservadores advierten sobre un soporte delgado y el riesgo de rebotes por cobertura de cortos cerca de la banda inferior de Bollinger en 98.18, la sincron\u00eda entre el an\u00e1lisis t\u00e9cnico y el plan del analista agresivo e inversor justifica la entrada corta bajo una gesti\u00f3n de riesgo disciplinada con stop loss en la SMA de 50. Lo que cambiar\u00eda esta tesis es una invalidaci\u00f3n t\u00e9cnica sostenida por encima de la media m\u00f3vil de 50 periodos o un cambio dr\u00e1stico en las directrices monetarias del BCE frente a la Fed.\n\n**Price Target**: 98.19\n\n**Time Horizon**: 1-3 months"
       ]
     ],
     "resumen": "Prueba FTMO de 10.000 $ con las notas del equipo de IAs en 8 activos (compra con Buy/Overweight, corto con Sell, cierra con Underweight). Sin backtest posible."
   },
-  "last_bar": "2026-12-22 15:00",
-  "actualizado": "2026-12-22T16:22:39+00:00"
+  "last_bar": "2026-12-22 15:30",
+  "actualizado": "2026-12-22T16:37:45+00:00"
 }
