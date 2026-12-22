@@ -1,7 +1,3 @@
-Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
-Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
-Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
-Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
 Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
 Decisión diaria: Bitcoin (cierre del 2026-12-18), S&P 500 (cierre del 2026-12-18), Oro (cierre del 2026-12-18)
   Bitcoin   nota de la IA: Sell
@@ -598,3 +594,7 @@ Capital simulado (agente IA): 103.63 €
 Capital simulado (agente IA): 103.50 €
   S&P 500  valor 34.38 €  (+5.0 %)
   Bitcoin  valor 34.28 €  (-0.7 %)
+--- 22/12/2026 14:38
+Capital simulado (agente IA): 103.54 €
+  S&P 500  valor 34.38 €  (+5.0 %)
+  Bitcoin  valor 34.32 €  (-0.6 %)
