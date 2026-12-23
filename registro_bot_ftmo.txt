@@ -1,6 +1,4 @@
 Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,773.70 $, intento 1
---- 18/12/2026 03:07
-Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,773.70 $, intento 1
 --- 18/12/2026 04:07
 Procesando cierre del 2026-12-17 (fase 1)
 Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,773.70 $, intento 1
@@ -597,4 +595,6 @@ Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 10,031.63 $, intento 1
   CIERRA Bitcoin        a 47987.96  resultado +62.39 $ (IA: Underweight (2026-12-21))
 Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 10,022.78 $, intento 1
 --- 23/12/2026 01:07
+Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 10,022.78 $, intento 1
+--- 23/12/2026 02:07
 Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 10,022.78 $, intento 1
