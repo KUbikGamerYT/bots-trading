@@ -1,45 +1,3 @@
-  S&P 500  valor 34.24 €  (+4.6 %)
---- 21/12/2026 10:23
-Capital simulado (agente IA): 103.58 €
-  S&P 500  valor 34.21 €  (+4.5 %)
---- 21/12/2026 10:26 DECISIÓN DIARIA
-Reddit RSS fetch failed for r/Bitcoin+CryptoCurrency+CryptoMarkets · BTC: HTTP Error 404: Not Found
-Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
-Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
-Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · SPY: HTTP Error 404: Not Found
-Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · SPY: HTTP Error 404: Not Found
-Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · GLD: HTTP Error 404: Not Found
-Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
-Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
-Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
-Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
-Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
-Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
-Decisión diaria: Bitcoin (cierre del 2026-12-20), S&P 500 (cierre del 2026-12-20), Oro (cierre del 2026-12-20)
-  Bitcoin   nota de la IA: Overweight
-           **Rating**: Overweight **Executive Summary**: Implementar una estrategia de acumulación escalonada (DCA) para BTC-USD utilizando un tamaño de posición moderado y reducido (1.5% - 2%) en la zona de descuento actual de $46,406.33. Se establece un stop-
-  COMPRA Bitcoin  a 42436.80 €  por 34.53 €
-  S&P 500  fallo de la IA, reintento en 2 min: GoogleAPIError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. S
-  S&P 500   nota de la IA: Hold
-           **Rating**: Hold **Executive Summary**: Mantener la asignación actual en SPY sin incrementar la exposición neta, operando en el rango de consolidación delimitado. Establecer un stop-loss estricto en el soporte de la media móvil de 10 días en 711.56 p
-  Oro       nota de la IA: Hold
-           **Rating**: Hold **Executive Summary**: Mantener la asignación actual estándar en GLD sin incrementar exposición. Vigilar de cerca el soporte en 322.14 y el stop loss en 319.05, condicionando cualquier futura compra a la ruptura de la EMA de 10 días 
-Capital simulado (agente IA): 103.54 €
-  S&P 500  valor 34.21 €  (+4.5 %)
-  Bitcoin  valor 34.49 €  (-0.1 %)
---- 21/12/2026 11:05
-Capital simulado (agente IA): 103.51 €
-  S&P 500  valor 34.22 €  (+4.5 %)
-  Bitcoin  valor 34.46 €  (-0.2 %)
---- 21/12/2026 11:08
-Capital simulado (agente IA): 103.45 €
-  S&P 500  valor 34.21 €  (+4.5 %)
-  Bitcoin  valor 34.40 €  (-0.4 %)
---- 21/12/2026 11:23
-Capital simulado (agente IA): 103.36 €
-  S&P 500  valor 34.19 €  (+4.4 %)
-  Bitcoin  valor 34.34 €  (-0.5 %)
---- 21/12/2026 11:38
 Capital simulado (agente IA): 103.36 €
   S&P 500  valor 34.19 €  (+4.4 %)
   Bitcoin  valor 34.34 €  (-0.5 %)
@@ -637,3 +595,6 @@ Decisión diaria: Bitcoin (cierre del 2026-12-22), S&P 500 (cierre del 2026-12-2
            **Rating**: Sell **Executive Summary**: Adoptar una postura de venta táctica en GLD asignando un 2% a 3% del portafolio para capitalizar la tendencia bajista de medio plazo. Establecer una orden de stop loss en 338.46 para gestionar el riesgo ante el
 Capital simulado (agente IA): 104.98 €
   S&P 500  valor 34.49 €  (+5.4 %)
+--- 23/12/2026 15:56
+Capital simulado (agente IA): 104.94 €
+  S&P 500  valor 34.45 €  (+5.2 %)

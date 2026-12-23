@@ -28,7 +28,13 @@
       "motivo": "IA: Sell (2026-12-21)"
     }
   },
-  "pendientes": {},
+  "pendientes": {
+    "GLD": {
+      "nota": "Sell",
+      "fecha": "2026-12-22",
+      "desde": "2026-12-23T14:55:55+00:00"
+    }
+  },
   "inicio_fase": "2026-12-21",
   "dias_op": [
     "2026-12-21",
@@ -84,27 +90,27 @@
   },
   "vistas": {
     "BTC-USD": "2026-12-21 Underweight",
-    "SPY": "2026-12-21 Overweight",
-    "GLD": "2026-12-21 Hold",
-    "ETH-USD": "2026-12-21 Hold",
+    "SPY": "2026-12-22 Hold",
+    "GLD": "2026-12-22 Sell",
+    "ETH-USD": "2026-12-22 Underweight",
     "QQQ": "2026-12-21 Hold",
     "EWG": "2026-12-21 Hold",
     "USO": "2026-12-21 Hold",
     "FXE": "2026-12-21 Sell"
   },
   "prices": {
-    "QQQ": 669.1749877929688,
-    "SPY": 728.6799926757812,
-    "FXE": 98.78500366210938
+    "QQQ": 671.760009765625,
+    "SPY": 730.3499755859375,
+    "FXE": 98.44999694824219
   },
   "cash": 14689.77871236379,
   "analisis": {
-    "fecha": "2026-12-23T14:07:45+00:00",
+    "fecha": "2026-12-23T14:55:55+00:00",
     "filas": [
       [
         "Situaci\u00f3n",
         "cerca",
-        "Fase 1 (objetivo +10 %). Cuenta: 10.023 $, faltan 977 $ para el objetivo (11.000 $). D\u00edas con operaciones en esta fase: 3 (m\u00ednimo 4)."
+        "Fase 1 (objetivo +10 %). Cuenta: 10.072 $, faltan 928 $ para el objetivo (11.000 $). D\u00edas con operaciones en esta fase: 3 (m\u00ednimo 4)."
       ],
       [
         "L\u00edmites",
@@ -123,13 +129,13 @@
       ],
       [
         "Ethereum",
-        "cerca",
-        "Sin posici\u00f3n. \u00daltima nota de la IA: Hold (cierre del 2026-12-21).\n\n**Rating**: Hold\n\n**Executive Summary**: Mantener la asignaci\u00f3n actual en ETH-USD sin realizar nuevas compras ni ventas ante un escenario de se\u00f1ales t\u00e9cnicas y fundamentales mixtas. Se establece una estrategia defensiva con un precio de entrada de 1,460.00 USD, stop-loss en 1,350.00 USD y un horizonte temporal de 2 a 4 semanas.\n\n**Investment Thesis**: La decisi\u00f3n de mantener se sustenta en el equilibrio de fuerzas presentado por los analistas. Por un lado, el analista agresivo destaca la acumulaci\u00f3n hist\u00f3rica del 5% de la oferta por Bitmine y entradas netas positivas en ETFs ($47.8 millones), respaldadas por un RSI en 44.37 y MACD positivo. Por otro lado, el analista conservador y el analista neutral advierten que la pausa temporal en las compras de Bitmine, sumada a la ubicaci\u00f3n del precio muy por debajo de las medias m\u00f3viles de 50 y 200 periodos y un entorno macroecon\u00f3mico restrictivo, anulan la posibilidad de una ruptura alcista inmediata. La evidencia muestra un mercado en fase de consolidaci\u00f3n y construcci\u00f3n de suelo, donde ni la euforia compradora ni el p\u00e1nico bajista tienen suficiente peso para inclinar la balanza de forma definitiva. Lo que cambiar\u00eda esta tesis ser\u00eda una ruptura consolidada de la resistencia de los 1,500 USD con volumen institucional o, por el contrario, una p\u00e9rdida del soporte cr\u00edtico que invalide el sesgo de estabilizaci\u00f3n actual.\n\n**Price Target**: 1620.0\n\n**Time Horizon**: 2 a 4 semanas"
+        "no",
+        "Sin posici\u00f3n. \u00daltima nota de la IA: Underweight (cierre del 2026-12-22).\n\n**Rating**: Underweight\n\n**Executive Summary**: Reducir la exposici\u00f3n en ETH-USD recortando la asignaci\u00f3n actual en un 50% respecto al tama\u00f1o est\u00e1ndar. Se recomienda aprovechar cualquier aproximaci\u00f3n t\u00e9cnica a la resistencia de 1600.10 para aligerar carga, manteniendo liquidez y evitando compras agresivas ante la persistente tendencia bajista macroecon\u00f3mica.\n\n**Investment Thesis**: El debate deja en claro que, a pesar de un alivio t\u00e9cnico de corto plazo con el precio rebotando desde los m\u00ednimos y un histograma MACD positivo de 31.93, la estructura macroecon\u00f3mica de ETH-USD sigue fuertemente bajista. El activo cotiza en 1545.01, muy por debajo de la SMA de 50 d\u00edas (1707.86) y de la SMA de 200 d\u00edas (2036.60), y enfrenta presiones bajistas reales como el cese de compras de Bitmine y las masivas salidas de 1.5 mil millones de d\u00f3lares en ETPs durante noviembre. Aunque existen fundamentos s\u00f3lidos a largo plazo como la tokenizaci\u00f3n y la seguridad post-cu\u00e1ntica para 2027, el riesgo inmediato de una correcci\u00f3n hacia los 1200 d\u00f3lares inclina la balanza a favor de la prudencia. Un cambio de postura requerir\u00eda una estabilizaci\u00f3n real por encima de la SMA de 50 d\u00edas y un retorno sostenido del flujo institucional.\n\n**Price Target**: 1200.0\n\n**Time Horizon**: 3-6 months"
       ],
       [
         "S&P 500",
         "cartera",
-        "Comprado desde 2026-12-22 16:30 a 728.59, stop 704.89. \u00daltima nota de la IA: Overweight (cierre del 2026-12-21).\n\n**Rating**: Overweight **Executive Summary**: Se recomienda una postura de Overweight para SPY mediante una entrada gradual fraccionada. El tama\u00f1o de la posici\u00f3n debe ajustarse de forma moderada entre 1.25x y 1.5x de la asignaci\u00f3n base, utilizando un stop-loss en $705.32 para gestionar la alta volatilidad reflejada por el ATR de 13.07 y la resistencia de la SMA de 50 sesiones en $738.74, con un ho"
+        "Comprado desde 2026-12-22 16:30 a 728.59, stop 704.89. \u00daltima nota de la IA: Hold (cierre del 2026-12-22).\n\n**Rating**: Hold **Executive Summary**: Mantener la exposici\u00f3n actual en SPY sin realizar nuevas compras t\u00e1cticas, dada la fuerte resistencia t\u00e9cnica en la zona de las medias m\u00f3viles de 200 (731.88) y 50 sesiones (738.74). El horizonte temporal sugerido es de corto a mediano plazo para evaluar la ruptura de dichas resistencias. **Investment Thesis**: La evidencia t\u00e9cnica y macroecon\u00f3mica se encuen"
       ],
       [
         "Nasdaq 100",
@@ -143,8 +149,8 @@
       ],
       [
         "Oro",
-        "cerca",
-        "Sin posici\u00f3n. \u00daltima nota de la IA: Hold (cierre del 2026-12-21).\n\n**Rating**: Hold **Executive Summary**: Mantener la postura actual en GLD sin incrementar exposici\u00f3n, evitando nuevas entradas t\u00e1cticas largas mientras el precio cotice por debajo de sus medias m\u00f3viles clave. Utilizar cualquier rebote t\u00e9cnico menor hacia la zona de 337.15 para optimizar el riesgo, y esperar a que el instrumento supere de manera sostenida los 354.60 antes de considerar una expansi\u00f3"
+        "no",
+        "Orden pendiente: se ejecuta en la pr\u00f3xima vela de 1 hora. \u00daltima nota de la IA: Sell (cierre del 2026-12-22).\n\n**Rating**: Sell **Executive Summary**: Adoptar una postura de venta t\u00e1ctica en GLD asignando un 2% a 3% del portafolio para capitalizar la tendencia bajista de medio plazo. Establecer una orden de stop loss en 338.46 para gestionar el riesgo ante el ATR de 7.17 y fijar un objetivo de beneficio en la zona de la banda inferior de Bollinger cercana a 324.00. **Investment Thesis**: La evidencia t\u00e9cni"
       ],
       [
         "Petr\u00f3leo",
@@ -160,5 +166,5 @@
     "resumen": "Prueba FTMO de 10.000 $ con las notas del equipo de IAs en 8 activos (compra con Buy/Overweight, corto con Sell, cierra con Underweight). Sin backtest posible."
   },
   "last_bar": "2026-12-23 13:00",
-  "actualizado": "2026-12-23T14:07:45+00:00"
+  "actualizado": "2026-12-23T14:55:55+00:00"
 }
