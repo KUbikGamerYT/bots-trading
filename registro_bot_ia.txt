@@ -1,6 +1,3 @@
-Capital simulado (agente IA): 103.66 €
-  S&P 500  valor 34.30 €  (+4.8 %)
---- 20/12/2026 17:08
 Crumb fetch rate-limited (HTTP 429), continuing without crumb
 Capital simulado (agente IA): 103.66 €
   S&P 500  valor 34.30 €  (+4.8 %)
@@ -597,4 +594,7 @@ Capital simulado (agente IA): 104.90 €
   S&P 500  valor 34.41 €  (+5.1 %)
 --- 23/12/2026 05:08
 Capital simulado (agente IA): 104.93 €
+  S&P 500  valor 34.44 €  (+5.2 %)
+--- 23/12/2026 06:08
+Capital simulado (agente IA): 104.94 €
   S&P 500  valor 34.44 €  (+5.2 %)
