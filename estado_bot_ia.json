@@ -9,14 +9,14 @@
     }
   },
   "last_bar": "2026-12-23",
-  "ultima_decision": "2026-12-23T14:24:09+00:00",
+  "ultima_decision": "2026-12-23T20:49:24+00:00",
   "start": "2026-11-12T20:02:09.612120+00:00",
   "prices": {
-    "SPY": 686.4154679210928
+    "SPY": 686.8525010342877
   },
-  "actualizado": "2026-12-23T20:09:58+00:00",
+  "actualizado": "2026-12-23T20:49:24+00:00",
   "decididos": {
-    "BTC-USD": "2026-12-22T20:57:18+00:00",
+    "BTC-USD": "2026-12-23T20:49:24+00:00",
     "SPY": "2026-12-23T14:21:42+00:00",
     "GLD": "2026-12-23T14:24:09+00:00"
   },
@@ -25,8 +25,8 @@
     "filas": [
       [
         "Bitcoin",
-        "no",
-        "Nota de la IA: ERROR (error: se reintenta ma\u00f1ana). An\u00e1lisis del 2026-12-22:\n\nGoogleAPIError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+        "cerca",
+        "Nota de la IA: Hold (no toca nada). An\u00e1lisis del 2026-12-22:\n\n**Rating**: Hold\n\n**Executive Summary**: Mantener una postura defensiva de 0% de asignaci\u00f3n en BTC-USD debido a la tendencia bajista macro estructural y alta volatilidad. Evitar nuevas entradas largas hasta que se confirme una ruptura real por encima de las medias m\u00f3viles clave de 50 y 200 d\u00edas. Horizonte temporal de corto a medio plazo.\n\n**Investment Thesis**: La evidencia del analista conservador y neutral resulta m\u00e1s s\u00f3lida que la del analista agresivo al se\u00f1alar que el precio actual de 47,983.52 USD se encuentra muy por debajo de la SMA de 50 d\u00edas (58,357.62 USD) y de la SMA de 200 d\u00edas (68,651.19 USD). Aunque el analista alcista defiende el rebote t\u00e9cnico actual apoyado en la expansi\u00f3n del MACDh (861.10) y la superaci\u00f3n de la EMA de 10 d\u00edas, el MACD global profundamente negativo (-3,453.27), el RSI tibio en 43.41 y un ATR elevado de aproximadamente 2,943 USD confirman que el activo opera dentro de un mercado bajista profundo. La alta volatilidad en este contexto representa un riesgo inaceptable de barrido de stop-loss m\u00e1s que una oportunidad de alta ganancia. Lo que cambiar\u00eda esta tesis es una ruptura consolidada y con volumen de las resistencias clave y las medias m\u00f3viles de largo plazo.\n\n**Price Target**: not provided\n\n**Time Horizon**: 3-6 months"
       ],
       [
         "S&P 500",
@@ -39,10 +39,10 @@
         "Nota de la IA: Sell (vende / no compra). An\u00e1lisis del 2026-12-22:\n\n**Rating**: Sell\n\n**Executive Summary**: Adoptar una postura de venta t\u00e1ctica en GLD asignando un 2% a 3% del portafolio para capitalizar la tendencia bajista de medio plazo. Establecer una orden de stop loss en 338.46 para gestionar el riesgo ante el ATR de 7.17 y fijar un objetivo de beneficio en la zona de la banda inferior de Bollinger cercana a 324.00.\n\n**Investment Thesis**: La evidencia t\u00e9cnica de los analistas confirma que la estructura de GLD es predominantemente bajista, con el precio cotizando claramente por debajo de las medias m\u00f3viles clave de 50 y 200 d\u00edas (354.60 y 392.75). Aunque el activo ha experimentado una correcci\u00f3n profunda y presenta un RSI de 40.89 junto a un leve respiro en el histograma MACD (0.46), la falta de flujos institucionales s\u00f3lidos a corto plazo y la competencia de los T-Bills avalan que cualquier rebote es meramente un respiro t\u00e9cnico antes de retomar la ca\u00edda. Para mitigar los riesgos de la baja liquidez y alta volatilidad festiva advertidos por los analistas conservador y neutral, se ajusta la exposici\u00f3n a un tama\u00f1o moderado en lugar del 5% inicial, protegiendo el capital mientras se explota la tendencia bajista.\n\n**Price Target**: 324.0\n\n**Time Horizon**: 1-3 months"
       ]
     ],
-    "fecha": "2026-12-23T14:24:09+00:00"
+    "fecha": "2026-12-23T20:49:24+00:00"
   },
   "decidido_cierre": {
-    "BTC-USD": "2026-12-21",
+    "BTC-USD": "2026-12-22",
     "SPY": "2026-12-22",
     "GLD": "2026-12-22"
   }

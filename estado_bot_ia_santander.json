@@ -32,27 +32,28 @@
     }
   },
   "last_bar": "2026-12-23",
-  "ultima_nota": "Hold",
+  "ultima_nota": "Overweight",
   "start": "2026-12-21T19:44:45.762914+00:00",
   "prices": {
     "SAN.MC": 10.633999824523926
   },
-  "actualizado": "2026-12-23T20:10:00+00:00",
+  "actualizado": "2026-12-23T20:53:19+00:00",
   "analisis": {
     "resumen": "\u00daltimo an\u00e1lisis del equipo de IAs sobre Banco Santander (dos veces cada d\u00eda de bolsa: antes de abrir y por la tarde).",
     "filas": [
       [
         "Santander",
         "cartera",
-        "Nota de la IA: ERROR (error: se reintenta ma\u00f1ana). An\u00e1lisis del 2026-12-23 (tarde):\n\nGoogleAPIError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+        "Nota de la IA: Overweight (compra / mantiene su parte). An\u00e1lisis del 2026-12-23 (tarde):\n\n**Rating**: Overweight\n\n**Executive Summary**: Se recomienda iniciar una acumulaci\u00f3n escalonada en SAN.MC asignando el 75% de una posici\u00f3n est\u00e1ndar inicial en la zona de soporte actual entre 10.43 y 10.63. Se debe establecer un stop-loss estricto en 10.15 para proteger frente a m\u00ednimos y fijar un objetivo inicial hacia 11.90 de cara a 2027.\n\n**Investment Thesis**: La tesis alcista se impone gracias al s\u00f3lido crecimiento del beneficio neto subyacente proyectado hacia 2026-2027, la consolidaci\u00f3n en Brasil y una atractiva infravaloraci\u00f3n de hasta el 29%. Aunque el analista conservador advierte sobre la presi\u00f3n de las ampliaciones de capital y la resistencia de la media de 200 sesiones en 11.19, la evidencia fundamental unida al soporte t\u00e9cnico de corto plazo (con el precio sobre la EMA y el RSI en 51.45) justifica una postura de sobreponderaci\u00f3n gradual. Lo que cambiar\u00eda esta tesis ser\u00eda una ruptura a la baja del soporte de 10.15 o un deterioro macroecon\u00f3mico imprevisto.\n\n**Price Target**: 11.9\n\n**Time Horizon**: 3-6 months"
       ]
     ],
-    "fecha": "2026-12-23T14:51:33+00:00"
+    "fecha": "2026-12-23T20:53:19+00:00"
   },
   "turnos_hechos": [
     "2026-12-21 tarde",
-    "2026-12-22 tarde"
+    "2026-12-22 tarde",
+    "2026-12-23 tarde"
   ],
-  "ultima_decision": "2026-12-22T15:02:47+00:00",
+  "ultima_decision": "2026-12-23T20:53:19+00:00",
   "n_ops": 1
 }

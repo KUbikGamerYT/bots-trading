@@ -598,3 +598,18 @@ Capital simulado (agente IA acciones): 104.37 €
   Amazon   valor 21.43 €  (+8.1 %)
   Google   valor 21.39 €  (+8.6 %)
   Nvidia   valor 20.21 €  (-1.3 %)
+--- 23/12/2026 21:50 DECISIÓN DIARIA
+Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · AMZN: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Decisión diaria: Amazon (cierre del 2026-12-22)
+  Amazon    nota de la IA: Overweight
+           **Rating**: Overweight **Executive Summary**: Inicie una exposición gradual en AMZN asignando un 2.5% a 3% del capital de riesgo. Busque entradas escalonadas en retrocesos hacia la zona de $258.00 - $262.00 o tras una ruptura consolidada sobre $270.2
+Capital simulado (agente IA acciones): 104.36 €
+  Apple    valor 20.33 €  (+1.6 %)
+  Microsoft valor 21.02 €  (+5.1 %)
+  Amazon   valor 21.42 €  (+8.1 %)
+  Google   valor 21.41 €  (+8.7 %)
+  Nvidia   valor 20.20 €  (-1.4 %)

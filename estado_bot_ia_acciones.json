@@ -33,16 +33,16 @@
     }
   },
   "last_bar": "2026-12-23",
-  "ultima_decision": "2026-12-23T14:43:12+00:00",
+  "ultima_decision": "2026-12-23T20:51:35+00:00",
   "start": "2026-12-12T13:08:10.337014+00:00",
   "prices": {
-    "AAPL": 320.6965477154666,
-    "MSFT": 430.03757517211625,
-    "AMZN": 255.42957373940513,
-    "GOOGL": 270.65870011386215,
-    "NVDA": 130.86176369510852
+    "AAPL": 320.4439695570544,
+    "MSFT": 430.4170954102863,
+    "AMZN": 255.25408599785007,
+    "GOOGL": 270.9137082659314,
+    "NVDA": 130.77301138022017
   },
-  "actualizado": "2026-12-23T20:09:59+00:00",
+  "actualizado": "2026-12-23T20:51:35+00:00",
   "analisis": {
     "resumen": "\u00daltimo an\u00e1lisis del equipo de IAs para cada empresa (se renueva cada d\u00eda de bolsa).",
     "filas": [
@@ -64,7 +64,7 @@
       [
         "Amazon",
         "cartera",
-        "Nota de la IA: ERROR (error: se reintenta ma\u00f1ana). An\u00e1lisis del 2026-12-22:\n\nGoogleAPIError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+        "Nota de la IA: Overweight (compra / mantiene su parte). An\u00e1lisis del 2026-12-22:\n\n**Rating**: Overweight\n\n**Executive Summary**: Inicie una exposici\u00f3n gradual en AMZN asignando un 2.5% a 3% del capital de riesgo. Busque entradas escalonadas en retrocesos hacia la zona de $258.00 - $262.00 o tras una ruptura consolidada sobre $270.20, gestionando el riesgo con un stop-loss en $250.50 y un objetivo de beneficios de $285.00 a $290.00 en un horizonte de mediano plazo.\n\n**Investment Thesis**: El an\u00e1lisis se inclina firmemente hacia una postura constructiva respaldada por la ruptura alcista de la banda superior de Bollinger en $269.62, un RSI en 60.69 sin sobrecompra cr\u00edtica, y un fuerte volumen institucional junto con el impulso de AWS. Aunque el analista conservador advierte sobre una posible sobrextensi\u00f3n a muy corto plazo hacia la EMA de 10 sesiones y un stop-loss amplio, la evidencia estructural a favor de la tendencia alcista \u2014sostenida por las medias m\u00f3viles de 50 y 200 sesiones\u2014 y el flujo de dinero institucional superan dichos riesgos. La estrategia neutral de acumulaci\u00f3n fraccionada mitiga la volatilidad de entrada, permitiendo capturar el potencial de crecimiento respaldado por los s\u00f3lidos fundamentos operativos. Un cambio en la tesis requerir\u00eda una ruptura bajista sostenida por debajo del soporte principal de la media m\u00f3vil de 50 sesiones y un deterioro macroecon\u00f3mico generalizado que invalide el impulso del consumo y la infraestructura tecnol\u00f3gica.\n\n**Price Target**: 287.5\n\n**Time Horizon**: 3-6 months"
       ],
       [
         "Google",
@@ -72,20 +72,20 @@
         "Nota de la IA: Hold (no toca nada). An\u00e1lisis del 2026-12-22:\n\n**Rating**: Hold\n\n**Executive Summary**: Mantener una postura neutral de vigilancia defensiva para GOOGL sin incrementar la exposici\u00f3n actual en el nivel de 290.16. Se establece un stop-loss estricto en 268.00 utilizando el ATR de 10.35 y se contemplan tomas de beneficios t\u00e1cticas si el precio se acerca a la Banda Superior de Bollinger en 300.92.\n\n**Investment Thesis**: La decisi\u00f3n de mantener una postura de Hold se fundamenta en la perfecta balanza entre las se\u00f1ales t\u00e9cnicas de corto plazo y las limitaciones estructurales a largo plazo. Por un lado, el analista agresivo destaca un rebote t\u00e9cnico saludable desde los 262.57 hasta los 290.16, respaldado por un RSI de 54.24, un histograma MACD positivo de 1.86 y un VWMA de 279.51 que valida el apoyo institucional. Por otro lado, el analista conservador y el neutral advierten acertadamente que el precio sigue muy por debajo de la SMA de 200 en 333.70, enfrentando barreras t\u00e9cnicas ineludibles en la SMA de 50 en 296.08 y la Banda Superior de Bollinger en 300.92, adem\u00e1s de persistentes riesgos normativos y un CapEx elevado en inteligencia artificial. Dado que la evidencia t\u00e9cnica de corto plazo choca directamente con la tendencia macroecon\u00f3mica, la balanza se equilibra por completo, justificando una postura neutral de espera hasta una confirmaci\u00f3n de ruptura o un retroceso saludable.\n\n**Price Target**: not provided\n\n**Time Horizon**: 3-6 months"
       ]
     ],
-    "fecha": "2026-12-23T14:43:12+00:00"
+    "fecha": "2026-12-23T20:51:35+00:00"
   },
   "decididos": {
     "AAPL": "2026-12-23T14:26:16+00:00",
     "MSFT": "2026-12-23T14:28:18+00:00",
     "NVDA": "2026-12-23T14:31:27+00:00",
-    "AMZN": "2026-12-22T14:55:13+00:00",
+    "AMZN": "2026-12-23T20:51:35+00:00",
     "GOOGL": "2026-12-23T14:43:12+00:00"
   },
   "decidido_cierre": {
     "AAPL": "2026-12-22",
     "MSFT": "2026-12-22",
     "NVDA": "2026-12-22",
-    "AMZN": "2026-12-21",
+    "AMZN": "2026-12-22",
     "GOOGL": "2026-12-22"
   }
 }
