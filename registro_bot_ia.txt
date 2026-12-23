@@ -1,6 +1,3 @@
-           **Rating**: Hold **Executive Summary**: Mantener la exposición actual en SPY sin incrementar ni reducir la posición existente. Esperar a una ruptura confirmada y con fuerte volumen por encima de la media móvil de 200 días ($731.55) y la SMA de 50 día
-  Oro       nota de la IA: Underweight
-           **Rating**: Underweight **Executive Summary**: Reducir gradualmente la exposición actual en GLD aprovechando cualquier repunte táctico hacia la EMA de 10 (338.45 USD) o la banda media de Bollinger (336.82 USD). Se recomienda un tamaño de posición inf
 Capital simulado (agente IA): 103.66 €
   S&P 500  valor 34.30 €  (+4.8 %)
 --- 20/12/2026 14:08
@@ -597,4 +594,7 @@ Capital simulado (agente IA): 104.75 €
   S&P 500  valor 34.25 €  (+4.6 %)
 --- 23/12/2026 02:08
 Capital simulado (agente IA): 104.89 €
+  S&P 500  valor 34.40 €  (+5.1 %)
+--- 23/12/2026 03:08
+Capital simulado (agente IA): 104.90 €
   S&P 500  valor 34.40 €  (+5.1 %)
