@@ -4,22 +4,22 @@
   "last_bar": "2026-12-22",
   "start": "2026-11-08T12:41:06.217836+00:00",
   "prices": {
-    "BTC": 47269.77,
-    "ETH": 1520.49,
-    "BNB": 451.1,
-    "XRP": 0.7703,
+    "BTC": 47299.67,
+    "ETH": 1521.51,
+    "BNB": 451.4,
+    "XRP": 0.7708,
     "ADA": 0.1276,
-    "DOGE": 0.0497,
-    "LTC": 41.95,
-    "LINK": 7.714,
+    "DOGE": 0.04975,
+    "LTC": 41.94,
+    "LINK": 7.721,
     "TRX": 0.2847,
-    "XLM": 0.1135,
-    "BCH": 181.6,
-    "DOT": 0.545
+    "XLM": 0.1137,
+    "BCH": 181.9,
+    "DOT": 0.546
   },
-  "actualizado": "2026-12-23T08:52:42+00:00",
+  "actualizado": "2026-12-23T08:54:34+00:00",
   "analisis": {
-    "fecha": "2026-12-23T08:52:42+00:00",
+    "fecha": "2026-12-23T08:54:34+00:00",
     "resumen": "0 de 12 en tendencia alcista. Compra solo si adem\u00e1s el precio rompe el m\u00e1ximo de 55 d\u00edas.",
     "filas": [
       [
