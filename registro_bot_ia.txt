@@ -1,6 +1,3 @@
-  S&P 500  valor 34.29 €  (+4.7 %)
---- 21/12/2026 01:08
-Capital simulado (agente IA): 103.61 €
   S&P 500  valor 34.25 €  (+4.6 %)
 --- 21/12/2026 02:08
 Capital simulado (agente IA): 103.59 €
@@ -598,3 +595,6 @@ Capital simulado (agente IA): 104.90 €
 --- 23/12/2026 10:38
 Capital simulado (agente IA): 104.91 €
   S&P 500  valor 34.42 €  (+5.1 %)
+--- 23/12/2026 10:53
+Capital simulado (agente IA): 104.92 €
+  S&P 500  valor 34.43 €  (+5.2 %)
