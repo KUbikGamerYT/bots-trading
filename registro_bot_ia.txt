@@ -1,6 +1,3 @@
-Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
-Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
-Decisión diaria: Bitcoin (cierre del 2026-12-19), S&P 500 (cierre del 2026-12-19), Oro (cierre del 2026-12-19)
   Bitcoin   nota de la IA: Hold
            **Rating**: Hold **Executive Summary**: Mantener la posición actual en BTC-USD sin realizar nuevas entradas en largo. Es necesario asegurar un stop loss estricto por debajo de los $43,000 debido a la alta volatilidad (ATR de $2,951.58), esperando una
   S&P 500   nota de la IA: Hold
@@ -597,4 +594,7 @@ Capital simulado (agente IA): 104.74 €
   S&P 500  valor 34.25 €  (+4.6 %)
 --- 23/12/2026 00:08
 Capital simulado (agente IA): 104.74 €
+  S&P 500  valor 34.25 €  (+4.6 %)
+--- 23/12/2026 01:08
+Capital simulado (agente IA): 104.75 €
   S&P 500  valor 34.25 €  (+4.6 %)
