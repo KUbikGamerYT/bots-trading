@@ -2,9 +2,9 @@
   "start": "2026-12-21T09:43:28.352089+00:00",
   "cobrado": 0.0,
   "cobros": 0,
-  "ultima_vela": "2026-12-23T21:00:00+00:00",
+  "ultima_vela": "2026-12-23T22:00:00+00:00",
   "fase": 1,
-  "balance": 10053.43434428842,
+  "balance": 10051.7303958855,
   "positions": {
     "QQQ": {
       "units": 3.3672669171486396,
@@ -42,8 +42,8 @@
     "2026-12-22",
     "2026-12-23"
   ],
-  "dia": "2026-12-23",
-  "inicio_dia": 10038.008910870123,
+  "dia": "2026-12-24",
+  "inicio_dia": 10069.166027217552,
   "ultima_op": "2026-12-23",
   "bloqueo_dia": null,
   "prudente": false,
@@ -103,21 +103,21 @@
     "QQQ": 677.22998046875,
     "SPY": 734.4600219726562,
     "FXE": 98.5199966430664,
-    "GLD": 331.2799987792969
+    "GLD": 331.2900085449219
   },
-  "cash": 17190.94800123562,
+  "cash": 17189.2440528327,
   "analisis": {
-    "fecha": "2026-12-23T22:07:51+00:00",
+    "fecha": "2026-12-23T23:07:57+00:00",
     "filas": [
       [
         "Situaci\u00f3n",
         "cerca",
-        "Fase 1 (objetivo +10 %). Cuenta: 10.071 $, faltan 929 $ para el objetivo (11.000 $). D\u00edas con operaciones en esta fase: 3 (m\u00ednimo 4)."
+        "Fase 1 (objetivo +10 %). Cuenta: 10.069 $, faltan 931 $ para el objetivo (11.000 $). D\u00edas con operaciones en esta fase: 3 (m\u00ednimo 4)."
       ],
       [
         "L\u00edmites",
         "info",
-        "Hoy no puede bajar de 9.538 $ (el freno cierra todo en 9.638 $). Nunca de 9.000 $ (freno en 9.200 $). Riesgo por operaci\u00f3n: 100 $."
+        "Hoy no puede bajar de 9.569 $ (el freno cierra todo en 9.669 $). Nunca de 9.000 $ (freno en 9.200 $). Riesgo por operaci\u00f3n: 100 $."
       ],
       [
         "Intentos",
@@ -167,6 +167,6 @@
     ],
     "resumen": "Prueba FTMO de 10.000 $ con las notas del equipo de IAs en 8 activos (compra con Buy/Overweight, corto con Sell, cierra con Underweight). Sin backtest posible."
   },
-  "last_bar": "2026-12-23 21:00",
-  "actualizado": "2026-12-23T22:07:51+00:00"
+  "last_bar": "2026-12-23 22:00",
+  "actualizado": "2026-12-23T23:07:57+00:00"
 }
