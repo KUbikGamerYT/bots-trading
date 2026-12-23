@@ -1,25 +1,3 @@
-Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
-Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
-Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
-Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · AMZN: HTTP Error 404: Not Found
-Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
-Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
-Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
-Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
-Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · GOOGL: HTTP Error 404: Not Found
-Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
-Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
-Decisión diaria: Apple (cierre del 2026-12-21), Microsoft (cierre del 2026-12-21), Nvidia (cierre del 2026-12-21), Amazon (cierre del 2026-12-21), Google (cierre del 2026-12-21)
-  Apple     nota de la IA: Hold
-           **Rating**: Hold **Executive Summary**: Mantener la posición actual de AAPL sin realizar nuevas compras ni recortes agresivos, operando en modo de espera prudente. El precio se consolida bajo la media móvil de 50 días ($345.48) pero se mantiene sólid
-  Microsoft nota de la IA: Overweight
-           **Rating**: Overweight **Executive Summary**: Recomiendo Overweight para MSFT, implementando una entrada acumulativa escalonada en el rango actual de 455 a 460. Utilice un tamaño de posición moderado para mitigar el riesgo de volatilidad del ATR de 1
-  Nvidia    nota de la IA: Hold
-           **Rating**: Hold **Executive Summary**: Mantener la asignación actual en NVDA sin realizar nuevas compras agresivas ni ventas de pánico. El rango de entrada táctico se sitúa entre 135.00 y 141.00, manteniendo un stop loss estricto en 123.50 y un obje
-  Amazon    nota de la IA: Overweight
-           **Rating**: Overweight **Executive Summary**: Recomiendo gradualmente incrementar la exposición a AMZN mediante una acumulación escalonada. Evitar la asignación total al precio actual de mercado de $269.62 debido a la sobreextensión en las Bandas de 
-  Google    nota de la IA: Overweight
-           **Rating**: Overweight **Executive Summary**: Inicie una posición escalonada en GOOGL aprovechando el rebote técnico y el impulso alcista a corto plazo. Asigne un 75% de una asignación estándar, configure un stop-loss estricto en 278.50 para mitigar 
 Capital simulado (agente IA acciones): 103.20 €
   Apple    valor 20.32 €  (+1.6 %)
   Microsoft valor 20.98 €  (+4.9 %)
@@ -613,3 +591,10 @@ Capital simulado (agente IA acciones): 104.36 €
   Amazon   valor 21.42 €  (+8.1 %)
   Google   valor 21.41 €  (+8.7 %)
   Nvidia   valor 20.20 €  (-1.4 %)
+--- 23/12/2026 22:08
+Capital simulado (agente IA acciones): 104.63 €
+  Apple    valor 20.34 €  (+1.7 %)
+  Microsoft valor 21.04 €  (+5.2 %)
+  Amazon   valor 21.47 €  (+8.3 %)
+  Google   valor 21.41 €  (+8.7 %)
+  Nvidia   valor 20.36 €  (-0.6 %)
