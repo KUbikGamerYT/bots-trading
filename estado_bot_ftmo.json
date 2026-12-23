@@ -99,18 +99,18 @@
     "FXE": "2026-12-21 Sell"
   },
   "prices": {
-    "QQQ": 672.4500122070312,
-    "SPY": 730.1900024414062,
-    "FXE": 98.5
+    "QQQ": 670.47998046875,
+    "SPY": 728.5750122070312,
+    "FXE": 98.44120025634766
   },
-  "cash": 14689.778712363792,
+  "cash": 14689.77871236379,
   "analisis": {
-    "fecha": "2026-12-23T15:07:58+00:00",
+    "fecha": "2026-12-23T15:22:49+00:00",
     "filas": [
       [
         "Situaci\u00f3n",
         "cerca",
-        "Fase 1 (objetivo +10 %). Cuenta: 10.069 $, faltan 931 $ para el objetivo (11.000 $). D\u00edas con operaciones en esta fase: 3 (m\u00ednimo 4)."
+        "Fase 1 (objetivo +10 %). Cuenta: 10.062 $, faltan 938 $ para el objetivo (11.000 $). D\u00edas con operaciones en esta fase: 3 (m\u00ednimo 4)."
       ],
       [
         "L\u00edmites",
@@ -166,5 +166,5 @@
     "resumen": "Prueba FTMO de 10.000 $ con las notas del equipo de IAs en 8 activos (compra con Buy/Overweight, corto con Sell, cierra con Underweight). Sin backtest posible."
   },
   "last_bar": "2026-12-23 14:00",
-  "actualizado": "2026-12-23T15:07:58+00:00"
+  "actualizado": "2026-12-23T15:22:49+00:00"
 }
