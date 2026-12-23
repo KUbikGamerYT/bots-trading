@@ -598,3 +598,42 @@ Capital simulado (agente IA): 104.97 €
 --- 23/12/2026 15:08
 Capital simulado (agente IA): 104.98 €
   S&P 500  valor 34.49 €  (+5.4 %)
+--- 23/12/2026 15:12 DECISIÓN DIARIA
+Reddit RSS fetch failed for r/Bitcoin+CryptoCurrency+CryptoMarkets · BTC: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Reddit RSS fetch failed for r/Bitcoin+CryptoCurrency+CryptoMarkets · BTC: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · SPY: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+SPY: 1 trailing bar(s) through 2026-12-22 have no closing price; using 2026-12-21 as the latest close.
+SPY: 1 trailing bar(s) through 2026-12-22 have no closing price; using 2026-12-21 as the latest close.
+SPY: 1 trailing bar(s) through 2026-12-22 have no closing price; using 2026-12-21 as the latest close.
+SPY: 1 trailing bar(s) through 2026-12-22 have no closing price; using 2026-12-21 as the latest close.
+Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · GLD: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+GLD: 1 trailing bar(s) through 2026-12-22 have no closing price; using 2026-12-21 as the latest close.
+Decisión diaria: Bitcoin (cierre del 2026-12-22), S&P 500 (cierre del 2026-12-22), Oro (cierre del 2026-12-22)
+  Bitcoin  fallo de la IA, reintento en 2 min: GoogleAPIError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. S
+  Bitcoin   nota de la IA: ERROR
+           GoogleAPIError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+           (se reintentará en la próxima ejecución diaria)
+  S&P 500   nota de la IA: Hold
+           **Rating**: Hold **Executive Summary**: Mantener la exposición actual en SPY sin realizar nuevas compras tácticas, dada la fuerte resistencia técnica en la zona de las medias móviles de 200 (731.88) y 50 sesiones (738.74). El horizonte temporal suger
+  Oro       nota de la IA: Sell
+           **Rating**: Sell **Executive Summary**: Adoptar una postura de venta táctica en GLD asignando un 2% a 3% del portafolio para capitalizar la tendencia bajista de medio plazo. Establecer una orden de stop loss en 338.46 para gestionar el riesgo ante el
+Capital simulado (agente IA): 104.98 €
+  S&P 500  valor 34.49 €  (+5.4 %)

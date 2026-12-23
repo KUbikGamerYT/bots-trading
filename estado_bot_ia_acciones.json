@@ -33,59 +33,59 @@
     }
   },
   "last_bar": "2026-12-23",
-  "ultima_decision": "2026-12-22T14:58:29+00:00",
+  "ultima_decision": "2026-12-23T14:43:12+00:00",
   "start": "2026-12-12T13:08:10.337014+00:00",
   "prices": {
-    "AAPL": 320.5317726085062,
-    "MSFT": 429.9498696919452,
-    "AMZN": 252.6878526883836,
-    "GOOGL": 271.9379481835693,
-    "NVDA": 132.55756675473785
+    "AAPL": 320.4975769878865,
+    "MSFT": 429.9040009079872,
+    "AMZN": 252.66089493041966,
+    "GOOGL": 271.9089367478776,
+    "NVDA": 132.54342497956804
   },
-  "actualizado": "2026-12-23T14:08:11+00:00",
+  "actualizado": "2026-12-23T14:43:12+00:00",
   "analisis": {
     "resumen": "\u00daltimo an\u00e1lisis del equipo de IAs para cada empresa (se renueva cada d\u00eda de bolsa).",
     "filas": [
       [
         "Apple",
         "cartera",
-        "Nota de la IA: Hold (no toca nada). An\u00e1lisis del 2026-12-21:\n\n**Rating**: Hold\n\n**Executive Summary**: Mantener la posici\u00f3n actual de AAPL sin realizar nuevas compras ni recortes agresivos, operando en modo de espera prudente. El precio se consolida bajo la media m\u00f3vil de 50 d\u00edas ($345.48) pero se mantiene s\u00f3lidamente sobre la de 200 d\u00edas ($310.69). Se recomienda vigilar el soporte de la EMA de 10 d\u00edas en $338.04 y la resistencia en $345.48 para cualquier ajuste futuro con un horizonte de 3 a 6 meses.\n\n**Investment Thesis**: El debate entre los analistas muestra argumentos contrapuestos de peso similar que justifican mantener la posici\u00f3n. Por un lado, el an\u00e1lisis agresivo destaca la robusta tendencia de largo plazo anclada en la media m\u00f3vil de 200 d\u00edas ($310.69) frente al precio de $342.01, el volumen institucional en el VWMA de $338.60 y el impulso por la monetizaci\u00f3n de inteligencia artificial con Siri AI. Por otro lado, el analista conservador subraya advertencias t\u00e9cnicas v\u00e1lidas como la cotizaci\u00f3n por debajo de la media de 50 d\u00edas ($345.48), un MACD en terreno negativo de -3.59 y riesgos fundamentales asociados a los crecientes costos de componentes de memoria y presiones en los m\u00e1rgenes operativos. Dado que la evidencia estructural alcista contrarresta de forma equilibrada la compresi\u00f3n t\u00e9cnica a corto plazo, no existe una convicci\u00f3n suficiente para inclinar la balanza hacia una compra agresiva ni hacia una venta precipitada. Lo que cambiar\u00eda esta postura ser\u00eda una ruptura confirmada por encima de la media de 50 d\u00edas o una p\u00e9rdida del soporte din\u00e1mico de la EMA de 10 d\u00edas.\n\n**Price Target**: 355.0\n\n**Time Horizon**: 3-6 months"
+        "Nota de la IA: Overweight (compra / mantiene su parte). An\u00e1lisis del 2026-12-22:\n\n**Rating**: Overweight\n\n**Executive Summary**: Ejecutar una entrada gradual en AAPL con el 50% de la asignaci\u00f3n est\u00e1ndar para capturar el rebote t\u00e9cnico desde el suelo de 326.57, manteniendo alertas en la media m\u00f3vil simple de 50 periodos (345.48) para completar la posici\u00f3n tras la ruptura alcista y gestionando el riesgo con un stop-loss por debajo de 326.57. Horizonte temporal de 3 a 6 meses.\n\n**Investment Thesis**: La tesis alcista se impone bas\u00e1ndose en la fuerte resiliencia demostrada al rebotar desde los 326.57 y superar la EMA de 10 periodos, respaldada por un RSI neutral en 49.42 que elimina el combustible bajista y por la tendencia estructural alcista a largo plazo dictada por la SMA de 200 periodos. Si bien el analista conservador advierte acertadamente sobre la resistencia de la SMA de 50 periodos (345.48) y un MACD negativo, la soluci\u00f3n moderada del analista neutral demuestra que una entrada escalonada mitiga el riesgo de corto plazo sin perder la oportunidad de posicionarse en un l\u00edder tecnol\u00f3gico respaldado por flujos institucionales e inteligencia artificial. Lo que cambiar\u00eda esta postura ser\u00eda una ruptura a la baja del soporte de 326.57 o un deterioro fundamental en la demanda de servicios.\n\n**Price Target**: 354.05\n\n**Time Horizon**: 3-6 meses"
       ],
       [
         "Microsoft",
         "cartera",
-        "Nota de la IA: Overweight (compra / mantiene su parte). An\u00e1lisis del 2026-12-21:\n\n**Rating**: Overweight\n\n**Executive Summary**: Recomiendo Overweight para MSFT, implementando una entrada acumulativa escalonada en el rango actual de 455 a 460. Utilice un tama\u00f1o de posici\u00f3n moderado para mitigar el riesgo de volatilidad del ATR de 15.33, manteniendo un stop-loss en 421.5 y un horizonte temporal de mediano plazo.\n\n**Investment Thesis**: El an\u00e1lisis de la evidencia demuestra que los argumentos alcistas y la propuesta del trader tienen mayor peso estructural que las objeciones del bando conservador. El activo ha defendido con \u00e9xito la media m\u00f3vil de 200 periodos en 448.21, rebotando hasta los 458.76 y respaldado por un RSI neutral de 46.09 junto con un histograma MACD positivo que confirma la evaporaci\u00f3n de la presi\u00f3n bajista inicial. Si bien la media m\u00f3vil de 50 periodos en 499.73 representa una resistencia importante y el ATR de 15.33 exige prudencia con la volatilidad, la defensa del soporte clave justifica una acumulaci\u00f3n t\u00e1ctica en lugar de una postura pasiva. Lo que cambiar\u00eda esta tesis ser\u00eda una ruptura a la baja del soporte cr\u00edtico de 420-421.5 o un deterioro fundamental imprevisto en los retornos del CapEx de inteligencia artificial.\n\n**Price Target**: 499.73\n\n**Time Horizon**: 3-6 months"
+        "Nota de la IA: Overweight (compra / mantiene su parte). An\u00e1lisis del 2026-12-22:\n\n**Rating**: Overweight\n\n**Executive Summary**: Inicie una posici\u00f3n escalonada moderada en MSFT para aprovechar el rebote en la SMA de 200 periodos (448.21), limitando el riesgo inicial al 3% del portafolio. Mantenga un monitoreo estricto de la resistencia en la banda media de Bollinger (461.27) y la SMA de 50 (499.73) antes de ampliar la exposici\u00f3n.\n\n**Investment Thesis**: La tesis alcista se impone gracias a la s\u00f3lida defensa del soporte macroecon\u00f3mico en la media m\u00f3vil de 200 periodos (448.21) y la EMA de 10 (447.78), respaldada por el liderazgo fundamental de MSFT en la nube y la monetizaci\u00f3n de inteligencia artificial. Aunque el bando conservador y neutral advierte sobre la presi\u00f3n t\u00e9cnica de la SMA de 50 (499.73) y la resistencia de la banda media de Bollinger (461.27), los datos muestran un impulso inicial positivo con un MACD de 1.16 y un RSI saliendo de la zona de sobreventa. Para mitigar los riesgos de volatilidad y de posibles restricciones regulatorias se\u00f1alados por los analistas prudentes, la estrategia \u00f3ptima es una entrada fraccionada y constructiva con un stop-loss en 428.1, evitando tanto la inacci\u00f3n excesiva como la exposici\u00f3n desmesurada.\n\n**Price Target**: not provided\n\n**Time Horizon**: 3-6 months"
       ],
       [
         "Nvidia",
         "cartera",
-        "Nota de la IA: Hold (no toca nada). An\u00e1lisis del 2026-12-21:\n\n**Rating**: Hold\n\n**Executive Summary**: Mantener la asignaci\u00f3n actual en NVDA sin realizar nuevas compras agresivas ni ventas de p\u00e1nico. El rango de entrada t\u00e1ctico se sit\u00faa entre 135.00 y 141.00, manteniendo un stop loss estricto en 123.50 y un objetivo de beneficio en 165.50.\n\n**Investment Thesis**: La decisi\u00f3n de mantener se basa en la profunda equilibraci\u00f3n de evidencias expuestas por los analistas. Por un lado, el analista alcista justifica la oportunidad apoy\u00e1ndose en el rebote desde los m\u00ednimos de diciembre (119.22), superando la EMA de 10 periodos y la Banda Media de Bollinger, respaldado por un VWMA de 133.52 y un RSI neutral de 46.29. Por otro lado, los analistas conservador y neutral argumentan con solidez que el precio en 141.44 sigue operando por debajo de las medias m\u00f3viles clave de 50 (172.17) y 200 periodos (198.23), lo que define una tendencia bajista macroecon\u00f3mica, combinada con una alta volatilidad reflejada en un ATR de 9.17. Ante este conflicto entre el impulso t\u00e1ctico a corto plazo y la resistencia estructural a mediano plazo, la evidencia se mantiene equilibrada, justificando una postura neutral de retenci\u00f3n. Lo que cambiar\u00eda esta tesis ser\u00eda una ruptura consolidada por encima de la SMA de 50 periodos para adoptar una postura m\u00e1s agresiva, o una p\u00e9rdida del soporte en 123.50 que active una salida definitiva.\n\n**Price Target**: 165.5\n\n**Time Horizon**: 3-6 months"
+        "Nota de la IA: Hold (no toca nada). An\u00e1lisis del 2026-12-22:\n\n**Rating**: Hold\n\n**Executive Summary**: Mantener la posici\u00f3n actual en NVDA con una asignaci\u00f3n t\u00e1ctica neutral del 2.5% de la cartera. Monitorear de cerca si el precio supera de forma sostenida la banda media de Bollinger en 140.11 y la zona de la media m\u00f3vil de 50 d\u00edas en 172.16, o si por el contrario pierde el soporte reciente cerca de la banda inferior.\n\n**Investment Thesis**: La evidencia t\u00e9cnica se encuentra equilibrada entre un soporte de corto plazo y una tendencia estructural a\u00fan deteriorada. Por un lado, el rebote desde los m\u00ednimos de 119.22 hasta 141.44, el cruce positivo del MACD y un RSI neutral de 46.28 sugieren el agotamiento de la presi\u00f3n vendedora a corto plazo. Por otro lado, el activo sigue atrapado muy por debajo de las medias m\u00f3viles clave (SMA de 50 en 172.16 y SMA de 200 en 198.23) y presenta una alta volatilidad con un ATR de 9.17, lo que invalida cualquier euforia y califica el movimiento actual como un posible rebote dentro de una tendencia bajista macroecon\u00f3mica, justificando mantener una postura neutral sin comprometer nuevo capital.\n\n**Price Target**: not provided\n\n**Time Horizon**: 3-6 months"
       ],
       [
         "Amazon",
         "cartera",
-        "Nota de la IA: Overweight (compra / mantiene su parte). An\u00e1lisis del 2026-12-21:\n\n**Rating**: Overweight\n\n**Executive Summary**: Recomiendo gradualmente incrementar la exposici\u00f3n a AMZN mediante una acumulaci\u00f3n escalonada. Evitar la asignaci\u00f3n total al precio actual de mercado de $269.62 debido a la sobreextensi\u00f3n en las Bandas de Bollinger, buscando entradas t\u00e1cticas en retrocesos entre $258.80 y $260.00. Asignar un 4% de la cartera con un stop-loss estricto en $253.50 y un objetivo de beneficios en $288.00.\n\n**Investment Thesis**: El an\u00e1lisis demuestra que la tendencia alcista estructural de AMZN es s\u00f3lida, cotizando por encima de sus medias m\u00f3viles de 10, 50 y 200 periodos, respaldada por un RSI saludable de 60.69 y un MACD expansivo. Aunque los analistas conservadores advierten sobre una ligera perforaci\u00f3n de la banda superior de Bollinger en $267.68 que sugiere riesgo de sobreextensi\u00f3n a corto plazo y volatilidad reflejada por un ATR de $8.22, los argumentos de los toros y la postura neutral equilibrada se imponen gracias a los catalizadores fundamentales, como la inversi\u00f3n en reactores nucleares para AWS. Esto justifica una postura constructiva y de sobreponderaci\u00f3n, mitigando el riesgo de corto plazo mediante entradas escalonadas y una gesti\u00f3n rigurosa del stop-loss.\n\n**Price Target**: 288.0\n\n**Time Horizon**: 3-6 months"
+        "Nota de la IA: ERROR (error: se reintenta ma\u00f1ana). An\u00e1lisis del 2026-12-22:\n\nGoogleAPIError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
       ],
       [
         "Google",
         "cartera",
-        "Nota de la IA: Overweight (compra / mantiene su parte). An\u00e1lisis del 2026-12-21:\n\n**Rating**: Overweight\n\n**Executive Summary**: Inicie una posici\u00f3n escalonada en GOOGL aprovechando el rebote t\u00e9cnico y el impulso alcista a corto plazo. Asigne un 75% de una asignaci\u00f3n est\u00e1ndar, configure un stop-loss estricto en 278.50 para mitigar el riesgo de la volatilidad del ATR, y apunte a una toma de beneficios parcial cerca de la resistencia de la SMA de 50 en 296.08.\n\n**Investment Thesis**: La tesis alcista se fundamenta en la evidencia del fuerte rebote desde los m\u00ednimos de diciembre de 262.57 hasta 290.16, respaldado por un histograma MACD netamente positivo de 1.86 y un RSI en 54.24 que deja amplio margen antes de la zona de sobrecompra. Si bien el analista conservador y el neutral advierten sobre la presi\u00f3n de la SMA de 200 en 333.698 y la cercan\u00eda de la SMA de 50 en 296.08, el argumento agresivo prevalece al demostrar que el impulso a corto plazo y la demanda institucional superan la cautela excesiva del inmovilismo. Lo que cambiar\u00eda esta perspectiva ser\u00eda una ruptura fallida y un rechazo violento en la resistencia que rompa el soporte del stop-loss.\n\n**Price Target**: 300.9\n\n**Time Horizon**: 3-6 months"
+        "Nota de la IA: Hold (no toca nada). An\u00e1lisis del 2026-12-22:\n\n**Rating**: Hold\n\n**Executive Summary**: Mantener una postura neutral de vigilancia defensiva para GOOGL sin incrementar la exposici\u00f3n actual en el nivel de 290.16. Se establece un stop-loss estricto en 268.00 utilizando el ATR de 10.35 y se contemplan tomas de beneficios t\u00e1cticas si el precio se acerca a la Banda Superior de Bollinger en 300.92.\n\n**Investment Thesis**: La decisi\u00f3n de mantener una postura de Hold se fundamenta en la perfecta balanza entre las se\u00f1ales t\u00e9cnicas de corto plazo y las limitaciones estructurales a largo plazo. Por un lado, el analista agresivo destaca un rebote t\u00e9cnico saludable desde los 262.57 hasta los 290.16, respaldado por un RSI de 54.24, un histograma MACD positivo de 1.86 y un VWMA de 279.51 que valida el apoyo institucional. Por otro lado, el analista conservador y el neutral advierten acertadamente que el precio sigue muy por debajo de la SMA de 200 en 333.70, enfrentando barreras t\u00e9cnicas ineludibles en la SMA de 50 en 296.08 y la Banda Superior de Bollinger en 300.92, adem\u00e1s de persistentes riesgos normativos y un CapEx elevado en inteligencia artificial. Dado que la evidencia t\u00e9cnica de corto plazo choca directamente con la tendencia macroecon\u00f3mica, la balanza se equilibra por completo, justificando una postura neutral de espera hasta una confirmaci\u00f3n de ruptura o un retroceso saludable.\n\n**Price Target**: not provided\n\n**Time Horizon**: 3-6 months"
       ]
     ],
-    "fecha": "2026-12-22T14:58:29+00:00"
+    "fecha": "2026-12-23T14:43:12+00:00"
   },
   "decididos": {
-    "AAPL": "2026-12-22T14:45:56+00:00",
-    "MSFT": "2026-12-22T14:49:11+00:00",
-    "NVDA": "2026-12-22T14:51:45+00:00",
+    "AAPL": "2026-12-23T14:26:16+00:00",
+    "MSFT": "2026-12-23T14:28:18+00:00",
+    "NVDA": "2026-12-23T14:31:27+00:00",
     "AMZN": "2026-12-22T14:55:13+00:00",
-    "GOOGL": "2026-12-22T14:58:29+00:00"
+    "GOOGL": "2026-12-23T14:43:12+00:00"
   },
   "decidido_cierre": {
-    "AAPL": "2026-12-21",
-    "MSFT": "2026-12-21",
-    "NVDA": "2026-12-21",
+    "AAPL": "2026-12-22",
+    "MSFT": "2026-12-22",
+    "NVDA": "2026-12-22",
     "AMZN": "2026-12-21",
-    "GOOGL": "2026-12-21"
+    "GOOGL": "2026-12-22"
   }
 }

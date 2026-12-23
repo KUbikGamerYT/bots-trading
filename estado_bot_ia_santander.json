@@ -35,19 +35,19 @@
   "ultima_nota": "Hold",
   "start": "2026-12-21T19:44:45.762914+00:00",
   "prices": {
-    "SAN.MC": 10.696000099182129
+    "SAN.MC": 10.718000411987305
   },
-  "actualizado": "2026-12-23T14:08:12+00:00",
+  "actualizado": "2026-12-23T14:51:33+00:00",
   "analisis": {
     "resumen": "\u00daltimo an\u00e1lisis del equipo de IAs sobre Banco Santander (dos veces cada d\u00eda de bolsa: antes de abrir y por la tarde).",
     "filas": [
       [
         "Santander",
         "cartera",
-        "Nota de la IA: Hold (no toca nada). An\u00e1lisis del 2026-12-22 (tarde):\n\n**Rating**: Hold\n\n**Executive Summary**: Mantener la exposici\u00f3n actual en SAN.MC sin realizar nuevas compras ni ventas de cobertura. Instruir al operador que permanezca al margen hasta que el precio rompa con volumen institucional la media m\u00f3vil de 50 periodos en 10.80 EUR o confirme una p\u00e9rdida definitiva del soporte en la zona de los 10.00 EUR.\n\n**Investment Thesis**: El debate sobre SAN.MC presenta una fuerte divergencia equilibrada entre los fundamentos s\u00f3lidos a largo plazo y la tendencia t\u00e9cnica correctiva a medio plazo. Por un lado, el analista alcista defiende un descuento fundamental del 29%, un s\u00f3lido soporte institucional en la zona de los 10.00 EUR respaldado por una VWMA de 10.3662 EUR, y un plan de retribuci\u00f3n al accionista con beneficios subyacentes proyectados por encima de los 15.000 millones de euros para 2026. Por otro lado, los analistas neutral y conservador advierten con acierto que el precio de 10.56 EUR sigue cotizando por debajo de las medias m\u00f3viles clave de 50 periodos (10.8035 EUR) y 200 periodos (11.1867 EUR), lo que refleja una tendencia correctiva activa donde un stop loss ajustado en 10.02 EUR (basado en un ATR de 0.2644 EUR) corre el riesgo de ser vulnerado por la volatilidad macroecon\u00f3mica y el escrutinio del BCE. Dado que la evidencia t\u00e9cnica y fundamental se encuentra en un punto de equilibrio donde el precio consolida cerca de soportes pero sin la fuerza necesaria para confirmar un cambio de tendencia estructural, la postura prudente es mantener la neutralidad.\n\n**Price Target**: 10.8\n\n**Time Horizon**: 3-6 months"
+        "Nota de la IA: ERROR (error: se reintenta ma\u00f1ana). An\u00e1lisis del 2026-12-23 (tarde):\n\nGoogleAPIError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
       ]
     ],
-    "fecha": "2026-12-22T15:02:47+00:00"
+    "fecha": "2026-12-23T14:51:33+00:00"
   },
   "turnos_hechos": [
     "2026-12-21 tarde",

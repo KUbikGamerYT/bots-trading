@@ -49,7 +49,7 @@
     }
   ],
   "decidido_cierre": {
-    "ETH-USD": "2026-12-21",
+    "ETH-USD": "2026-12-22",
     "QQQ": "2026-12-21",
     "EWG": "2026-12-21",
     "USO": "2026-12-21",
@@ -57,9 +57,9 @@
   },
   "textos": {
     "ETH-USD": {
-      "fecha": "2026-12-21",
-      "nota": "Hold",
-      "texto": "**Rating**: Hold\n\n**Executive Summary**: Mantener la asignaci\u00f3n actual en ETH-USD sin realizar nuevas compras ni ventas ante un escenario de se\u00f1ales t\u00e9cnicas y fundamentales mixtas. Se establece una estrategia defensiva con un precio de entrada de 1,460.00 USD, stop-loss en 1,350.00 USD y un horizonte temporal de 2 a 4 semanas.\n\n**Investment Thesis**: La decisi\u00f3n de mantener se sustenta en el equilibrio de fuerzas presentado por los analistas. Por un lado, el analista agresivo destaca la acumulaci\u00f3n hist\u00f3rica del 5% de la oferta por Bitmine y entradas netas positivas en ETFs ($47.8 millones), respaldadas por un RSI en 44.37 y MACD positivo. Por otro lado, el analista conservador y el analista neutral advierten que la pausa temporal en las compras de Bitmine, sumada a la ubicaci\u00f3n del precio muy por debajo de las medias m\u00f3viles de 50 y 200 periodos y un entorno macroecon\u00f3mico restrictivo, anulan la posibilidad de una ruptura alcista inmediata. La evidencia muestra un mercado en fase de consolidaci\u00f3n y construcci\u00f3n de suelo, donde ni la euforia compradora ni el p\u00e1nico bajista tienen suficiente peso para inclinar la balanza de forma definitiva. Lo que cambiar\u00eda esta tesis ser\u00eda una ruptura consolidada de la resistencia de los 1,500 USD con volumen institucional o, por el contrario, una p\u00e9rdida del soporte cr\u00edtico que invalide el sesgo de estabilizaci\u00f3n actual.\n\n**Price Target**: 1620.0\n\n**Time Horizon**: 2 a 4 semanas"
+      "fecha": "2026-12-22",
+      "nota": "Underweight",
+      "texto": "**Rating**: Underweight\n\n**Executive Summary**: Reducir la exposici\u00f3n en ETH-USD recortando la asignaci\u00f3n actual en un 50% respecto al tama\u00f1o est\u00e1ndar. Se recomienda aprovechar cualquier aproximaci\u00f3n t\u00e9cnica a la resistencia de 1600.10 para aligerar carga, manteniendo liquidez y evitando compras agresivas ante la persistente tendencia bajista macroecon\u00f3mica.\n\n**Investment Thesis**: El debate deja en claro que, a pesar de un alivio t\u00e9cnico de corto plazo con el precio rebotando desde los m\u00ednimos y un histograma MACD positivo de 31.93, la estructura macroecon\u00f3mica de ETH-USD sigue fuertemente bajista. El activo cotiza en 1545.01, muy por debajo de la SMA de 50 d\u00edas (1707.86) y de la SMA de 200 d\u00edas (2036.60), y enfrenta presiones bajistas reales como el cese de compras de Bitmine y las masivas salidas de 1.5 mil millones de d\u00f3lares en ETPs durante noviembre. Aunque existen fundamentos s\u00f3lidos a largo plazo como la tokenizaci\u00f3n y la seguridad post-cu\u00e1ntica para 2027, el riesgo inmediato de una correcci\u00f3n hacia los 1200 d\u00f3lares inclina la balanza a favor de la prudencia. Un cambio de postura requerir\u00eda una estabilizaci\u00f3n real por encima de la SMA de 50 d\u00edas y un retorno sostenido del flujo institucional.\n\n**Price Target**: 1200.0\n\n**Time Horizon**: 3-6 months"
     },
     "QQQ": {
       "fecha": "2026-12-21",
