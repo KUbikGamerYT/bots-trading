@@ -1,6 +1,4 @@
 Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,773.70 $, intento 1
---- 21/12/2026 00:27
-Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,773.70 $, intento 1
 --- 21/12/2026 01:07
 Prueba FTMO: Fase 1 (objetivo +10 %), cuenta 9,773.70 $, intento 1
 --- 21/12/2026 02:07
@@ -598,3 +596,5 @@ Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 10,066.96 $, intento 1
 --- 24/12/2026 17:37
   CIERRA CORTO Oro            a 333.58  resultado -47.80 $ (IA: Underweight (2026-12-23))
 Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 10,057.79 $, intento 1
+--- 24/12/2026 17:52
+Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 10,057.16 $, intento 1
