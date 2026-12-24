@@ -103,11 +103,11 @@
     "QQQ": 677.22998046875,
     "SPY": 734.4600219726562,
     "FXE": 98.5199966430664,
-    "GLD": 331.2799987792969
+    "GLD": 331.2900085449219
   },
   "cash": 17189.2440528327,
   "analisis": {
-    "fecha": "2026-12-24T11:22:50+00:00",
+    "fecha": "2026-12-24T11:37:46+00:00",
     "filas": [
       [
         "Situaci\u00f3n",
@@ -168,5 +168,5 @@
     "resumen": "Prueba FTMO de 10.000 $ con las notas del equipo de IAs en 8 activos (compra con Buy/Overweight, corto con Sell, cierra con Underweight). Sin backtest posible."
   },
   "last_bar": "2026-12-24 10:00",
-  "actualizado": "2026-12-24T11:22:50+00:00"
+  "actualizado": "2026-12-24T11:37:46+00:00"
 }
