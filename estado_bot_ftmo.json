@@ -2,9 +2,9 @@
   "start": "2026-12-21T09:43:28.352089+00:00",
   "cobrado": 0.0,
   "cobros": 0,
-  "ultima_vela": "2026-12-24T15:00:00+00:00",
+  "ultima_vela": "2026-12-24T15:30:00+00:00",
   "fase": 1,
-  "balance": 10051.7303958855,
+  "balance": 10003.93485198598,
   "positions": {
     "QQQ": {
       "units": 3.3672669171486396,
@@ -26,36 +26,19 @@
       "time": "2026-12-22 16:30",
       "stop": 99.7543,
       "motivo": "IA: Sell (2026-12-21)"
-    },
-    "GLD": {
-      "units": -7.641083348490512,
-      "entry": 327.42999267578125,
-      "time": "2026-12-23 16:30",
-      "stop": 340.5171,
-      "motivo": "IA: Sell (2026-12-22)"
     }
   },
-  "pendientes": {
-    "GLD": {
-      "nota": "Underweight",
-      "fecha": "2026-12-23",
-      "desde": "2026-12-24T14:42:29+00:00"
-    },
-    "FXE": {
-      "nota": "Sell",
-      "fecha": "2026-12-23",
-      "desde": "2026-12-24T14:42:29+00:00"
-    }
-  },
+  "pendientes": {},
   "inicio_fase": "2026-12-21",
   "dias_op": [
     "2026-12-21",
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
   ],
   "dia": "2026-12-24",
   "inicio_dia": 10069.166027217552,
-  "ultima_op": "2026-12-23",
+  "ultima_op": "2026-12-24",
   "bloqueo_dia": null,
   "prudente": false,
   "intentos": 1,
@@ -111,19 +94,18 @@
     "FXE": "2026-12-23 Sell"
   },
   "prices": {
-    "QQQ": 682.7999877929688,
-    "SPY": 739.989990234375,
-    "FXE": 98.84300231933594,
-    "GLD": 332.80999755859375
+    "QQQ": 682.33251953125,
+    "SPY": 739.7750244140625,
+    "FXE": 98.84300231933594
   },
-  "cash": 17189.244052832702,
+  "cash": 14639.5286441019,
   "analisis": {
-    "fecha": "2026-12-24T16:22:45+00:00",
+    "fecha": "2026-12-24T16:37:49+00:00",
     "filas": [
       [
         "Situaci\u00f3n",
         "cerca",
-        "Fase 1 (objetivo +10 %). Cuenta: 10.067 $, faltan 933 $ para el objetivo (11.000 $). D\u00edas con operaciones en esta fase: 3 (m\u00ednimo 4)."
+        "Fase 1 (objetivo +10 %). Cuenta: 10.058 $, faltan 942 $ para el objetivo (11.000 $). D\u00edas con operaciones en esta fase: 4 (m\u00ednimo 4)."
       ],
       [
         "L\u00edmites",
@@ -162,8 +144,8 @@
       ],
       [
         "Oro",
-        "cartera",
-        "Corto desde 2026-12-23 16:30 a 327.43, stop 340.52. \u00daltima nota de la IA: Underweight (cierre del 2026-12-23).\n\n**Rating**: Underweight **Executive Summary**: Reducir la exposici\u00f3n en GLD en un 50% respecto a una asignaci\u00f3n est\u00e1ndar mediante una posici\u00f3n corta t\u00e1ctica. Se establece una entrada en el precio actual de 331.31, protegiendo con un stop loss en 344.80 y buscando un objetivo de toma de beneficios en la zona de soporte de 324.50 con un horizonte temporal a corto plazo. **Investment Thesis**: La tes"
+        "no",
+        "Sin posici\u00f3n. \u00daltima nota de la IA: Underweight (cierre del 2026-12-23).\n\n**Rating**: Underweight **Executive Summary**: Reducir la exposici\u00f3n en GLD en un 50% respecto a una asignaci\u00f3n est\u00e1ndar mediante una posici\u00f3n corta t\u00e1ctica. Se establece una entrada en el precio actual de 331.31, protegiendo con un stop loss en 344.80 y buscando un objetivo de toma de beneficios en la zona de soporte de 324.50 con un horizonte temporal a corto plazo. **Investment Thesis**: La tes"
       ],
       [
         "Petr\u00f3leo",
@@ -178,6 +160,6 @@
     ],
     "resumen": "Prueba FTMO de 10.000 $ con las notas del equipo de IAs en 8 activos (compra con Buy/Overweight, corto con Sell, cierra con Underweight). Sin backtest posible."
   },
-  "last_bar": "2026-12-24 15:00",
-  "actualizado": "2026-12-24T16:22:45+00:00"
+  "last_bar": "2026-12-24 15:30",
+  "actualizado": "2026-12-24T16:37:49+00:00"
 }
