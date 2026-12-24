@@ -11,36 +11,36 @@
   "last_bar": "2026-12-23",
   "start": "2026-11-12T19:38:36.588794+00:00",
   "prices": {
-    "TLT": 74.6957839054516
+    "TLT": 74.72910302558995
   },
-  "actualizado": "2026-12-24T02:08:21+00:00",
+  "actualizado": "2026-12-24T03:08:09+00:00",
   "analisis": {
-    "fecha": "2026-12-24T02:08:21+00:00",
+    "fecha": "2026-12-24T03:08:09+00:00",
     "filas": [
       [
         "Bonos EE.UU. 20+",
         "cartera",
-        "Comprado tras la ca\u00edda. Vende cuando cierre por encima de su media de 5 sesiones (74.84); ahora 74.63."
+        "Comprado tras la ca\u00edda. Vende cuando cierre por encima de su media de 5 sesiones (74.84); ahora 74.64."
       ],
       [
         "S&P 500",
         "no",
-        "Tendencia alcista, pero RSI(2) 67: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
+        "Tendencia alcista, pero RSI(2) 81: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
       ],
       [
         "Nasdaq 100",
         "no",
-        "Tendencia alcista, pero RSI(2) 47: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
+        "Tendencia alcista, pero RSI(2) 70: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
       ],
       [
         "Peque\u00f1as EE.UU.",
         "no",
-        "Tendencia alcista, pero RSI(2) 47: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
+        "Tendencia alcista, pero RSI(2) 63: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
       ],
       [
         "Desarrollados ex-EE.UU.",
         "no",
-        "Tendencia alcista, pero RSI(2) 91: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
+        "Tendencia alcista, pero RSI(2) 95: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
       ],
       [
         "Emergentes",
@@ -55,12 +55,12 @@
       [
         "IBEX 35",
         "no",
-        "Tendencia alcista, pero RSI(2) 93: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
+        "Tendencia alcista, pero RSI(2) 97: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
       ],
       [
         "Euro Stoxx 50",
         "no",
-        "Tendencia alcista, pero RSI(2) 91: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
+        "Tendencia alcista, pero RSI(2) 97: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
       ]
     ],
     "resumen": "Compra \u00edndices en tendencia alcista que caen fuerte 2-3 d\u00edas (RSI 2 por debajo de 10) y vende en el rebote. Datos del \u00faltimo cierre."
