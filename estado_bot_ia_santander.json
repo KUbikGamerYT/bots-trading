@@ -37,23 +37,24 @@
   "prices": {
     "SAN.MC": 10.739999771118164
   },
-  "actualizado": "2026-12-24T14:08:22+00:00",
+  "actualizado": "2026-12-24T14:31:09+00:00",
   "analisis": {
     "resumen": "\u00daltimo an\u00e1lisis del equipo de IAs sobre Banco Santander (dos veces cada d\u00eda de bolsa: antes de abrir y por la tarde).",
     "filas": [
       [
         "Santander",
         "cartera",
-        "Nota de la IA: Overweight (compra / mantiene su parte). An\u00e1lisis del 2026-12-23 (tarde):\n\n**Rating**: Overweight\n\n**Executive Summary**: Se recomienda iniciar una acumulaci\u00f3n escalonada en SAN.MC asignando el 75% de una posici\u00f3n est\u00e1ndar inicial en la zona de soporte actual entre 10.43 y 10.63. Se debe establecer un stop-loss estricto en 10.15 para proteger frente a m\u00ednimos y fijar un objetivo inicial hacia 11.90 de cara a 2027.\n\n**Investment Thesis**: La tesis alcista se impone gracias al s\u00f3lido crecimiento del beneficio neto subyacente proyectado hacia 2026-2027, la consolidaci\u00f3n en Brasil y una atractiva infravaloraci\u00f3n de hasta el 29%. Aunque el analista conservador advierte sobre la presi\u00f3n de las ampliaciones de capital y la resistencia de la media de 200 sesiones en 11.19, la evidencia fundamental unida al soporte t\u00e9cnico de corto plazo (con el precio sobre la EMA y el RSI en 51.45) justifica una postura de sobreponderaci\u00f3n gradual. Lo que cambiar\u00eda esta tesis ser\u00eda una ruptura a la baja del soporte de 10.15 o un deterioro macroecon\u00f3mico imprevisto.\n\n**Price Target**: 11.9\n\n**Time Horizon**: 3-6 months"
+        "Nota de la IA: Overweight (compra / mantiene su parte). An\u00e1lisis del 2026-12-24 (tarde):\n\n**Rating**: Overweight\n\n**Executive Summary**: Inicie una acumulaci\u00f3n gradual en SAN.MC aprovechando el rebote t\u00e9cnico y los s\u00f3lidos fundamentales. Asigne una posici\u00f3n ligeramente por encima de la media (1.25x-1.5x) con entradas escalonadas, manteniendo un stop loss defensivo por debajo de 10.24 y un horizonte temporal de mediano plazo.\n\n**Investment Thesis**: La tesis alcista se impone con base en el s\u00f3lido impulso t\u00e9cnico reflejado en el MACD positivo y el RSI neutral de 53.90, as\u00ed como en los fundamentales robustos que apuntan a un beneficio subyacente superior a los 15.000 millones de euros y un fuerte compromiso con el dividendo. Aunque el analista conservador advierte sobre la resistencia de la SMA de 50 en 10.7538 y el neutral propone una entrada fraccionada, el peso de la inercia compradora y los flujos institucionales superan las cautelas a corto plazo. Lo que cambiar\u00eda esta tesis ser\u00eda la p\u00e9rdida clara del soporte de 10.24 o un rechazo violento en la resistencia de la SMA de 200 en 11.20.\n\n**Price Target**: 11.2\n\n**Time Horizon**: 3-6 months"
       ]
     ],
-    "fecha": "2026-12-23T20:53:19+00:00"
+    "fecha": "2026-12-24T14:31:09+00:00"
   },
   "turnos_hechos": [
     "2026-12-21 tarde",
     "2026-12-22 tarde",
-    "2026-12-23 tarde"
+    "2026-12-23 tarde",
+    "2026-12-24 tarde"
   ],
-  "ultima_decision": "2026-12-23T20:53:19+00:00",
+  "ultima_decision": "2026-12-24T14:31:09+00:00",
   "n_ops": 1
 }

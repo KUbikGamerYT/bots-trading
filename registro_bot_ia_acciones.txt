@@ -598,3 +598,46 @@ Capital simulado (agente IA acciones): 104.39 €
   Amazon   valor 21.42 €  (+8.1 %)
   Google   valor 21.37 €  (+8.5 %)
   Nvidia   valor 20.32 €  (-0.8 %)
+--- 24/12/2026 15:20 DECISIÓN DIARIA
+Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · AAPL: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · MSFT: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · NVDA: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · AMZN: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · GOOGL: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Decisión diaria: Apple (cierre del 2026-12-23), Microsoft (cierre del 2026-12-23), Nvidia (cierre del 2026-12-23), Amazon (cierre del 2026-12-23), Google (cierre del 2026-12-23)
+  Apple     nota de la IA: Hold
+           **Rating**: Hold **Executive Summary**: Mantener la exposición actual en AAPL sin realizar nuevas compras ni ventas ante un panorama técnico y fundamental equilibrado. Gestionar el riesgo vigilando el soporte estructural en los mínimos de diciembre d
+  Microsoft nota de la IA: Hold
+           **Rating**: Hold **Executive Summary**: Mantener la asignación actual en MSFT sin realizar nuevas compras ni recortes frente al rango técnico actual. Esperar una ruptura confirmada por encima de la resistencia de la media móvil de 50 sesiones en 496.
+  Nvidia    nota de la IA: Hold
+           **Rating**: Hold **Executive Summary**: Mantener la asignación actual sin abrir nuevas posiciones largas ni cortas en NVDA. Esperar una ruptura clara por encima de la SMA de 50 periodos (168.60) o una consolidación firme para evitar falsos rebotes en
+  Amazon    nota de la IA: Hold
+           **Rating**: Hold **Executive Summary**: Mantener la posición actual en AMZN sin realizar nuevas compras ni ventas precipitadas. El horizonte temporal sugerido es de corto a medio plazo, vigilando el soporte dinámico de la media móvil de 50 periodos e
+  Google    nota de la IA: Hold
+           **Rating**: Hold **Executive Summary**: Mantener una postura neutral en GOOGL sin realizar nuevas compras, esperando un cierre claro por encima de la SMA de 50 sesiones (293.55 USD) o un retroceso ordenado hacia la EMA de 10 días (282.32 USD). No se 
+Capital simulado (agente IA acciones): 104.33 €
+  Apple    valor 20.28 €  (+1.4 %)
+  Microsoft valor 20.98 €  (+4.9 %)
+  Amazon   valor 21.41 €  (+8.0 %)
+  Google   valor 21.35 €  (+8.4 %)
+  Nvidia   valor 20.31 €  (-0.9 %)
