@@ -1,33 +1,3 @@
-  S&P 500  valor 34.42 €  (+5.1 %)
-  Bitcoin  valor 34.82 €  (+0.9 %)
---- 22/12/2026 06:08
-Capital simulado (agente IA): 103.95 €
-  S&P 500  valor 34.44 €  (+5.2 %)
-  Bitcoin  valor 34.67 €  (+0.4 %)
---- 22/12/2026 07:08
-Capital simulado (agente IA): 103.31 €
-  S&P 500  valor 34.43 €  (+5.1 %)
-  Bitcoin  valor 34.05 €  (-1.4 %)
---- 22/12/2026 07:10
-Capital simulado (agente IA): 103.36 €
-  S&P 500  valor 34.43 €  (+5.2 %)
-  Bitcoin  valor 34.10 €  (-1.2 %)
---- 22/12/2026 07:37
-Capital simulado (agente IA): 103.41 €
-  S&P 500  valor 34.44 €  (+5.2 %)
-  Bitcoin  valor 34.13 €  (-1.2 %)
---- 22/12/2026 08:08
-Capital simulado (agente IA): 103.33 €
-  S&P 500  valor 34.44 €  (+5.2 %)
-  Bitcoin  valor 34.05 €  (-1.4 %)
---- 22/12/2026 08:23
-Capital simulado (agente IA): 103.37 €
-  S&P 500  valor 34.43 €  (+5.1 %)
-  Bitcoin  valor 34.11 €  (-1.2 %)
---- 22/12/2026 08:38
-Crumb fetch rate-limited (HTTP 429), continuing without crumb
-Capital simulado (agente IA): 103.42 €
-  S&P 500  valor 34.44 €  (+5.2 %)
   Bitcoin  valor 34.14 €  (-1.1 %)
 --- 22/12/2026 08:53
 Capital simulado (agente IA): 103.47 €
@@ -625,3 +595,6 @@ Decisión diaria: Bitcoin (cierre del 2026-12-23), S&P 500 (cierre del 2026-12-2
            **Rating**: Underweight **Executive Summary**: Reducir la exposición en GLD en un 50% respecto a una asignación estándar mediante una posición corta táctica. Se establece una entrada en el precio actual de 331.31, protegiendo con un stop loss en 344.
 Capital simulado (agente IA): 105.01 €
   S&P 500  valor 34.51 €  (+5.4 %)
+--- 24/12/2026 15:42
+Capital simulado (agente IA): 105.20 €
+  S&P 500  valor 34.71 €  (+6.0 %)
