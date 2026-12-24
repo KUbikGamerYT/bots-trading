@@ -1,21 +1,47 @@
 {
   "equity": 100.51285778121898,
-  "trade": null,
-  "last_bar": "2026-12-23 20:00:00+00:00",
+  "trade": {
+    "dir": 1,
+    "entry": 3652.0,
+    "sl": 3607.555590128756,
+    "tps": [
+      3696.444409871244,
+      3740.8888197424876,
+      3785.3332296137314
+    ],
+    "hit": [
+      false,
+      false,
+      false
+    ],
+    "notional": 82.59147948649294,
+    "risk_pct": 0.012169882221041569,
+    "time": "2026-12-24 00:00"
+  },
+  "last_bar": "2026-12-24 00:00:00+00:00",
   "start": "2026-11-12T13:22:10.669641+00:00",
-  "cash": 100.51285778121898,
-  "positions": {},
-  "prices": {},
-  "actualizado": "2026-12-24T03:08:08+00:00",
+  "cash": 17.92137829472604,
+  "positions": {
+    "ORO": {
+      "units": 0.02261541059323465,
+      "entry": 3652.0,
+      "stop": 3607.555590128756,
+      "time": "2026-12-24 00:00"
+    }
+  },
+  "prices": {
+    "ORO": 3652.0
+  },
+  "actualizado": "2026-12-24T04:08:09+00:00",
   "analisis": {
-    "fecha": "2026-12-24T03:08:08+00:00",
+    "fecha": "2026-12-24T04:08:09+00:00",
     "filas": [
       [
         "Oro",
-        "cerca",
-        "Media r\u00e1pida (EMA 5) 3620.94 por debajo de la lenta (EMA 13) 3625.22. Necesita que se crucen hacia arriba con vela verde para comprar. Diferencia 0.12 %."
+        "cartera",
+        "Posici\u00f3n en largo (apuesta a que sube) desde 3652.00. Stop 3607.56, objetivo final 3785.33. Cierra antes si sale la se\u00f1al contraria."
       ]
     ],
-    "resumen": "Opera cuando las medias de 5 y 13 velas de 4h se cruzan con una vela que lo confirma. \u00daltima vela cerrada: 23/12 20:00 UTC, cierre 3632.30."
+    "resumen": "Opera cuando las medias de 5 y 13 velas de 4h se cruzan con una vela que lo confirma. \u00daltima vela cerrada: 24/12 00:00 UTC, cierre 3652.00."
   }
 }
