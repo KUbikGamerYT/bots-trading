@@ -1,12 +1,5 @@
 Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
 Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
-Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
-Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
-Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
-Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · GOOGL: HTTP Error 404: Not Found
-Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
-Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
-Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
 Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
 Decisión diaria: Apple (cierre del 2026-12-23), Microsoft (cierre del 2026-12-23), Nvidia (cierre del 2026-12-23), Amazon (cierre del 2026-12-23), Google (cierre del 2026-12-23)
   Apple     nota de la IA: Hold
@@ -592,6 +585,13 @@ Capital simulado (agente IA acciones): 105.24 €
   Google   valor 21.60 €  (+9.7 %)
   Nvidia   valor 20.44 €  (-0.2 %)
 --- 25/12/2026 20:08
+Capital simulado (agente IA acciones): 105.24 €
+  Apple    valor 20.46 €  (+2.3 %)
+  Microsoft valor 21.26 €  (+6.3 %)
+  Amazon   valor 21.47 €  (+8.3 %)
+  Google   valor 21.60 €  (+9.7 %)
+  Nvidia   valor 20.44 €  (-0.2 %)
+--- 25/12/2026 20:46
 Capital simulado (agente IA acciones): 105.24 €
   Apple    valor 20.46 €  (+2.3 %)
   Microsoft valor 21.26 €  (+6.3 %)
