@@ -598,3 +598,26 @@ Capital simulado (agente IA): 105.25 €
 --- 25/12/2026 15:08
 Capital simulado (agente IA): 105.25 €
   S&P 500  valor 34.76 €  (+6.2 %)
+--- 25/12/2026 15:11 DECISIÓN DIARIA
+Reddit RSS fetch failed for r/Bitcoin+CryptoCurrency+CryptoMarkets · BTC: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · SPY: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · GLD: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Decisión diaria: Bitcoin (cierre del 2026-12-24), S&P 500 (cierre del 2026-12-24), Oro (cierre del 2026-12-24)
+  Bitcoin   nota de la IA: Hold
+           **Rating**: Hold **Executive Summary**: Mantener la asignación actual de BTC-USD sin realizar nuevas compras ni ventas ante la indecisión técnica en la resistencia de $50,000. Se recomienda conservar el stop loss en $42,800.0 con un horizonte de medi
+  S&P 500   nota de la IA: Overweight
+           **Rating**: Overweight **Executive Summary**: Adoptar una postura Overweight mediante una acumulación gradual y escalonada de SPY, dividiendo la exposición en tramos para mitigar el riesgo de volatilidad derivado de un ATR de $11.85. Establecer un st
+  Oro       nota de la IA: Hold
+           **Rating**: Hold **Executive Summary**: Mantener la asignación actual sin incrementar exposición en GLD. Evitar nuevas compras hasta que el instrumento supere con volumen operativo las medias móviles clave y confirme una ruptura real de su tendencia 
+Capital simulado (agente IA): 105.25 €
+  S&P 500  valor 34.76 €  (+6.2 %)
