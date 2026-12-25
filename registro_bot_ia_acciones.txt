@@ -1,49 +1,3 @@
-  Amazon   valor 21.45 €  (+8.2 %)
-  Google   valor 21.40 €  (+8.6 %)
-  Nvidia   valor 20.35 €  (-0.7 %)
---- 24/12/2026 11:23
-Capital simulado (agente IA acciones): 104.55 €
-  Apple    valor 20.32 €  (+1.6 %)
-  Microsoft valor 21.03 €  (+5.1 %)
-  Amazon   valor 21.45 €  (+8.2 %)
-  Google   valor 21.40 €  (+8.6 %)
-  Nvidia   valor 20.35 €  (-0.7 %)
---- 24/12/2026 11:37
-Capital simulado (agente IA acciones): 104.54 €
-  Apple    valor 20.32 €  (+1.6 %)
-  Microsoft valor 21.02 €  (+5.1 %)
-  Amazon   valor 21.45 €  (+8.2 %)
-  Google   valor 21.40 €  (+8.6 %)
-  Nvidia   valor 20.35 €  (-0.7 %)
---- 24/12/2026 11:53
-Capital simulado (agente IA acciones): 104.55 €
-  Apple    valor 20.32 €  (+1.6 %)
-  Microsoft valor 21.03 €  (+5.1 %)
-  Amazon   valor 21.45 €  (+8.2 %)
-  Google   valor 21.40 €  (+8.6 %)
-  Nvidia   valor 20.35 €  (-0.7 %)
---- 24/12/2026 12:08
-Capital simulado (agente IA acciones): 104.56 €
-  Apple    valor 20.33 €  (+1.6 %)
-  Microsoft valor 21.03 €  (+5.1 %)
-  Amazon   valor 21.45 €  (+8.2 %)
-  Google   valor 21.40 €  (+8.7 %)
-  Nvidia   valor 20.35 €  (-0.6 %)
---- 24/12/2026 12:23
-Capital simulado (agente IA acciones): 104.55 €
-  Apple    valor 20.32 €  (+1.6 %)
-  Microsoft valor 21.03 €  (+5.1 %)
-  Amazon   valor 21.45 €  (+8.2 %)
-  Google   valor 21.40 €  (+8.6 %)
-  Nvidia   valor 20.35 €  (-0.7 %)
---- 24/12/2026 12:38
-Capital simulado (agente IA acciones): 104.53 €
-  Apple    valor 20.32 €  (+1.6 %)
-  Microsoft valor 21.02 €  (+5.1 %)
-  Amazon   valor 21.45 €  (+8.2 %)
-  Google   valor 21.39 €  (+8.6 %)
-  Nvidia   valor 20.34 €  (-0.7 %)
---- 24/12/2026 12:53
 Capital simulado (agente IA acciones): 104.49 €
   Apple    valor 20.31 €  (+1.6 %)
   Microsoft valor 21.02 €  (+5.1 %)
@@ -631,6 +585,13 @@ Decisión diaria: Apple (cierre del 2026-12-24), Microsoft (cierre del 2026-12-2
            **Rating**: Hold **Executive Summary**: Mantener la posición actual en AMZN sin realizar nuevas adiciones ni recortes, protegiendo el capital con un stop-loss dinámico en 267.01 basado en el ATR y la EMA de 10 sesiones. La perspectiva temporal se man
   Google    nota de la IA: Hold
            **Rating**: Hold **Executive Summary**: Mantener la posición actual en GOOGL sin realizar nuevas compras ni ventas en este momento. Se sugiere conservar el capital actual y no ejecutar operaciones de incremento de exposición hasta que se supere con c
+Capital simulado (agente IA acciones): 105.24 €
+  Apple    valor 20.46 €  (+2.3 %)
+  Microsoft valor 21.26 €  (+6.3 %)
+  Amazon   valor 21.47 €  (+8.3 %)
+  Google   valor 21.60 €  (+9.7 %)
+  Nvidia   valor 20.44 €  (-0.2 %)
+--- 25/12/2026 15:37
 Capital simulado (agente IA acciones): 105.24 €
   Apple    valor 20.46 €  (+2.3 %)
   Microsoft valor 21.26 €  (+6.3 %)
