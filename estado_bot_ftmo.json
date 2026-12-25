@@ -2,9 +2,9 @@
   "start": "2026-12-21T09:43:28.352089+00:00",
   "cobrado": 0.0,
   "cobros": 0,
-  "ultima_vela": "2026-12-25T21:00:00+00:00",
+  "ultima_vela": "2026-12-25T22:00:00+00:00",
   "fase": 1,
-  "balance": 10002.505086581943,
+  "balance": 10001.075321177907,
   "positions": {
     "QQQ": {
       "units": 3.3672669171486396,
@@ -42,8 +42,8 @@
     "2026-12-23",
     "2026-12-24"
   ],
-  "dia": "2026-12-25",
-  "inicio_dia": 10047.374182211233,
+  "dia": "2026-12-26",
+  "inicio_dia": 10054.655206933292,
   "ultima_op": "2026-12-24",
   "bloqueo_dia": null,
   "prudente": false,
@@ -104,19 +104,19 @@
     "SPY": 740.22998046875,
     "FXE": 98.8550033569336
   },
-  "cash": 14638.098878697863,
+  "cash": 14636.669113293827,
   "analisis": {
-    "fecha": "2026-12-25T22:07:42+00:00",
+    "fecha": "2026-12-25T23:07:41+00:00",
     "filas": [
       [
         "Situaci\u00f3n",
         "cerca",
-        "Fase 1 (objetivo +10 %). Cuenta: 10.056 $, faltan 944 $ para el objetivo (11.000 $). D\u00edas con operaciones en esta fase: 4 (m\u00ednimo 4)."
+        "Fase 1 (objetivo +10 %). Cuenta: 10.055 $, faltan 945 $ para el objetivo (11.000 $). D\u00edas con operaciones en esta fase: 4 (m\u00ednimo 4)."
       ],
       [
         "L\u00edmites",
         "info",
-        "Hoy no puede bajar de 9.547 $ (el freno cierra todo en 9.647 $). Nunca de 9.000 $ (freno en 9.200 $). Riesgo por operaci\u00f3n: 100 $."
+        "Hoy no puede bajar de 9.555 $ (el freno cierra todo en 9.655 $). Nunca de 9.000 $ (freno en 9.200 $). Riesgo por operaci\u00f3n: 100 $."
       ],
       [
         "Intentos",
@@ -166,6 +166,6 @@
     ],
     "resumen": "Prueba FTMO de 10.000 $ con las notas del equipo de IAs en 8 activos (compra con Buy/Overweight, corto con Sell, cierra con Underweight). Sin backtest posible."
   },
-  "last_bar": "2026-12-25 21:00",
-  "actualizado": "2026-12-25T22:07:42+00:00"
+  "last_bar": "2026-12-25 22:00",
+  "actualizado": "2026-12-25T23:07:41+00:00"
 }
