@@ -1,7 +1,5 @@
 Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
 Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
-Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
-Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
   >>> Empieza la prueba FTMO 10.000 $ con el Agente IA (intento 1, cuota simulada 155 €)
 Decisión diaria: Ethereum (cierre del 2026-12-20), Nasdaq 100 (cierre del 2026-12-18), DAX (Alemania) (cierre del 2026-12-18), Petróleo (cierre del 2026-12-18), Euro/dólar (cierre del 2026-12-18)
   Ethereum       nota de la IA: Hold
@@ -597,4 +595,6 @@ Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 10,056.08 $, intento 1
 --- 25/12/2026 11:07
 Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 10,056.08 $, intento 1
 --- 25/12/2026 11:22
+Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 10,056.08 $, intento 1
+--- 25/12/2026 11:37
 Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 10,056.08 $, intento 1
