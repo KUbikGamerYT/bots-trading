@@ -1,11 +1,3 @@
-Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · AAPL: HTTP Error 404: Not Found
-Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
-Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
-Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · MSFT: HTTP Error 404: Not Found
-Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
-Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
-Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
-Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
 Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · NVDA: HTTP Error 404: Not Found
 Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
 Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
@@ -592,6 +584,14 @@ Capital simulado (agente IA acciones): 105.24 €
   Google   valor 21.60 €  (+9.7 %)
   Nvidia   valor 20.44 €  (-0.2 %)
 --- 25/12/2026 18:08
+Capital simulado (agente IA acciones): 105.24 €
+  Apple    valor 20.46 €  (+2.3 %)
+  Microsoft valor 21.26 €  (+6.3 %)
+  Amazon   valor 21.47 €  (+8.3 %)
+  Google   valor 21.60 €  (+9.7 %)
+  Nvidia   valor 20.44 €  (-0.2 %)
+--- 25/12/2026 19:08
+Crumb fetch rate-limited (HTTP 429), continuing without crumb
 Capital simulado (agente IA acciones): 105.24 €
   Apple    valor 20.46 €  (+2.3 %)
   Microsoft valor 21.26 €  (+6.3 %)
