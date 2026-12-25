@@ -32,24 +32,24 @@
       "stop": 0
     }
   },
-  "last_bar": "2026-12-23",
+  "last_bar": "2026-12-24",
   "last_rebalance": "2026-12",
   "start": "2026-11-12T11:40:09.666681+00:00",
   "prices": {
-    "REP.MC": 28.079999923706055,
-    "MTS.MC": 57.060001373291016,
+    "REP.MC": 27.950000762939453,
+    "MTS.MC": 57.2400016784668,
     "ENI.MI": 24.469999313354492,
     "BAYN.DE": 55.84000015258789,
-    "TTE.PA": 79.02999877929688
+    "TTE.PA": 78.88999938964844
   },
-  "actualizado": "2026-12-25T08:22:59+00:00",
+  "actualizado": "2026-12-25T08:38:08+00:00",
   "analisis": {
-    "fecha": "2026-12-25T08:22:59+00:00",
+    "fecha": "2026-12-25T08:38:08+00:00",
     "filas": [
       [
         "REP.MC",
         "cartera",
-        "Sube +85 % en 12 meses (puesto 1 de 92) y est\u00e1 por encima de su media de 200 sesiones. Sigue entre las 5 m\u00e1s fuertes: se mantiene."
+        "Sube +82 % en 12 meses (puesto 1 de 92) y est\u00e1 por encima de su media de 200 sesiones. Sigue entre las 5 m\u00e1s fuertes: se mantiene."
       ],
       [
         "ENI.MI",
@@ -59,42 +59,42 @@
       [
         "ELE.MC",
         "si",
-        "Sube +45 % en 12 meses (puesto 3 de 92) y est\u00e1 por encima de su media de 200 sesiones. Entrar\u00eda en la pr\u00f3xima revisi\u00f3n mensual."
+        "Sube +46 % en 12 meses (puesto 3 de 92) y est\u00e1 por encima de su media de 200 sesiones. Entrar\u00eda en la pr\u00f3xima revisi\u00f3n mensual."
       ],
       [
         "TTE.PA",
         "cartera",
-        "Sube +45 % en 12 meses (puesto 4 de 92) y est\u00e1 por encima de su media de 200 sesiones. Sigue entre las 5 m\u00e1s fuertes: se mantiene."
+        "Sube +44 % en 12 meses (puesto 4 de 92) y est\u00e1 por encima de su media de 200 sesiones. Sigue entre las 5 m\u00e1s fuertes: se mantiene."
       ],
       [
-        "MEL.MC",
+        "DB1.DE",
         "si",
-        "Sube +45 % en 12 meses (puesto 5 de 92) y est\u00e1 por encima de su media de 200 sesiones. Entrar\u00eda en la pr\u00f3xima revisi\u00f3n mensual."
+        "Sube +42 % en 12 meses (puesto 5 de 92) y est\u00e1 por encima de su media de 200 sesiones. Entrar\u00eda en la pr\u00f3xima revisi\u00f3n mensual."
       ],
       [
         "MTS.MC",
         "no",
-        "Sube +30 % en 12 meses (puesto 14 de 92) y est\u00e1 por encima de su media de 200 sesiones. Ya no est\u00e1 entre las 5: se vender\u00eda en la pr\u00f3xima revisi\u00f3n."
+        "Sube +31 % en 12 meses (puesto 12 de 92) y est\u00e1 por encima de su media de 200 sesiones. Ya no est\u00e1 entre las 5: se vender\u00eda en la pr\u00f3xima revisi\u00f3n."
       ],
       [
         "BAYN.DE",
         "no",
-        "Sube +41 % en 12 meses (puesto 7 de 92) y est\u00e1 por encima de su media de 200 sesiones. Ya no est\u00e1 entre las 5: se vender\u00eda en la pr\u00f3xima revisi\u00f3n."
+        "Sube +37 % en 12 meses (puesto 9 de 92) y est\u00e1 por encima de su media de 200 sesiones. Ya no est\u00e1 entre las 5: se vender\u00eda en la pr\u00f3xima revisi\u00f3n."
       ],
       [
-        "DB1.DE",
+        "PUIG.MC",
         "cerca",
-        "Sube +44 % en 12 meses, pero no le llega para el top 5."
-      ],
-      [
-        "BAYN.DE",
-        "cerca",
-        "Sube +41 % en 12 meses, pero no le llega para el top 5."
+        "Sube +42 % en 12 meses, pero no le llega para el top 5."
       ],
       [
         "ENG.MC",
         "cerca",
-        "Sube +39 % en 12 meses, pero no le llega para el top 5."
+        "Sube +41 % en 12 meses, pero no le llega para el top 5."
+      ],
+      [
+        "MEL.MC",
+        "cerca",
+        "Sube +41 % en 12 meses, pero no le llega para el top 5."
       ]
     ],
     "resumen": "Solo opera una vez al mes. Pr\u00f3xima revisi\u00f3n: primera sesi\u00f3n desde el 01/01/2027. As\u00ed est\u00e1 hoy el ranking de las 5 m\u00e1s fuertes."
