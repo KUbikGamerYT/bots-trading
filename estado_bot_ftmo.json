@@ -56,7 +56,7 @@
     }
   ],
   "decidido_cierre": {
-    "ETH-USD": "2026-12-24",
+    "ETH-USD": "2026-12-25",
     "QQQ": "2026-12-24",
     "EWG": "2026-12-24",
     "USO": "2026-12-24",
@@ -64,9 +64,9 @@
   },
   "textos": {
     "ETH-USD": {
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-25",
       "nota": "Hold",
-      "texto": "**Rating**: Hold\n\n**Executive Summary**: Mantener la exposici\u00f3n actual en ETH-USD sin realizar compras ni ventas adicionales en este momento. Se recomienda instruir al trader para vigilar la ruptura confirmada de la resistencia superior de las Bandas de Bollinger en 1595.01 o una prueba de soporte en los 1330.38 antes de reevaluar el tama\u00f1o de la posici\u00f3n o comprometer capital nuevo.\n\n**Investment Thesis**: La decisi\u00f3n de mantener una postura neutral de Hold se sustenta en el equilibrio entre los s\u00f3lidos catalizadores fundamentales a largo plazo y la debilidad t\u00e9cnica de mediano plazo. Por un lado, el analista agresivo destaca la fuerte acumulaci\u00f3n institucional (como el control del 5% del suministro por parte de Bitmine Immersion Technologies), la alianza post-cu\u00e1ntica y la expansi\u00f3n bancaria en Rusia a trav\u00e9s de Sberbank, situando a ETH-USD como un activo subponderado con alto potencial a largo plazo. Por otro lado, los analistas conservador y neutral advierten acertadamente que el precio actual de 1560.00 se encuentra por debajo de la SMA de 50 d\u00edas (1675.64) y de la SMA de 200 d\u00edas (2035.75), rozando la resistencia de las Bandas de Bollinger en 1595.01 con una volatilidad ATR de 96.17 y riesgos persistentes en el ecosistema DeFi. Ante este escenario, lanzarse a una compra agresiva sin confirmaci\u00f3n t\u00e9cnica representa un riesgo innecesario, siendo m\u00e1s prudente esperar a la ruptura de la resistencia o a un retroceso hacia el soporte en 1330.38.\n\n**Price Target**: not provided\n\n**Time Horizon**: 3-6 months"
+      "texto": "**Rating**: Hold\n\n**Executive Summary**: Mantener una postura neutral y conservar la asignaci\u00f3n actual en ETH-USD sin realizar nuevas compras. Instruir al inversor para que espere un cierre diario s\u00f3lido por encima de la media m\u00f3vil de 50 d\u00edas en 1662.71 antes de expandir exposici\u00f3n, o un retroceso claro hacia soportes que invalide el actual rebote t\u00e9cnico de corto plazo. Se recomienda un horizonte temporal de 1 a 3 meses con gesti\u00f3n estricta del riesgo ante la persistente volatilidad indicada por el ATR de 94.20.\n\n**Investment Thesis**: La decisi\u00f3n de mantener se fundamenta en el equilibrio de fuerzas expuesto en el debate y en la persistencia de una tendencia macroecon\u00f3mica bajista estructural. Por un lado, el analista agresivo destaca catalizadores institucionales importantes como la integraci\u00f3n comercial de Ether por parte de Sberbank, el control del 5 por ciento de la oferta por parte de Bitmine y un rebote t\u00e9cnico con cruce alcista en el MACD y RSI en 53.26. Sin embargo, el analista conservador y el neutral se\u00f1alan con acierto que el precio de 1587.82 se encuentra cotizando peligrosamente cerca de la banda superior de Bollinger en 1603.47 y muy por debajo de la media m\u00f3vil de 50 d\u00edas (1662.71) y de la de 200 d\u00edas (2035.24), lo que sugiere que la cercan\u00eda al l\u00edmite superior representa un techo de resistencia y agotamiento a corto plazo m\u00e1s que una ruptura confirmada. Asimismo, se recuerda que Ethereum registr\u00f3 importantes p\u00e9rdidas anuales y que persisten riesgos de vulnerabilidades sist\u00e9micas en el sector cripto. La evidencia actual permanece equilibrada entre un rebote t\u00e1ctico prometedor pero fr\u00e1gil y una estructura de mercado macro que sigue bajista, lo que justifica la cautela hasta que se superen resistencias clave con volumen real.\n\n**Price Target**: not provided\n\n**Time Horizon**: 1-3 months"
     },
     "QQQ": {
       "fecha": "2026-12-24",
