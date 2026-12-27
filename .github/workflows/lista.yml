@@ -4,14 +4,12 @@ on:
   schedule:
     - cron: "30 4 1 * *"     # día 1 de cada mes, antes de la decisión diaria de ia.yml
   workflow_dispatch:
-  pull_request:              # al cambiar la forma de elegir en un PR: saca la lista en ese PR para revisarla antes
-    paths: ["lista_30.py"]
 
 permissions:
   contents: write
 
 concurrency:
-  group: ${{ github.event_name == 'pull_request' && 'lista-pr' || 'bots' }}   # en un PR no bloquea a los bots
+  group: bots
   cancel-in-progress: false
 
 jobs:
@@ -24,7 +22,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: ${{ github.head_ref || 'main' }}
+          ref: main
 
       - uses: actions/setup-python@v5
         with:

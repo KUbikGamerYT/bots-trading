@@ -88,12 +88,12 @@ BOTS = [
          capital="capital_ia_30.csv", ops="operaciones_ia_30.csv", registro="registro_bot_ia_30.txt",
          esperado="EXPERIMENTO, solo acciones. Cada mes la IA elige, entre 100 empresas grandes de EE. UU. y Europa, "
                   "las 30 con mejor futuro. De esas, un filtro deja las que van en tendencia alcista y cada día de bolsa "
-                  "la IA analiza hasta 3 antes de entrar: compra solo con Buy u Overweight, hasta 10 a la vez y puede invertirlo todo. Cada "
+                  "la IA analiza hasta 3 antes de entrar: compra solo con Buy u Overweight y si una segunda consulta a la IA no encuentra un motivo serio para no hacerlo; hasta 10 a la vez y puede invertirlo todo. Cada "
                   "empresa con su propio riesgo según lo que se mueve en un día normal (ATR): stop a 2,5 veces ese "
-                  "movimiento y tamaño para perder ~1 % del capital si salta (máx. 40 % por empresa). Asegura "
+                  "movimiento y tamaño para perder ~0,6 % del capital si salta (máx. 40 % por empresa). Asegura "
                   "ganancias: al ganar 5 veces su movimiento normal el stop sube a la entrada, y luego asegura por "
-                  "escalones. No compra si la bolsa de su zona está en tendencia bajista, justo antes de resultados, ni más de 3 del mismo sector. Vende si la tendencia se rompe o la IA lo desaconseja; puede volver a entrar. Tiene que "
-                  "superar a comprar las 100 y no tocar nada. SIN BACKTEST posible de la IA. No cuenta en la cartera.",
+                  "escalones. No compra si la bolsa de su zona está en tendencia bajista, justo antes de resultados, ni más de 3 del mismo sector. Vende si la tendencia se rompe o la IA lo desaconseja; puede volver a entrar. META: ganar al fondo MSCI World con los mismos 10.000 € y sin caer más de un 30 %."
+                  " SIN BACKTEST posible de la IA. No cuenta en la cartera.",
          ret_anual=0.0, dd=-0.40, experimento=True, moneda="€", activo="Empresa", inicial=10000.0),
 ]
 
@@ -337,6 +337,32 @@ def tabla_posiciones(r):
             f"</tr></thead><tbody>{filas}</tbody></table></div>")
 
 
+def bloque_fondo(r):
+    """Bot frente al fondo indexado (si el bot lo apunta en su capital_*.csv): rentabilidad y peor caída."""
+    filas = read_csv(r["bot"]["capital"])
+    if not filas or not filas[-1].get("fondo_mundial"):
+        return ""
+    ini = r["bot"].get("inicial", INICIAL)
+
+    def serie(k):
+        return [fnum(f.get(k)) for f in filas if f.get(k) not in (None, "")]
+
+    def caida(v):
+        pico, peor = 0.0, 0.0
+        for x in v:
+            pico = max(pico, x)
+            peor = min(peor, x / pico - 1) if pico else peor
+        return peor
+    out = ""
+    for nom, k in (("Este bot", "capital"), ("Fondo MSCI World", "fondo_mundial"), ("Las 100 empresas", "comprar_las_100")):
+        v = serie(k)
+        if v:
+            out += (f"<tr><td><b>{nom}</b></td><td class='num'>{eur(v[-1])}</td>"
+                    f"<td class='num {clase_rent(v[-1] / ini - 1)}'>{pct(v[-1] / ini - 1)}</td><td class='num'>{pct(caida(v))}</td></tr>")
+    return ("<div class='tabla'><table><thead><tr><th>Meta: ganar al fondo</th><th class='num'>Valor</th>"
+            "<th class='num'>Rentabilidad</th><th class='num'>Peor caída</th></tr></thead><tbody>" + out + "</tbody></table></div>")
+
+
 def ficha(i, r):
     """Detalle de un bot (se muestra el que eliges en las tarjetas, la lista o el buscador)."""
     b = r["bot"]
@@ -366,7 +392,7 @@ def ficha(i, r):
       <button type="button" class="ib prev" aria-label="Bot anterior" title="Bot anterior (←)">‹</button>
       <button type="button" class="ib next" aria-label="Bot siguiente" title="Bot siguiente (→)">›</button></div>
   </div>
-  <p class="desc">{esc(b["esperado"])}</p>
+  <p class="desc">{esc(b["esperado"])}</p>{bloque_fondo(r)}
   <div class="det-grid">
     <div class="det-l">
       <div class="per mini-per" role="group" aria-label="Periodo del gráfico">

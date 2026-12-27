@@ -47,8 +47,14 @@ Solo acciones (nada de criptos), con sus propios 10.000 € simulados.  Lo impor
 9. Si no quedan huecos, la IA usa su turno para repasar la que lleva más días sin analizar.
 Coste simulado 0,2 % por lado.  Cambio dólar/euro del día.
 SIN BACKTEST de la IA posible (recuerda el pasado): solo vale lo que haga de hoy en adelante.
-Para que la IA aporte algo, tiene que hacerlo mejor que comprar las ~100 empresas del universo a partes
-iguales y no tocar nada: el bot guarda esa referencia (comparar_con en el estado y en capital_ia_30.csv).
+META (la puso Gabriel): ganar a un fondo indexado.  El bot apunta cada día lo que valdrían los mismos
+10.000 € metidos el primer día en el fondo iShares Core MSCI World (IWDA, en euros, dividendos incluidos)
+y en las ~100 empresas del universo a partes iguales (capital_ia_30.csv, comparar_con en el estado).
+Criterio de éxito, fijado antes de empezar: tras 6 meses, más rentabilidad que el fondo, con una peor
+caída no mayor que la del fondo y nunca de más del 30 % (3.000 €).  Si no lo cumple, no pasa a dinero real.
+Ojo: en la prueba 2005-2026 las reglas sin IA (entradas al azar) quedaron por debajo del fondo en
+2015-2026 (+8 % frente a +12 % al año, caídas parecidas, −30 %/−33 %); en 2005-2026 ganaron lo mismo
+(+9 % frente a +10 %) con mucha menos caída (−30 % frente a −53 %).  La IA tiene que compensar esa diferencia.
 
 Archivos: estado_bot_ia_30.json, operaciones_ia_30.csv, capital_ia_30.csv, decisiones_ia_30.csv
 Uso:  python paper_bot_ia_30.py             (vigilar stops, hacer compras pendientes y valorar)
@@ -67,7 +73,8 @@ DECISIONES = os.path.join(HERE, "decisiones_ia_30.csv")
 CAPITAL = 10000.0
 COST = 0.002
 MAX_POS = 10                # hasta 10 a la vez: con buenas oportunidades puede invertirlo todo
-RIESGO = {"Buy": 0.01, "Overweight": 0.005}  # parte del capital que se pierde si salta el stop inicial
+RIESGO = {"Buy": 0.006, "Overweight": 0.003}  # parte del capital que se pierde si salta el stop inicial
+# (0,6 %: en la prueba 2005-2026 la peor caída se quedó en ~30 %, el límite que pidió Gabriel; con 1 % fue 36 %)
 MAX_EMPRESA = 0.40          # tope por empresa (lo eligió Gabriel: hasta el 40 % en una sola)
 STOP_ATR = 2.5              # stop inicial, en ATR (movimiento normal de un día de ESA empresa)
 SIN_PERDER_ATR = 5          # al ganar 5 ATR el stop sube a la entrada (ATR 2 % -> a +10 %)
@@ -285,6 +292,27 @@ def ejecutar_pendientes(st, M, log=print):
             f"stop {stop:.2f} ({-STOP_ATR * m['atr'] * 100:.1f} %), a +{SIN_PERDER_ATR * m['atr'] * 100:.0f} % el stop sube a la entrada")
 
 
+VETO = """Eres un analista de riesgos escéptico. Un equipo de analistas recomienda COMPRAR {empresa} ({ticker}) con nota {nota}.
+Tu único trabajo es buscar motivos serios para NO comprar ahora: problemas graves de la empresa (investigaciones,
+fraude, pérdida de un cliente o producto clave, deuda peligrosa), noticias muy negativas recientes, una subida
+exagerada sin respaldo, o que el análisis se contradiga.  No vetes por riesgos normales de cualquier acción.
+Datos: precio {px:.2f}, se mueve ±{atr:.1f} % al día, {mom:+.0f} % en 6 meses, sector {sector}.
+Análisis del equipo:
+{texto}
+
+Responde SOLO con JSON: {{"vetar": true o false, "motivo": "una frase en español"}}"""
+
+
+def segunda_opinion(s, nota, texto, m):
+    """Otra consulta a la IA cuyo único trabajo es buscar motivos para NO comprar. Devuelve el motivo o None."""
+    try:
+        _, r = lista_30.gemini(VETO.format(empresa=EMPRESAS[s], ticker=s, nota=nota, px=m["cierre"], atr=m["atr"] * 100,
+                                           mom=m["mom6"] * 100, sector=SECTOR.get(s, "?"), texto=texto[:6000]))
+        return str(r.get("motivo") or "sin motivo")[:400] if r.get("vetar") else None
+    except Exception as e:
+        return f"No se pudo hacer la segunda opinión ({type(e).__name__}); por prudencia no compra hoy."
+
+
 def preguntar(s, fecha, log):
     for intento in (1, 2):
         try:
@@ -371,6 +399,15 @@ def decidir(st, M, mercado, forzar=False, log=print):
             continue
         an[s] = dict(dia=hoy, nota=nota)
         if tipo == "entrada" and nota in RIESGO:
+            veto = segunda_opinion(s, nota, texto, m)
+            ia.append_csv(DECISIONES, dict(fecha=m["fecha_cierre"], simbolo=s, tipo="segunda opinión",
+                                           nota="VETO" if veto else "OK", resumen=(veto or "")[:400]))
+            if veto:
+                log(f"  -> NO compra {EMPRESAS[s]}: la segunda opinión encontró un motivo serio: {veto[:250]}")
+                if veto.startswith("No se pudo"):
+                    an.pop(s, None)          # se volverá a intentar otro día
+                continue
+            log(f"  Segunda opinión: sin motivos serios para no comprar {EMPRESAS[s]}.")
             st["pendientes"][s] = dict(tipo="compra", nota=nota, dia=hoy, precio=m["cierre"],
                                        motivo_ia=" ".join(texto.split())[:500])
             log(f"  -> comprará {EMPRESAS[s]} al abrir su bolsa (arriesgando el {RIESGO[nota] * 100:g} % del capital).")
@@ -393,17 +430,25 @@ def posiciones(st, M):
     return out
 
 
+FONDO = "IWDA.AS"   # iShares Core MSCI World (acumulación, en euros): ~1.400 empresas de países ricos, dividendos dentro
+
+
 def referencia(st):
-    """Comprar las ~100 empresas del universo a partes iguales el primer día y no tocar nada: lo que la IA
-    (elegir las 30 y decidir cuándo entrar y salir) tiene que superar.  Se calcula una vez al día."""
+    """Lo que hay que superar, empezando el primer día con el mismo capital y sin tocar nada después:
+      - fondo: el fondo indexado MSCI World (la meta que puso Gabriel: ganar a un fondo);
+      - las 100: comprar a partes iguales las ~100 empresas del universo (¿aporta algo elegir con IA?).
+    Se calcula una vez al día."""
     import yfinance as yf
-    d = yf.download(list(EMPRESAS) + ["EURUSD=X"], period="5d", interval="1d", auto_adjust=False,
+    d = yf.download(list(EMPRESAS) + ["EURUSD=X", FONDO], period="5d", interval="1d", auto_adjust=False,
                     progress=False, threads=False)["Close"].ffill().iloc[-1]
     px = {s: float(d[s]) / (1.0 if s in EUROPA else float(d["EURUSD=X"])) for s in EMPRESAS
           if s in d and d[s] == d[s]}
     if not st.get("referencia"):
         st["referencia"] = {s: CAPITAL / len(px) / p for s, p in px.items()}
-    return sum(u * px.get(s, 0) for s, u in st["referencia"].items())
+    if not st.get("referencia_fondo"):
+        st["referencia_fondo"] = CAPITAL / float(d[FONDO])
+    return dict(fondo_mundial=round(st["referencia_fondo"] * float(d[FONDO]), 2),
+                comprar_las_100=round(sum(u * px.get(s, 0) for s, u in st["referencia"].items()), 2))
 
 
 def main():
@@ -429,20 +474,21 @@ def main():
     eq = equity(st, M)
     if st.get("last_bar") != hoy:
         try:
-            st["comparar_con"] = dict(comprar_las_100=round(referencia(st), 2), fecha=hoy)
+            st["comparar_con"] = dict(referencia(st), fecha=hoy)
         except Exception as e:
             print(f"No se pudo calcular la referencia: {e}")
+        cc = st.get("comparar_con", {})
         ia.append_csv(EQUITY, dict(fecha=hoy, capital=round(eq, 2), liquidez=round(st["cash"], 2),
-                                   posiciones=len(st["pos"]),
-                                   comprar_las_100=st.get("comparar_con", {}).get("comprar_las_100")))
+                                   posiciones=len(st["pos"]), fondo_mundial=cc.get("fondo_mundial"),
+                                   comprar_las_100=cc.get("comprar_las_100")))
         st["last_bar"] = hoy
-    ref = st.get("comparar_con", {}).get("comprar_las_100")
+    ref = st.get("comparar_con", {}).get("fondo_mundial")
     st["positions"] = posiciones(st, M)
     st["prices"] = {EMPRESAS[s]: M[s]["px"] * M[s]["fx"] for s in st["pos"] if s in M}
     st["actualizado"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
     with open(STATE, "w") as f:
         json.dump(st, f, indent=2, default=str)
-    print(f"Capital simulado (agente IA 30 acciones): {eq:.2f} €  | comprar las ~100 y no tocar: {ref} €")
+    print(f"Capital simulado (agente IA 30 acciones): {eq:.2f} €  | fondo MSCI World con el mismo dinero: {ref} €")
     for s, p in st["pos"].items():
         if s not in TICKERS:
             print(f"  ({EMPRESAS[s]} ya no está en la lista de la IA: se queda con sus stops, sin recompras)")
