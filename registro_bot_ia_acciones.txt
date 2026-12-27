@@ -1,10 +1,3 @@
-Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
-Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · GOOGL: HTTP Error 404: Not Found
-Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
-Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
-Decisión diaria: Apple (cierre del 2026-12-24), Microsoft (cierre del 2026-12-24), Nvidia (cierre del 2026-12-24), Amazon (cierre del 2026-12-24), Google (cierre del 2026-12-24)
-  Apple     nota de la IA: Hold
-           **Rating**: Hold **Executive Summary**: Mantener la asignación actual de AAPL sin realizar nuevas compras ni ventas en este momento. Dado que la acción oscila precariamente sobre su media móvil de 50 días (345.58 USD) con una línea MACD en terreno ne
   Microsoft nota de la IA: Hold
            **Rating**: Hold **Executive Summary**: Mantener la posición actual en MSFT sin realizar nuevas compras ni recortes. Instruir al trader para supervisar el soporte crítico de la media de 200 días en $449.08 y el stop-loss en $445.00, esperando una rup
   Nvidia    nota de la IA: Overweight
@@ -592,6 +585,13 @@ Capital simulado (agente IA acciones): 105.64 €
   Google   valor 21.68 €  (+10.1 %)
   Nvidia   valor 20.52 €  (+0.2 %)
 --- 27/12/2026 16:08
+Capital simulado (agente IA acciones): 105.64 €
+  Apple    valor 20.54 €  (+2.7 %)
+  Microsoft valor 21.35 €  (+6.7 %)
+  Amazon   valor 21.55 €  (+8.7 %)
+  Google   valor 21.68 €  (+10.1 %)
+  Nvidia   valor 20.52 €  (+0.2 %)
+--- 27/12/2026 17:08
 Capital simulado (agente IA acciones): 105.64 €
   Apple    valor 20.54 €  (+2.7 %)
   Microsoft valor 21.35 €  (+6.7 %)

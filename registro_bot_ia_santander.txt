@@ -1,6 +1,3 @@
-Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
-Análisis (tarde): Santander con datos hasta el 2026-12-23
-  nota de la IA: Overweight
            **Rating**: Overweight **Executive Summary**: Se recomienda iniciar una acumulación escalonada en SAN.MC asignando el 75% de una posición estándar inicial en la zona de soporte actual entre 10.43 y 10.63. Se debe establecer un stop-loss estricto en 1
   Ya hay una operación abierta cerca de este precio: no abre otra (los tramos de promedio siguen activos).
 Capital simulado (agente IA Santander): 1001.15 €  (precio 10.634 €, hoy +0.9 %, lo normal ±2.2 %)
@@ -596,5 +593,8 @@ Capital simulado (agente IA Santander): 1001.82 €  (precio 10.740 €, hoy +0.
 Capital simulado (agente IA Santander): 1001.82 €  (precio 10.740 €, hoy +0.0 %, lo normal ±2.0 %)
   op. 1: 1/3 tramos, invertido 65.80 €, valor 67.62 €, stop 9.331 €
 --- 27/12/2026 16:08
+Capital simulado (agente IA Santander): 1001.82 €  (precio 10.740 €, hoy +0.0 %, lo normal ±2.0 %)
+  op. 1: 1/3 tramos, invertido 65.80 €, valor 67.62 €, stop 9.331 €
+--- 27/12/2026 17:08
 Capital simulado (agente IA Santander): 1001.82 €  (precio 10.740 €, hoy +0.0 %, lo normal ±2.0 %)
   op. 1: 1/3 tramos, invertido 65.80 €, valor 67.62 €, stop 9.331 €
