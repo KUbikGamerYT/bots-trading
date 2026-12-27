@@ -507,6 +507,7 @@ def ficha(i, r):
     n_pos = len(r["posiciones"])
     return f"""
 <section class="det" id="bot-{esc(b['id'])}" data-i="{i}" hidden aria-label="Detalle de {esc(corto)}">
+  <button type="button" class="volver">‹ Todos los bots</button>
   <div class="det-cab">
     <div><h3><span class="sw s{i + 1}"></span>{esc(corto)} <small>{esc(mercado)}</small></h3>
       <div class="det-val {color}">{eur(r["actual"])} <small>{esc(mon)}</small></div>
@@ -558,20 +559,30 @@ def tarjeta(i, r):
             f'<span class="cf">{esc(mercado)}</span></button>')
 
 
+ICONO_BOT = {"diario": "₿", "4h": "₿", "acciones": "€", "etf": "◎", "oro": "Au", "rebotes": "↺", "ftmo": "F",
+             "ia": "IA", "ia_acc": "IA", "ia_san": "SAN", "ia_30": "30"}
+
+
 def fila_bot(i, r):
+    """Fila de la lista de bots: icono, nombre, posiciones abiertas, mini gráfico, valor y %."""
     b = r["bot"]
     corto, mercado = nombre(r)
     cls, ico, txt, expl = estado(r)
     datos = esc(json.dumps(serie_json(r["puntos"])))
     color = clase_rent(r["rent"])
-    return (f'<button type="button" class="is" data-i="{i}" data-cat="{CAT.get(b["id"], "bolsa")}" '
-            f'data-verde="{1 if r["rent"] > 0.0005 else 0}">'
-            f'<span class="st {color}"></span><span class="id">BOT-{i + 1:02d}</span>'
-            f'<span class="nm"><b>{esc(corto)}</b><small>{esc(mercado)}</small></span>'
-            f'<span class="lb">{len(r["posiciones"])} abiertas</span>'
-            f'<span class="badge {cls}" title="{esc(expl)}">{esc(txt)}</span>'
-            f'<span class="spark" data-pts="{datos}" data-s="{i + 1}"></span>'
-            f'<span class="pc {color}">{pct(r["rent"], True, 2)}</span></button>')
+    mon = b.get("moneda", "USDT")
+    n = len(r["posiciones"])
+    chips = f'<span class="mini-c">{n} abierta{"s" if n != 1 else ""}</span>' if n else '<span class="mini-c off">en liquidez</span>'
+    if not b.get("experimento"):
+        chips += f'<span class="badge {cls}" title="{esc(expl)}">{esc(txt)}</span>'
+    cat = "exp" if b.get("experimento") else CAT.get(b["id"], "bolsa")
+    return (f'<button type="button" class="is" data-i="{i}" data-cat="{cat}" data-verde="{1 if r["rent"] > 0.0005 else 0}" '
+            f'aria-label="Ver {esc(corto)}">'
+            f'<span class="bi" style="background:var(--s{i + 1})" aria-hidden="true">{esc(ICONO_BOT.get(b["id"], corto[:2]))}</span>'
+            f'<span class="nm"><b>{esc(corto)}</b><small>{esc(mercado.replace(" · no cuenta", ""))}</small><span class="chs">{chips}</span></span>'
+            f'<span class="spark" data-pts="{datos}" data-c="{color or "neu"}"></span>'
+            f'<span class="vv"><b>{eur(r["actual"])} {esc(mon)}</b><span class="pl {color or "neu"}">{pct(r["rent"], True, 2)}</span></span>'
+            f'<span class="chev" aria-hidden="true">›</span></button>')
 
 
 def cuando(s):
@@ -867,6 +878,32 @@ h4{font-size:14px;font-weight:600;margin:16px 0 8px}.det-r h4:first-child{margin
 .tag{border-radius:6px;padding:2px 8px;font-weight:700;font-size:12px;white-space:nowrap}.tag.pos{background:var(--ok-bg)}.tag.neg{background:var(--crit-bg)}.tag.neu{background:var(--chip);color:var(--ink2)}
 .rep-nota{font-size:11.5px;color:var(--ink3);margin:0 0 6px}
 @media (max-width:640px){.dtabs button{font-size:12.5px;padding:8px 2px}.pz-g b{font-size:13px}.pz summary{gap:9px;padding:10px}}
+.grid2.solo{grid-template-columns:minmax(0,1fr)}
+#bots .gh{border:0;padding:0 0 4px;gap:6px}
+#bots .gh button{border-radius:999px;padding:5px 12px;background:var(--card);border:1px solid var(--line2);color:var(--ink2);font-weight:500}
+#bots .gh button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grp{display:flex;justify-content:space-between;gap:8px;font-size:12px;font-weight:700;color:var(--ink3);text-transform:uppercase;letter-spacing:.04em;margin:14px 4px 6px}
+.grp em{font-style:normal;text-transform:none;letter-spacing:0;font-weight:500}
+.blist{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr))}
+.blist .is{display:flex;align-items:center;gap:10px;width:100%;padding:10px 12px;border:0;border-bottom:1px solid var(--line2);background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.blist .is:hover{background:var(--card2)}.blist .is.on{background:var(--card3);box-shadow:inset 3px 0 0 var(--accent)}
+.bi{width:40px;height:40px;border-radius:12px;color:#fff;font-weight:800;font-size:13px;display:grid;place-items:center;flex:none}
+.blist .nm{flex:1;min-width:0;display:block}.blist .nm b{display:block;font-size:14.5px;line-height:1.25}
+.blist .nm small{display:block;color:var(--ink3);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chs{display:flex;gap:4px;margin-top:3px;flex-wrap:nowrap;overflow:hidden;align-items:center}.chs>*{flex:none}.chs .badge{font-size:10.5px;padding:1px 6px}
+.mini-c{font-size:10.5px;font-weight:600;background:var(--chip);color:var(--ink2);border-radius:5px;padding:1px 6px}.mini-c.off{color:var(--ink4)}
+.blist .is .spark{display:block;flex:none;width:64px}.blist .is .spark svg{width:64px;height:26px;display:block}
+.blist .vv{text-align:right;flex:none}.blist .vv b{display:block;font-size:14.5px;white-space:nowrap}.blist .vv .pl{margin-top:2px;font-size:12px;padding:1px 8px}
+.chev{color:var(--ink4);font-size:20px;flex:none}
+.ln.neu{stroke:var(--ink4)}
+.volver{display:none}
+.blist .is[hidden],.grp[hidden],.blist[hidden]{display:none}
+@media (max-width:900px){
+  body.abierto{overflow:hidden}
+  body.abierto .det:not([hidden]){position:fixed;inset:0;z-index:60;margin:0;border:0;border-radius:0;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:10px 14px 30px;background:var(--bg)}
+  body.abierto .volver{display:inline-flex;align-items:center;border:0;background:none;color:var(--accent);font:600 15px inherit;padding:6px 0 10px;cursor:pointer}
+  .blist .is .spark,.blist .is .spark svg{width:44px}
+}
 .pz-ayuda{font-size:11.5px;color:var(--ink4);text-align:center;margin:8px 0 0}
 .vs{border:1px solid var(--line2);border-radius:14px;padding:11px 13px;margin-top:12px;background:var(--card2)}
 .vs-t{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--ink3);font-weight:600;margin-bottom:6px}
@@ -1077,7 +1114,7 @@ var series=[{name:'Cartera combinada',cls:'tot',pts:D.total.map(function(p){retu
   .concat(D.bots.map(function(b,i){return {name:b.n,cls:'s'+(i+1),pts:conv(b.p)};}));
 var leyBtns=$$('.leyenda button');
 (V.off||[]).forEach(function(o,i){if(o&&series[i]){series[i].off=true;if(leyBtns[i])leyBtns[i].setAttribute('aria-pressed','false');}});
-function draw(){multi(main,series,{h:250,dias:V.per,areaTot:true});}
+function draw(){multi(main,series,{h:window.innerWidth<640?190:250,dias:V.per,areaTot:true});}
 leyBtns.forEach(function(btn,i){btn.addEventListener('click',function(){
   series[i].off=!series[i].off;btn.setAttribute('aria-pressed',series[i].off?'false':'true');V.off=series.map(function(s){return !!s.off;});draw();guardar();});});
 function marcaPer(grupo,d){$$('button',grupo).forEach(function(b){b.setAttribute('aria-pressed',+b.dataset.d===+d?'true':'false');});}
@@ -1088,7 +1125,7 @@ function spark(box){var pts=conv(JSON.parse(box.dataset.pts));if(pts.length<2)pt
   var lo=Math.min.apply(null,pts.map(function(p){return p.v;})),hi=Math.max.apply(null,pts.map(function(p){return p.v;}));if(hi-lo<.2){hi+=.1;lo-=.1;}
   var t0=pts[0].t,t1=pts[pts.length-1].t||t0+1;var svg=el('svg',{viewBox:'0 0 '+W+' '+H,preserveAspectRatio:'none'},box);
   var d=pts.map(function(p,i){return (i?'L':'M')+(2+(W-4)*(p.t-t0)/Math.max(1,t1-t0)).toFixed(1)+','+(3+(H-6)*(1-(p.v-lo)/(hi-lo))).toFixed(1);}).join('');
-  var c=box.dataset.blanco?'blanco':'s'+box.dataset.s;
+  var c=box.dataset.blanco?'blanco':box.dataset.c?box.dataset.c:'s'+box.dataset.s;
   if(box.dataset.blanco)el('path',{d:d+'L'+(W-2)+','+H+'L2,'+H+'Z','class':'ar blanco'},svg);
   el('path',{d:d,'class':'ln '+c,'vector-effect':'non-scaling-stroke'},svg);}
 $$('.spark').forEach(spark);
@@ -1105,7 +1142,12 @@ function elige(i,scroll){if(!(i>=0&&i<N))i=0;V.sel=i;
   $$('[data-i]').forEach(function(x){if(!x.classList.contains('det'))x.classList.toggle('on',+x.dataset.i===i);});
   var c=$('.card[data-i="'+i+'"]');if(c&&c.scrollIntoView&&scroll!==false){var p=c.parentNode;p.scrollTo({left:c.offsetLeft-p.offsetLeft-40,behavior:'smooth'});}
   dibujaDet();if(scroll==='det')dets[i].scrollIntoView({behavior:'smooth',block:'start'});guardar();}
-$$('.card,.is,.ni[data-i],.cinta button').forEach(function(b){b.addEventListener('click',function(){elige(+b.dataset.i,b.classList.contains('card')?true:'det');});});
+var movil=function(){return window.matchMedia('(max-width:900px)').matches;};
+function abreDet(i){if(movil()){V.ab=1;V.yl=window.scrollY;document.body.classList.add('abierto');elige(i,false);dets[V.sel].scrollTop=0;}else elige(i,'det');}
+function cierraDet(){V.ab=0;document.body.classList.remove('abierto');if(V.yl!=null)window.scrollTo(0,V.yl);guardar();}
+$$('.card,.is,.ni[data-i],.cinta button').forEach(function(b){b.addEventListener('click',function(){abreDet(+b.dataset.i);});});
+$$('.volver').forEach(function(b){b.addEventListener('click',cierraDet);});
+window.addEventListener('keydown',function(e){if(e.key==='Escape'&&document.body.classList.contains('abierto'))cierraDet();});
 dets.forEach(function(d){$('.prev',d).addEventListener('click',function(){elige((V.sel-1+N)%N);});
   $('.next',d).addEventListener('click',function(){elige((V.sel+1)%N);});
   $$('.per button',d).forEach(function(b){b.addEventListener('click',function(){V.dper=+b.dataset.d;dibujaDet();guardar();});});
@@ -1120,7 +1162,8 @@ $$('details.pz').forEach(function(z){var k=z.closest('.det').id+'/'+z.dataset.s;
   z.addEventListener('toggle',function(){var i=V.pz.indexOf(k);if(z.open&&i<0)V.pz.push(k);if(!z.open&&i>=0)V.pz.splice(i,1);guardar();});});
 /* ---- filtros de la lista de bots ---- */
 function pintaLista(){$$('.gh button[data-lf]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.lf===V.lf?'true':'false');});
-  $$('.is').forEach(function(r){var ok=V.lf==='todos'||(V.lf==='verde'?r.dataset.verde==='1':r.dataset.cat===V.lf);r.hidden=!ok;});}
+  $$('.is').forEach(function(r){var ok=V.lf==='todos'||(V.lf==='verde'?r.dataset.verde==='1':r.dataset.cat===V.lf);r.hidden=!ok;});
+  $$('.blist').forEach(function(l){var v=$$('.is',l).some(function(r){return !r.hidden;});l.hidden=!v;var gh=$('.grp[data-g="'+l.dataset.g+'"]');if(gh)gh.hidden=!v;});}
 $$('.gh button[data-lf]').forEach(function(b){b.addEventListener('click',function(){V.lf=b.dataset.lf;pintaLista();guardar();});});
 pintaLista();
 /* ---- pestañas de operaciones ---- */
@@ -1198,7 +1241,7 @@ document.addEventListener('keydown',function(e){
   else if(e.key==='t'||e.key==='T'){ciclaT();}
 });
 /* ---- arranque, recordar la vista y recarga automática cada 2 minutos ---- */
-draw();elige(V.sel,false);
+draw();elige(V.sel,false);if(V.ab&&movil())document.body.classList.add('abierto');
 if(V.log){var lg0=$('.det:not([hidden]) details.log');if(lg0)lg0.open=true;}
 if(V.y)requestAnimationFrame(function(){window.scrollTo(0,V.y);});
 window.addEventListener('scroll',function(){clearTimeout(window._sg);window._sg=setTimeout(guardar,200);});
@@ -1299,17 +1342,17 @@ def main():
     <div class="chart" id="graf-main" role="img" aria-label="Rentabilidad acumulada de la cartera y de cada bot"></div>
   </div>
 </section>
-<section class="sec" aria-label="Tus bots"><h2>Tus bots <small>{en_verde} de {len(todos)} en verde · pulsa una tarjeta o usa ← → para ver su detalle</small></h2>
-  <div class="cards">{''.join(tarjeta(i, r) for i, r in enumerate(todos))}</div></section>
+<section class="sec" id="bots" aria-label="Tus bots"><h2>Tus bots <small>{en_verde} de {len(todos)} en verde · toca uno para ver qué tiene</small></h2>
+  <div class="gh" role="group" aria-label="Filtrar bots"><button type="button" data-lf="todos">Todos {len(todos)}</button>
+    <button type="button" data-lf="verde">En verde {en_verde}</button><button type="button" data-lf="cripto">Cripto</button>
+    <button type="button" data-lf="bolsa">Bolsa y oro</button><button type="button" data-lf="exp">Experimentos</button></div>
+  <div class="grp" data-g="cuenta">Cuentan en tu cartera <em>{len(rs)} bots · {eur(total)} €</em></div>
+  <div class="blist" data-g="cuenta">{''.join(fila_bot(i, r) for i, r in enumerate(todos) if not r["bot"].get("experimento"))}</div>
+  <div class="grp" data-g="exp">Experimentos <em>no cuentan en la cartera</em></div>
+  <div class="blist" data-g="exp">{''.join(fila_bot(i, r) for i, r in enumerate(todos) if r["bot"].get("experimento"))}</div>
+</section>
 {''.join(ficha(i, r) for i, r in enumerate(todos))}
-<div class="grid2">
-  <section class="box" id="bots" aria-label="Lista de bots">
-    <div class="gh" role="group" aria-label="Filtrar bots"><button type="button" data-lf="todos">Todos</button><button type="button" data-lf="cripto">Cripto</button>
-      <button type="button" data-lf="bolsa">Bolsa y oro</button><button type="button" data-lf="exp">Experimentos</button>
-      <button type="button" data-lf="verde">Solo en verde</button></div>
-    {''.join(fila_bot(i, r) for i, r in enumerate(todos))}
-    <div class="pista"><span>Pulsa un bot para ver su detalle</span><span>← → cambiar de bot</span><span>Ctrl K buscar</span></div>
-  </section>
+<div class="grid2 solo">
   {historial(todos, ahora)}
 </div>
 <section class="sec" id="rve"><h2>Real vs esperado <small>comparación con el backtest de cada bot</small></h2>
