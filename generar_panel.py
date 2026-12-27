@@ -318,49 +318,163 @@ def clase_rent(x):
     return "pos" if x > 0.0005 else ("neg" if x < -0.0005 else "")
 
 
-def tabla_posiciones(r):
+NOMBRE_ACTIVO = {"AAPL": "Apple", "MSFT": "Microsoft", "NVDA": "Nvidia", "AMZN": "Amazon", "GOOGL": "Google",
+                 "SPY": "S&P 500", "QQQ": "Nasdaq 100", "GLD": "Oro", "ORO": "Oro", "BTC-USD": "Bitcoin",
+                 "ETH-USD": "Ethereum", "SAN.MC": "Santander", "TLT": "Bonos EE.UU. 20+",
+                 "EWG": "DAX (Alemania)", "USO": "Petróleo", "FXE": "Euro/dólar"}
+LOGO_COL = ["#494fdf", "#e5602a", "#0f9a72", "#c98a00", "#d23f80", "#1f8f3d", "#5b6577", "#a8602a", "#0e8a9a",
+            "#7b2cbf", "#0a7cd6", "#c4161c"]
+NOTA_IA = {"buy": ("Comprar", "pos"), "overweight": ("Comprar algo más", "pos"), "hold": ("Mantener", "neu"),
+           "underweight": ("Reducir", "neg"), "sell": ("Vender", "neg")}
+MESES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
+
+
+def fecha_corta(s):
+    d = fecha_iso(s)
+    if not d:
+        return str(s or "")[:10]
+    return f"{d.day} {MESES[d.month - 1]}"
+
+
+def nota_ia(texto):
+    """De la nota larga de un análisis saca (etiqueta, clase, fecha, frase corta) para la fila de la empresa."""
+    t = str(texto or "")
+    m = re.search(r"Nota de la IA:\s*([A-Za-z]+)", t)
+    etq = NOTA_IA.get(m.group(1).lower()) if m else None
+    f = re.search(r"del (\d{4}-\d{2}-\d{2})", t)
+    limpio = re.sub(r"^#+\s*", "", t.replace("**", ""), flags=re.M)
+    e = re.search(r"Executive Summary\s*:\s*(.+)", limpio)
+    frase = (e.group(1) if e else (limpio.split("\n\n", 1)[1] if m and "\n\n" in limpio else limpio)).strip()
+    corte = re.search(r"^(.{40,240}?[.!?])(\s|$)", frase, flags=re.S)
+    frase = corte.group(1) if corte else (frase[:220].rsplit(" ", 1)[0] + "…" if len(frase) > 230 else frase)
+    return etq, (fecha_corta(f.group(1)) if f else ""), frase.replace("\n", " ")
+
+
+def analisis_de(r, simbolo):
+    nombre = NOMBRE_ACTIVO.get(simbolo, simbolo)
+    for activo, _est, texto in ((r["st"].get("analisis") or {}).get("filas") or []):
+        a = str(activo)
+        if a in (simbolo, nombre) or a.startswith(simbolo + " "):
+            return texto
+    return None
+
+
+def logo_activo(s, n=None):
+    letras = re.sub(r"[^A-Za-z0-9]", "", s.split(".")[0].split("-")[0])[:4].upper() or "?"
+    col = LOGO_COL[(sum(map(ord, s)) if n is None else n) % len(LOGO_COL)]
+    return f'<span class="lg" style="background:{col}" aria-hidden="true">{esc(letras)}</span>', col
+
+
+def rango(ent, px, stop, mon, corto=False):
+    """Barra visual: precio de compra -> precio de ahora, con el stop si lo hay."""
+    vals = [ent, px] + ([stop] if stop else [])
+    lo, hi = min(vals), max(vals)
+    if hi - lo < 1e-9:
+        lo, hi = lo * 0.99, hi * 1.01
+    ancho = hi - lo
+    lo, hi = lo - ancho * 0.12, hi + ancho * 0.12
+    X = lambda x: (x - lo) / (hi - lo) * 100
+    gana = (px >= ent) != corto
+    c = "pos" if gana else "neg"
+    a, b = sorted([X(ent), X(px)])
+    h = f'<div class="rng" role="img" aria-label="Compró a {num(ent)}, ahora {num(px)}"><span class="rf {c}" style="left:{a:.1f}%;width:{b - a:.1f}%"></span>'
+    if stop:
+        h += (f'<span class="rd stop" style="left:{X(stop):.1f}%"></span>'
+              f'<span class="rm abajo" style="left:{X(stop):.1f}%">Stop {num(stop)}</span>')
+    h += (f'<span class="rd ent" style="left:{X(ent):.1f}%"></span><span class="rm" style="left:{X(ent):.1f}%">Compró a {num(ent)}</span>'
+          f'<span class="rd {c}" style="left:{X(px):.1f}%"></span>'
+          f'<span class="rm abajo {c}" style="left:{X(px):.1f}%"><b>Ahora {num(px)}</b></span></div>')
+    return h
+
+
+def lista_posiciones(r):
+    """Lo que tiene el bot, como en una app de bolsa: una fila por posición; al tocarla se abre el detalle."""
     b = r["bot"]
-    act = b.get("activo", "Moneda")
+    mon = b.get("moneda", "USDT")
     if not r["posiciones"]:
-        return '<div class="vacio">Sin posiciones abiertas: en liquidez, esperando señal.</div>'
-    filas = ""
+        return '<div class="vacio">Ahora no tiene nada: todo en liquidez, esperando una señal para comprar.</div>'
+    filas = []
     for s, p in r["posiciones"].items():
         ent, stop, uds = fnum(p.get("entry")), fnum(p.get("stop")), fnum(p.get("units"))
         px = fnum(r["precios"].get(s), ent)
-        res = (px / ent - 1) * (1 if uds >= 0 else -1) if ent else 0
-        filas += (f"<tr><td><b>{esc(s)}</b>{' <small>corto</small>' if uds < 0 else ''}</td>"
-                  f"<td>{esc(str(p.get('time', ''))[:16])}</td><td class='num'>{num(ent)}</td><td class='num'>{num(px)}</td>"
-                  f"<td class='num'>{num(stop) if stop else '—'}</td><td class='num'>{eur(abs(uds * px))}</td>"
-                  f"<td class='num {'pos' if res >= 0 else 'neg'}'>{pct(res)}</td></tr>")
-    return (f"<div class='tabla'><table><thead><tr><th>{esc(act)}</th><th>Desde</th><th class='num'>Entrada</th>"
-            f"<th class='num'>Precio</th><th class='num'>Stop</th><th class='num'>Valor</th><th class='num'>Resultado</th>"
-            f"</tr></thead><tbody>{filas}</tbody></table></div>")
+        corto = uds < 0
+        res = (px / ent - 1) * (-1 if corto else 1) if ent else 0
+        valor = abs(uds * px)
+        filas.append(dict(s=s, ent=ent, stop=stop, uds=uds, px=px, corto=corto, res=res, valor=valor,
+                          gan=abs(uds) * (px - ent) * (-1 if corto else 1), coste=abs(uds * ent), p=p))
+    filas.sort(key=lambda f: -f["valor"])
+    invertido = sum(f["valor"] for f in filas)
+    liq = max(fnum(r["st"].get("cash")), 0.0)
+    apalancado = invertido + liq > r["actual"] * 1.02   # cuentas con cortos o apalancamiento (p. ej. FTMO)
+    total = max(invertido if apalancado else r["actual"], 1e-9)
+    if apalancado:
+        liq = 0.0
+    barra, leyenda, out = "", "", ""
+    for n, f in enumerate(filas):
+        s = f["s"]
+        nom = NOMBRE_ACTIVO.get(s, s)
+        lg, col = logo_activo(s, n)
+        peso = f["valor"] / total
+        barra += f'<i style="flex:{f["valor"]:.4f};background:{col}" title="{esc(nom)} {pct(peso, False, 0)}"></i>'
+        leyenda += f'<span><i style="background:{col}"></i>{esc(nom)} {pct(peso, False, 0)}</span>'
+        if f["stop"]:
+            asegurado = (f["stop"] >= f["ent"]) != f["corto"]
+            sub = "stop asegurado ✓" if asegurado else f"stop {num(f['stop'])}"
+        else:
+            sub = f"{num(abs(f['uds']))} uds."
+        sub += f" · desde {fecha_corta(f['p'].get('time'))}"
+        cls = "pos" if f["res"] >= 0 else "neg"
+        texto = analisis_de(r, s)
+        ia = ""
+        if texto or f["p"].get("motivo"):
+            etq, cuando, frase = nota_ia(texto) if texto else (None, "", "")
+            tag = f'<span class="tag {etq[1]}">{esc(etq[0])}</span>' if etq else ""
+            tit = (f"Opinión de la IA{' (' + cuando + ')' if cuando else ''}" if etq else "Por qué la tiene")
+            frase = frase or str(f["p"].get("motivo", ""))
+            ia = f'<div class="pz-ia"><div class="pz-iat">{tit}{tag}</div>{esc(frase)}</div>'
+        out += f"""<details class="pz" data-s="{esc(s)}"><summary>{lg}<span class="pz-n"><b>{esc(nom)}{' <small class="inl">corto</small>' if f["corto"] else ''}</b><small>{esc(sub)}</small></span>
+<span class="pz-v"><b>{eur(f["valor"])} {esc(mon)}</b><span class="pl {cls}">{pct(f["res"])}</span></span></summary>
+<div class="pz-d">{rango(f["ent"], f["px"], f["stop"], mon, f["corto"])}
+<div class="pz-g"><div><span>Invertido</span><b>{eur(f["coste"])} {esc(mon)}</b></div><div><span>{'Ganado' if f["gan"] >= 0 else 'Perdido'}</span><b class="{cls}">{'+' if f["gan"] >= 0 else '−'}{eur(abs(f["gan"]))} {esc(mon)}</b></div><div><span>Peso</span><b>{pct(peso, False, 0)}</b></div></div>{ia}</div></details>"""
+    if liq > 0.005:
+        barra += f'<i style="flex:{liq:.4f};background:var(--line3)" title="Liquidez {pct(liq / total, False, 0)}"></i>'
+        leyenda += f'<span><i style="background:var(--line3)"></i>Liquidez {pct(liq / total, False, 0)} · {eur(liq)} {esc(mon)}</span>'
+    nota = '<p class="rep-nota">Reparto de lo que tiene abierto (cuenta con apalancamiento y cortos).</p>' if apalancado else ""
+    return (f'{nota}<div class="rep" aria-hidden="true">{barra}</div><div class="rep-ley">{leyenda}</div>'
+            f'<div class="pzs">{out}</div><p class="pz-ayuda">Toca una fila para ver a cuánto compró, el precio de ahora y el stop.</p>')
 
 
 def bloque_fondo(r):
-    """Bot frente al fondo indexado (si el bot lo apunta en su capital_*.csv): rentabilidad y peor caída."""
+    """Bot frente al fondo indexado (si el bot lo apunta en su capital_*.csv): barras de rentabilidad."""
     filas = read_csv(r["bot"]["capital"])
     if not filas or not filas[-1].get("fondo_mundial"):
         return ""
     ini = r["bot"].get("inicial", INICIAL)
 
-    def serie(k):
-        return [fnum(f.get(k)) for f in filas if f.get(k) not in (None, "")]
+    def ultimo(k):
+        v = [fnum(f.get(k)) for f in filas if f.get(k) not in (None, "")]
+        return v[-1] if v else None
+    datos = [(n, ultimo(k)) for n, k in (("Este bot", "capital"), ("Fondo MSCI World", "fondo_mundial"),
+                                         ("Las 100 empresas", "comprar_las_100"))]
+    datos = [(n, (r["actual"] if n == "Este bot" else v) / ini - 1) for n, v in datos if v is not None]
+    tope = max([abs(x) for _, x in datos] + [0.001])
+    bot, fondo = datos[0][1], dict(datos).get("Fondo MSCI World", 0.0)
+    if abs(bot - fondo) < 0.0005:
+        veredicto = '<span class="neu">Empatados</span>'
+    else:
+        veredicto = '<span class="pos">Va ganando ✓</span>' if bot > fondo else '<span class="neg">Va por detrás</span>'
+    barras = ""
+    for i, (n, x) in enumerate(datos):
+        barras += (f'<div class="vr"><span>{n}</span><span class="vb"><i class="{"yo" if i == 0 else ""}" '
+                   f'style="width:{max(abs(x) / tope * 100, 2):.0f}%"></i></span><b class="{clase_rent(x)}">{pct(x)}</b></div>')
+    return f'<div class="vs"><div class="vs-t">Meta: ganar al fondo MSCI World{veredicto}</div>{barras}</div>'
 
-    def caida(v):
-        pico, peor = 0.0, 0.0
-        for x in v:
-            pico = max(pico, x)
-            peor = min(peor, x / pico - 1) if pico else peor
-        return peor
-    out = ""
-    for nom, k in (("Este bot", "capital"), ("Fondo MSCI World", "fondo_mundial"), ("Las 100 empresas", "comprar_las_100")):
-        v = serie(k)
-        if v:
-            out += (f"<tr><td><b>{nom}</b></td><td class='num'>{eur(v[-1])}</td>"
-                    f"<td class='num {clase_rent(v[-1] / ini - 1)}'>{pct(v[-1] / ini - 1)}</td><td class='num'>{pct(caida(v))}</td></tr>")
-    return ("<div class='tabla'><table><thead><tr><th>Meta: ganar al fondo</th><th class='num'>Valor</th>"
-            "<th class='num'>Rentabilidad</th><th class='num'>Peor caída</th></tr></thead><tbody>" + out + "</tbody></table></div>")
+
+def hoy_cambio(r):
+    """Cuánto ha ganado o perdido hoy (desde el último dato de ayer, hora de Madrid)."""
+    hoy0 = datetime.now(MADRID).replace(hour=0, minute=0, second=0, microsecond=0)
+    antes = [v for d, v in r["puntos"] if d < hoy0]
+    return r["actual"] - antes[-1] if antes and len(r["puntos"]) > 1 else None
 
 
 def ficha(i, r):
@@ -369,6 +483,7 @@ def ficha(i, r):
     corto, mercado = nombre(r)
     mon = b.get("moneda", "USDT")
     cls, ico, txt, expl = estado(r)
+    ini = b.get("inicial", INICIAL)
     if r["ops"]:
         filas = ""
         for o in reversed(r["ops"][-12:]):
@@ -383,36 +498,52 @@ def ficha(i, r):
     reg = esc("\n".join(r["registro"])) or "Sin registro todavía."
     color = clase_rent(r["rent"])
     datos = esc(json.dumps(serie_json(r["puntos"])))
+    dif = r["actual"] - ini
+    hoy = hoy_cambio(r)
+    pills = (f'<span class="pl {color or "neu"}">{pct(r["rent"], True, 2)}</span>'
+             f'<span class="pl neu">{"+" if dif >= 0 else "−"}{eur(abs(dif))} {esc(mon)} desde el inicio</span>')
+    if hoy is not None:
+        pills += f'<span class="pl neu">hoy {"+" if hoy >= 0 else "−"}{eur(abs(hoy))} {esc(mon)}</span>'
+    n_pos = len(r["posiciones"])
     return f"""
 <section class="det" id="bot-{esc(b['id'])}" data-i="{i}" hidden aria-label="Detalle de {esc(corto)}">
   <div class="det-cab">
-    <div><h3><span class="sw s{i + 1}"></span>{esc(corto)} <small>BOT-{i + 1:02d} · {esc(mercado)}</small></h3>
-      <div class="det-val {color}">{eur(r["actual"])} <small>{esc(mon)}</small> <em>{pct(r["rent"], True, 2)}</em></div></div>
+    <div><h3><span class="sw s{i + 1}"></span>{esc(corto)} <small>{esc(mercado)}</small></h3>
+      <div class="det-val {color}">{eur(r["actual"])} <small>{esc(mon)}</small></div>
+      <div class="pls">{pills}</div></div>
     <div class="det-nav"><span class="badge {cls}" title="{esc(expl)}"><span aria-hidden="true">{ico}</span> {esc(txt)}</span>
       <button type="button" class="ib prev" aria-label="Bot anterior" title="Bot anterior (←)">‹</button>
       <button type="button" class="ib next" aria-label="Bot siguiente" title="Bot siguiente (→)">›</button></div>
   </div>
-  <p class="desc">{esc(b["esperado"])}</p>{bloque_fondo(r)}
   <div class="det-grid">
     <div class="det-l">
+      <div class="graf" data-pts="{datos}" data-s="{i + 1}" data-m="{esc(mon)}" role="img" aria-label="Evolución del capital de {esc(corto)}"></div>
       <div class="per mini-per" role="group" aria-label="Periodo del gráfico">
         <button type="button" data-d="7">7d</button><button type="button" data-d="30">1M</button><button type="button" data-d="0" aria-pressed="true">Todo</button></div>
-      <div class="graf" data-pts="{datos}" data-s="{i + 1}" data-m="{esc(mon)}" role="img" aria-label="Evolución del capital de {esc(corto)}"></div>
-      <div class="kpis">
-        <div class="kpi"><span>Peor caída</span><b>{pct(r["dd"]) if r["dd"] < -0.0005 else "0,0 %"}</b><em>límite {pct(b["dd"], True, 0)}</em></div>
-        <div class="kpi"><span>Esperado</span><b>{pct(r["esperado"])}</b><em>{pct(b["ret_anual"], False, 0)}/año</em></div>
-        <div class="kpi"><span>Operaciones</span><b>{r["n_ops"]}</b><em>aciertos {pct(r["aciertos"], False, 0) if r["aciertos"] is not None else "—"}</em></div>
-        <div class="kpi"><span>Liquidez</span><b>{eur(fnum(r["st"].get("cash"), b.get("inicial", INICIAL)))}</b><em>{len(r["posiciones"])} posiciones</em></div>
-      </div>
+      {bloque_fondo(r)}
     </div>
     <div class="det-r">
-      <h4>Qué tiene ahora</h4>{tabla_posiciones(r)}
-      <h4>Por qué opera o no</h4>{bloque_analisis(r["st"])}
+      <div class="dtabs" role="tablist" aria-label="Secciones del bot">
+        <button type="button" role="tab" data-dt="tiene">Cartera{f' <small>{n_pos}</small>' if n_pos else ''}</button>
+        <button type="button" role="tab" data-dt="mov">Historial</button>
+        <button type="button" role="tab" data-dt="porque">Por qué</button>
+        <button type="button" role="tab" data-dt="info">Info</button></div>
+      <div class="dtp" data-dt="tiene">{lista_posiciones(r)}</div>
+      <div class="dtp" data-dt="mov" hidden>{ops}</div>
+      <div class="dtp" data-dt="porque" hidden>{bloque_analisis(r["st"])}</div>
+      <div class="dtp" data-dt="info" hidden>
+        <p class="desc">{esc(b["esperado"])}</p>
+        <div class="kpis">
+          <div class="kpi"><span>Peor caída</span><b>{pct(r["dd"]) if r["dd"] < -0.0005 else "0,0 %"}</b><em>límite {pct(b["dd"], True, 0)}</em></div>
+          <div class="kpi"><span>Esperado</span><b>{pct(r["esperado"])}</b><em>{pct(b["ret_anual"], False, 0)}/año</em></div>
+          <div class="kpi"><span>Operaciones</span><b>{r["n_ops"]}</b><em>aciertos {pct(r["aciertos"], False, 0) if r["aciertos"] is not None else "—"}</em></div>
+          <div class="kpi"><span>Liquidez</span><b>{eur(fnum(r["st"].get("cash"), ini))}</b><em>{n_pos} posiciones</em></div>
+        </div>
+        <details class="log"><summary>Registro del bot · funcionando desde {esc(r["inicio"].astimezone(MADRID).strftime("%d/%m/%Y"))}
+          · última vela {esc(r["ultima"])}</summary><pre>{reg}</pre></details>
+      </div>
     </div>
   </div>
-  <h4>Últimas operaciones</h4>{ops}
-  <details class="log"><summary>Registro del bot · funcionando desde {esc(r["inicio"].astimezone(MADRID).strftime("%d/%m/%Y"))}
-    · última vela {esc(r["ultima"])}</summary><pre>{reg}</pre></details>
 </section>"""
 
 
@@ -579,20 +710,20 @@ CSS = """
 :root{color-scheme:dark;
 --bg:#000;--side:#08090a;--card:#0f1011;--card2:#141516;--card3:#1b1c1f;--ink:#f7f8f8;--ink2:#d0d6e0;--ink3:#8a8f98;--ink4:#62666d;
 --line:#1d1f23;--line2:#23252a;--line3:#34343a;--chip:#16181a;
---s1:#6f74f5;--s2:#ff7a45;--s3:#19b98a;--s4:#f0b400;--s5:#ec5f9c;--s6:#2fb551;--s7:#8f9bb3;--s8:#d9894a;--s9:#2bb3c4;--tot:#8f94ff;
+--s1:#6f74f5;--s2:#ff7a45;--s3:#19b98a;--s4:#f0b400;--s5:#ec5f9c;--s6:#2fb551;--s7:#8f9bb3;--s8:#d9894a;--s9:#2bb3c4;--s10:#b07cff;--s11:#ff5d73;--tot:#8f94ff;
 --pos:#0ecb81;--neg:#f6465d;--ok-bg:rgba(14,203,129,.14);--ok:#4fe0a6;--warn-bg:rgba(240,180,0,.14);--warn:#f2c661;
 --crit-bg:rgba(246,70,93,.15);--crit:#ff8a98;--neu-bg:rgba(138,143,152,.14);--neu:#c3c8d0;--accent:#7f84ff;--accent-bg:rgba(127,132,255,.16);
 --white:#fff;--on-white:#000;--shadow:0 14px 30px rgba(0,0,0,.5);--card-ink:#fff}
 @media (prefers-color-scheme:light){:root:not([data-theme="dark"]){color-scheme:light;
 --bg:#f4f4f6;--side:#fbfbfc;--card:#fff;--card2:#f6f7f8;--card3:#eef0f2;--ink:#0d0e10;--ink2:#3a3d44;--ink3:#61656e;--ink4:#8a8f98;
 --line:#e4e5e9;--line2:#e9eaee;--line3:#d3d5db;--chip:#ececf0;
---s1:#494fdf;--s2:#e5602a;--s3:#0f9a72;--s4:#c98a00;--s5:#d23f80;--s6:#1f8f3d;--s7:#5b6577;--s8:#a8602a;--s9:#0e8a9a;--tot:#494fdf;
+--s1:#494fdf;--s2:#e5602a;--s3:#0f9a72;--s4:#c98a00;--s5:#d23f80;--s6:#1f8f3d;--s7:#5b6577;--s8:#a8602a;--s9:#0e8a9a;--s10:#7b2cbf;--s11:#c4162a;--tot:#494fdf;
 --pos:#078a55;--neg:#d6283f;--ok-bg:#e1f5ec;--ok:#05663f;--warn-bg:#fff2d2;--warn:#7a5200;--crit-bg:#fde3e6;--crit:#a3182b;
 --neu-bg:#ececf0;--neu:#3a3d44;--accent:#494fdf;--accent-bg:rgba(73,79,223,.12);--white:#0d0e10;--on-white:#fff;--shadow:0 10px 24px rgba(20,22,40,.14)}}
 :root[data-theme="light"]{color-scheme:light;
 --bg:#f4f4f6;--side:#fbfbfc;--card:#fff;--card2:#f6f7f8;--card3:#eef0f2;--ink:#0d0e10;--ink2:#3a3d44;--ink3:#61656e;--ink4:#8a8f98;
 --line:#e4e5e9;--line2:#e9eaee;--line3:#d3d5db;--chip:#ececf0;
---s1:#494fdf;--s2:#e5602a;--s3:#0f9a72;--s4:#c98a00;--s5:#d23f80;--s6:#1f8f3d;--s7:#5b6577;--s8:#a8602a;--s9:#0e8a9a;--tot:#494fdf;
+--s1:#494fdf;--s2:#e5602a;--s3:#0f9a72;--s4:#c98a00;--s5:#d23f80;--s6:#1f8f3d;--s7:#5b6577;--s8:#a8602a;--s9:#0e8a9a;--s10:#7b2cbf;--s11:#c4162a;--tot:#494fdf;
 --pos:#078a55;--neg:#d6283f;--ok-bg:#e1f5ec;--ok:#05663f;--warn-bg:#fff2d2;--warn:#7a5200;--crit-bg:#fde3e6;--crit:#a3182b;
 --neu-bg:#ececf0;--neu:#3a3d44;--accent:#494fdf;--accent-bg:rgba(73,79,223,.12);--white:#0d0e10;--on-white:#fff;--shadow:0 10px 24px rgba(20,22,40,.14)}
 *{box-sizing:border-box}
@@ -656,7 +787,7 @@ main{min-width:0;overflow-x:clip}
 .leyenda button[aria-pressed="false"]{opacity:.35}
 .leyenda button:focus-visible{outline:2px solid var(--accent)}
 .sw{display:inline-block;width:10px;height:10px;border-radius:3px;flex:none;vertical-align:middle;margin-right:8px}
-.sw.s1{background:var(--s1)}.sw.s2{background:var(--s2)}.sw.s3{background:var(--s3)}.sw.s4{background:var(--s4)}.sw.s5{background:var(--s5)}.sw.s6{background:var(--s6)}.sw.s7{background:var(--s7)}.sw.s8{background:var(--s8)}.sw.s9{background:var(--s9)}
+.sw.s1{background:var(--s1)}.sw.s2{background:var(--s2)}.sw.s3{background:var(--s3)}.sw.s4{background:var(--s4)}.sw.s5{background:var(--s5)}.sw.s6{background:var(--s6)}.sw.s7{background:var(--s7)}.sw.s8{background:var(--s8)}.sw.s9{background:var(--s9)}.sw.s10{background:var(--s10)}.sw.s11{background:var(--s11)}
 .sw.tot{background:var(--tot);height:3px;width:14px;border-radius:2px}
 .leyenda .sw{margin:0}
 /* ---- secciones ---- */
@@ -689,7 +820,7 @@ h2 small{font-family:Inter,sans-serif;font-size:12.5px;color:var(--ink3);font-we
 .ib{width:34px;height:34px;border-radius:10px;border:1px solid var(--line3);background:var(--card2);cursor:pointer;font-size:18px;line-height:1}
 .ib:hover{border-color:var(--accent)}
 .desc{color:var(--ink2);font-size:13px;margin:8px 0 12px}
-.det-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:22px}
+.det-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:22px;margin-top:8px}
 .det-l .per{justify-content:flex-end;margin-bottom:4px}
 .det-l .per button{padding:3px 11px;border-radius:7px}
 h4{font-size:14px;font-weight:600;margin:16px 0 8px}.det-r h4:first-child{margin-top:0}
@@ -699,10 +830,52 @@ h4{font-size:14px;font-weight:600;margin:16px 0 8px}.det-r h4:first-child{margin
 .kpi em{display:block;font-style:normal;font-size:11.5px;color:var(--ink3)}
 .an-res{color:var(--ink2);font-size:13px;margin:0 0 10px}
 .an-lista{display:flex;flex-direction:column;gap:8px}
-.det-r .an-lista{max-height:330px;overflow-y:auto;padding-right:4px;scrollbar-width:thin}
+.det-r .an-lista{max-height:none}
 .an{border:1px solid var(--line2);border-radius:10px;padding:9px 12px;background:var(--card2)}
 .an-cab{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:4px;font-size:14px}
 .an-txt{font-size:13px;color:var(--ink2);white-space:pre-line;overflow-wrap:anywhere}
+.pls{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.pl{display:inline-block;border-radius:999px;padding:2px 9px;font-weight:700;font-size:12.5px;white-space:nowrap}
+.pl.pos{background:var(--ok-bg)}.pl.neg{background:var(--crit-bg)}.pl.neu{background:var(--chip);color:var(--ink2);font-weight:600}
+.det-l .graf{margin-top:6px}.det-l .per{justify-content:center;margin:6px 0 0}
+.dtabs{display:flex;background:var(--chip);border-radius:12px;padding:3px;gap:2px;margin-bottom:12px}
+.dtabs button{flex:1;min-width:0;border:0;background:none;color:var(--ink3);font:600 13px/1.2 inherit;padding:8px 4px;border-radius:9px;cursor:pointer;white-space:nowrap}
+.dtabs button small{font-weight:700;font-size:11px;background:var(--line3);color:var(--ink);border-radius:999px;padding:0 6px;margin-left:2px}
+.dtabs button[aria-selected="true"]{background:var(--card);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.15)}
+.rep{display:flex;height:10px;border-radius:5px;overflow:hidden;gap:2px;margin:2px 0 6px}.rep i{min-width:3px}
+.rep-ley{display:flex;flex-wrap:wrap;gap:3px 12px;font-size:11.5px;color:var(--ink3);margin-bottom:10px}
+.rep-ley i{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:5px}
+.pzs{border:1px solid var(--line2);border-radius:14px;overflow:hidden;background:var(--card)}
+.pz{border-bottom:1px solid var(--line2)}.pz:last-child{border-bottom:0}
+.pz summary{display:flex;align-items:center;gap:11px;padding:11px 12px;cursor:pointer;list-style:none}
+.pz summary::-webkit-details-marker{display:none}.pz summary:hover{background:var(--card2)}
+.pz[open] summary{background:var(--card2)}
+.lg{width:38px;height:38px;border-radius:50%;color:#fff;font-weight:700;font-size:10.5px;display:grid;place-items:center;flex:none;letter-spacing:-.2px}
+.pz-n{flex:1;min-width:0}.pz-n b{display:block;font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pz-n small{color:var(--ink3);font-size:12px}.pz-n small.inl{display:inline;font-weight:500}
+.pz-v{text-align:right;flex:none}.pz-v b{display:block;font-size:15px;white-space:nowrap}.pz-v .pl{margin-top:2px;font-size:12px;padding:1px 8px}
+.pz-d{background:var(--card2);padding:4px 12px 14px}
+.rng{position:relative;height:6px;background:var(--line3);border-radius:3px;margin:26px 6px 30px}
+.rf{position:absolute;top:0;height:6px;border-radius:3px}.rf.pos{background:var(--pos)}.rf.neg{background:var(--neg)}
+.rd{position:absolute;top:-4px;width:14px;height:14px;border-radius:50%;transform:translateX(-50%);border:3px solid var(--card2)}
+.rd.ent{background:var(--ink3)}.rd.stop{background:var(--neg);opacity:.75}.rd.pos{background:var(--pos)}.rd.neg{background:var(--neg)}
+.rm{position:absolute;top:-21px;transform:translateX(-50%);font-size:11px;color:var(--ink3);white-space:nowrap}.rm.abajo{top:12px}
+.pz-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.pz-g div{background:var(--card);border-radius:10px;padding:7px 9px}.pz-g span{display:block;font-size:11px;color:var(--ink3)}.pz-g b{font-size:14px}
+.pz-ia{margin-top:8px;background:var(--card);border-radius:10px;padding:9px 11px;font-size:12.5px;color:var(--ink2)}
+.pz-iat{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:3px;font-size:12px;color:var(--ink3)}
+.tag{border-radius:6px;padding:2px 8px;font-weight:700;font-size:12px;white-space:nowrap}.tag.pos{background:var(--ok-bg)}.tag.neg{background:var(--crit-bg)}.tag.neu{background:var(--chip);color:var(--ink2)}
+.rep-nota{font-size:11.5px;color:var(--ink3);margin:0 0 6px}
+@media (max-width:640px){.dtabs button{font-size:12.5px;padding:8px 2px}.pz-g b{font-size:13px}.pz summary{gap:9px;padding:10px}}
+.pz-ayuda{font-size:11.5px;color:var(--ink4);text-align:center;margin:8px 0 0}
+.vs{border:1px solid var(--line2);border-radius:14px;padding:11px 13px;margin-top:12px;background:var(--card2)}
+.vs-t{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--ink3);font-weight:600;margin-bottom:6px}
+.vs-t .neu{color:var(--ink2)}
+.vr{display:flex;align-items:center;gap:8px;margin:5px 0;font-size:13px}.vr>span:first-child{width:118px;flex:none}
+.vb{flex:1;height:10px;border-radius:5px;background:var(--line2);position:relative;overflow:hidden}
+.vb i{position:absolute;left:0;top:0;bottom:0;border-radius:5px;background:var(--ink4)}.vb i.yo{background:var(--tot)}
+.vr b{width:62px;text-align:right;flex:none}
+.dtp .desc{margin-top:0}.dtp .kpis{margin-top:0}.dtp details.log{margin-top:12px}
 .an-mas>summary{font-size:13px;color:var(--ink2);cursor:pointer;list-style:none}
 .an-mas>summary::-webkit-details-marker{display:none}
 .an-mas>summary b{color:var(--accent);font-weight:600}
@@ -771,12 +944,12 @@ footer{margin:28px 32px 40px;color:var(--ink3);font-size:12px;line-height:1.6}
 .eje{fill:var(--ink3);font-size:11px}
 .ln{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
 .ln.tot{stroke:var(--tot);stroke-width:3}
-.ln.s1{stroke:var(--s1)}.ln.s2{stroke:var(--s2)}.ln.s3{stroke:var(--s3)}.ln.s4{stroke:var(--s4)}.ln.s5{stroke:var(--s5)}.ln.s6{stroke:var(--s6)}.ln.s7{stroke:var(--s7)}.ln.s8{stroke:var(--s8)}.ln.s9{stroke:var(--s9)}
+.ln.s1{stroke:var(--s1)}.ln.s2{stroke:var(--s2)}.ln.s3{stroke:var(--s3)}.ln.s4{stroke:var(--s4)}.ln.s5{stroke:var(--s5)}.ln.s6{stroke:var(--s6)}.ln.s7{stroke:var(--s7)}.ln.s8{stroke:var(--s8)}.ln.s9{stroke:var(--s9)}.ln.s10{stroke:var(--s10)}.ln.s11{stroke:var(--s11)}
 .ln.pos{stroke:var(--pos)}.ln.neg{stroke:var(--neg)}.ln.blanco{stroke:#fff}
-.ar{opacity:.14}.ar.tot{fill:url(#grad-tot);opacity:1}.ar.s1{fill:var(--s1)}.ar.s2{fill:var(--s2)}.ar.s3{fill:var(--s3)}.ar.s4{fill:var(--s4)}.ar.s5{fill:var(--s5)}.ar.s6{fill:var(--s6)}.ar.s7{fill:var(--s7)}.ar.s8{fill:var(--s8)}.ar.s9{fill:var(--s9)}
+.ar{opacity:.14}.ar.tot{fill:url(#grad-tot);opacity:1}.ar.s1{fill:var(--s1)}.ar.s2{fill:var(--s2)}.ar.s3{fill:var(--s3)}.ar.s4{fill:var(--s4)}.ar.s5{fill:var(--s5)}.ar.s6{fill:var(--s6)}.ar.s7{fill:var(--s7)}.ar.s8{fill:var(--s8)}.ar.s9{fill:var(--s9)}.ar.s10{fill:var(--s10)}.ar.s11{fill:var(--s11)}
 .ar.blanco{fill:#fff;opacity:.2}
 .dot{stroke:var(--card);stroke-width:2}
-.dot.tot{fill:var(--tot)}.dot.s1{fill:var(--s1)}.dot.s2{fill:var(--s2)}.dot.s3{fill:var(--s3)}.dot.s4{fill:var(--s4)}.dot.s5{fill:var(--s5)}.dot.s6{fill:var(--s6)}.dot.s7{fill:var(--s7)}.dot.s8{fill:var(--s8)}.dot.s9{fill:var(--s9)}
+.dot.tot{fill:var(--tot)}.dot.s1{fill:var(--s1)}.dot.s2{fill:var(--s2)}.dot.s3{fill:var(--s3)}.dot.s4{fill:var(--s4)}.dot.s5{fill:var(--s5)}.dot.s6{fill:var(--s6)}.dot.s7{fill:var(--s7)}.dot.s8{fill:var(--s8)}.dot.s9{fill:var(--s9)}.dot.s10{fill:var(--s10)}.dot.s11{fill:var(--s11)}
 .cruz{stroke:var(--ink4);stroke-width:1;stroke-dasharray:3 3}
 .tip{position:absolute;pointer-events:none;display:none;background:var(--card2);color:var(--ink);border:1px solid var(--line3);
   box-shadow:0 10px 30px rgba(0,0,0,.35);padding:8px 10px;border-radius:10px;font-size:12px;min-width:150px;max-width:calc(100% - 8px);z-index:2}
@@ -937,6 +1110,14 @@ dets.forEach(function(d){$('.prev',d).addEventListener('click',function(){elige(
   $('.next',d).addEventListener('click',function(){elige((V.sel+1)%N);});
   $$('.per button',d).forEach(function(b){b.addEventListener('click',function(){V.dper=+b.dataset.d;dibujaDet();guardar();});});
   var lg=$('details.log',d);if(lg)lg.addEventListener('toggle',guardar);});
+/* ---- pestañas dentro del bot y filas abiertas (se recuerdan al recargar) ---- */
+V.dt=V.dt||'tiene';V.pz=V.pz||[];
+function pintaDt(){dets.forEach(function(d){$$('.dtabs button',d).forEach(function(b){b.setAttribute('aria-selected',b.dataset.dt===V.dt?'true':'false');});
+  $$('.dtp',d).forEach(function(p){p.hidden=p.dataset.dt!==V.dt;});});}
+$$('.dtabs button').forEach(function(b){b.addEventListener('click',function(){V.dt=b.dataset.dt;pintaDt();guardar();});});
+pintaDt();
+$$('details.pz').forEach(function(z){var k=z.closest('.det').id+'/'+z.dataset.s;if(V.pz.indexOf(k)>=0)z.open=true;
+  z.addEventListener('toggle',function(){var i=V.pz.indexOf(k);if(z.open&&i<0)V.pz.push(k);if(!z.open&&i>=0)V.pz.splice(i,1);guardar();});});
 /* ---- filtros de la lista de bots ---- */
 function pintaLista(){$$('.gh button[data-lf]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.lf===V.lf?'true':'false');});
   $$('.is').forEach(function(r){var ok=V.lf==='todos'||(V.lf==='verde'?r.dataset.verde==='1':r.dataset.cat===V.lf);r.hidden=!ok;});}
