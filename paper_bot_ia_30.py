@@ -1,7 +1,7 @@
 """
 Bot de PAPER TRADING "Agente IA · 30 acciones con stops" (experimento), valorado en euros.
 
-Solo acciones (nada de criptos), con sus propios 100 € simulados.  Lo importante es cuidar las pérdidas.
+Solo acciones (nada de criptos), con sus propios 10.000 € simulados.  Lo importante es cuidar las pérdidas.
 
 0. Lista de 30: cada mes la IA (Gemini, lista_30.py) elige, entre unas 100 empresas muy grandes de
    EE. UU. y Europa, las 30 con mejores perspectivas a 1-3 años (crecimiento, márgenes, deuda, precio,
@@ -19,8 +19,8 @@ Solo acciones (nada de criptos), con sus propios 100 € simulados.  Lo importan
    en un día normal), así lo que es normal para una no saca a otra:
      - Stop inicial a 2,5 ATR (ATR 1,5 %: −3,75 %; ATR 4 %: −10 %).
      - Tamaño: el que haga que, si salta el stop, se pierda ~1 % del capital (0,5 % con Overweight),
-       nunca más del 20 % en una empresa.  Las tranquilas llevan más dinero y las movidas menos.
-       Máximo 5 a la vez.
+       nunca más del 40 % en una empresa (MAX_EMPRESA): solo las muy tranquilas con Buy se acercan a ese tope.  Las tranquilas llevan más dinero y las movidas
+       menos.  Hasta 10 a la vez y sin reserva de liquidez: si hay suficientes buenas, lo invierte todo.
 4. Asegurar ganancias (solo cuando ya va ganando), también en ATR de cada empresa:
      - al ganar 5 ATR el stop sube a la entrada (+0,5 % para costes): ya no puede perder
        (ATR 2 %: a +10 %; ATR 4 %: a +20 %);
@@ -36,7 +36,7 @@ Solo acciones (nada de criptos), con sus propios 100 € simulados.  Lo importan
    día toca el stop se vende al stop, y si abre por debajo (hueco) se vende al precio de apertura, peor.
 7. Reentradas: después de vender, la empresa puede volver a comprarse si vuelve a pasar el filtro y un
    análisis nuevo de la IA (posterior a la venta) da Buy u Overweight.
-8. Si hay 5 posiciones abiertas, la IA usa su turno para repasar la que lleva más días sin analizar.
+8. Si hay 10 posiciones abiertas (o ningún hueco), la IA usa su turno para repasar la que lleva más días sin analizar.
 Coste simulado 0,2 % por lado.  Cambio dólar/euro del día.
 SIN BACKTEST de la IA posible (recuerda el pasado): solo vale lo que haga de hoy en adelante.
 Para que la IA aporte algo, tiene que hacerlo mejor que comprar las ~100 empresas del universo a partes
@@ -56,11 +56,11 @@ STATE = os.path.join(HERE, "estado_bot_ia_30.json")
 TRADES = os.path.join(HERE, "operaciones_ia_30.csv")
 EQUITY = os.path.join(HERE, "capital_ia_30.csv")
 DECISIONES = os.path.join(HERE, "decisiones_ia_30.csv")
-CAPITAL = 100.0
+CAPITAL = 10000.0
 COST = 0.002
-MAX_POS = 5
+MAX_POS = 10                # hasta 10 a la vez: con buenas oportunidades puede invertirlo todo
 RIESGO = {"Buy": 0.01, "Overweight": 0.005}  # parte del capital que se pierde si salta el stop inicial
-MAX_EMPRESA = 0.20          # nunca más del 20 % del capital en una empresa
+MAX_EMPRESA = 0.40          # tope por empresa (lo eligió Gabriel: hasta el 40 % en una sola)
 STOP_ATR = 2.5              # stop inicial, en ATR (movimiento normal de un día de ESA empresa)
 SIN_PERDER_ATR = 5          # al ganar 5 ATR el stop sube a la entrada (ATR 2 % -> a +10 %)
 MARGEN_SIN_PERDER = 0.005   # (+0,5 % para cubrir costes)

@@ -84,17 +84,17 @@ BOTS = [
                   "(hasta todo el capital). Sell o Underweight vende todo. Coste 0,2 % por lado. SIN BACKTEST posible. "
                   "No cuenta en la cartera combinada.",
          ret_anual=0.0, dd=-0.15, experimento=True, moneda="€", activo="Operación", inicial=1000.0),
-    dict(id="ia_30", nombre="Agente IA · 30 acciones con stops (€)", estado="estado_bot_ia_30.json",
+    dict(id="ia_30", nombre="Agente IA · 30 acciones con stops · 10.000 € (€)", estado="estado_bot_ia_30.json",
          capital="capital_ia_30.csv", ops="operaciones_ia_30.csv", registro="registro_bot_ia_30.txt",
          esperado="EXPERIMENTO, solo acciones. Cada mes la IA elige, entre 100 empresas grandes de EE. UU. y Europa, "
                   "las 30 con mejor futuro. De esas, un filtro deja las que van en tendencia alcista y cada día de bolsa "
-                  "la IA analiza hasta 3 antes de entrar: compra solo con Buy u Overweight, máximo 5 a la vez. Cada "
+                  "la IA analiza hasta 3 antes de entrar: compra solo con Buy u Overweight, hasta 10 a la vez y puede invertirlo todo. Cada "
                   "empresa con su propio riesgo según lo que se mueve en un día normal (ATR): stop a 2,5 veces ese "
-                  "movimiento y tamaño para perder ~1 % del capital si salta (máx. 20 % por empresa). Asegura "
+                  "movimiento y tamaño para perder ~1 % del capital si salta (máx. 40 % por empresa). Asegura "
                   "ganancias: al ganar 5 veces su movimiento normal el stop sube a la entrada, y luego asegura por "
                   "escalones. Vende si la tendencia se rompe o la IA lo desaconseja; puede volver a entrar. Tiene que "
                   "superar a comprar las 100 y no tocar nada. SIN BACKTEST posible de la IA. No cuenta en la cartera.",
-         ret_anual=0.0, dd=-0.20, experimento=True, moneda="€", activo="Empresa"),
+         ret_anual=0.0, dd=-0.40, experimento=True, moneda="€", activo="Empresa", inicial=10000.0),
 ]
 
 
