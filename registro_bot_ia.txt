@@ -598,3 +598,26 @@ Capital simulado (agente IA): 105.38 €
 --- 27/12/2026 14:38
 Capital simulado (agente IA): 105.38 €
   S&P 500  valor 34.89 €  (+6.6 %)
+--- 27/12/2026 14:49 DECISIÓN DIARIA
+Reddit RSS fetch failed for r/Bitcoin+CryptoCurrency+CryptoMarkets · BTC: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · SPY: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · GLD: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Decisión diaria: Bitcoin (cierre del 2026-12-26), S&P 500 (cierre del 2026-12-26), Oro (cierre del 2026-12-26)
+  Bitcoin   nota de la IA: Hold
+           **Rating**: Hold **Executive Summary**: Mantener la asignación actual en BTC-USD sin realizar movimientos adicionales. Se recomienda vigilar de cerca la resistencia de la banda superior de Bollinger en $50,516 o la pérdida del soporte en la banda med
+  S&P 500   nota de la IA: Hold
+           **Rating**: Hold **Executive Summary**: Mantener la exposición actual en SPY sin incrementar nuevas posiciones (0% de asignación adicional). Evitar ejecutar la propuesta de compra hasta que el índice confirme una ruptura decisiva de la resistencia su
+  Oro       nota de la IA: Hold
+           **Rating**: Hold **Executive Summary**: Mantener la exposición actual en GLD sin realizar nuevas compras ni recortes. Esperar una confirmación técnica más sólida de cambio de tendencia o una ruptura clara de las resistencias en 337.62 antes de modifi
+Capital simulado (agente IA): 105.38 €
+  S&P 500  valor 34.89 €  (+6.6 %)
