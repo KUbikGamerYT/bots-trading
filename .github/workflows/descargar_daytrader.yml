@@ -1,0 +1,39 @@
+name: descargar-daytrader
+on:
+  push:
+    branches: [claude/project-thread-6vxvh1]
+    paths: [.github/workflows/descargar_daytrader.yml]
+permissions:
+  contents: write
+jobs:
+  bajar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install yfinance pandas lxml requests
+      - name: Descargar velas de 5 min (60 dias) y diarias
+        run: |
+          python - <<'PY'
+          import io, requests, pandas as pd, yfinance as yf
+          h = {"User-Agent": "Mozilla/5.0"}
+          sp = pd.read_html(io.StringIO(requests.get("https://en.wikipedia.org/wiki/List_of_S%26P_500_companies", headers=h).text))[0]["Symbol"].tolist()
+          nq = [t for tb in pd.read_html(io.StringIO(requests.get("https://en.wikipedia.org/wiki/Nasdaq-100", headers=h).text)) for c in tb.columns if str(c) in ("Ticker","Symbol") for t in tb[c].tolist()]
+          extra = ["TSLA","AMD","PLTR","SOFI","RIVN","PLUG","AMC","GME","COIN","MARA","RIOT","HOOD","SMCI","MSTR","NIO","LCID","F","BAC","SNAP","UBER","SHOP","ROKU","AFRM","UPST","CCL","AAL","DKNG","RBLX","NET","CRWD"]
+          u = sorted(set(str(t).replace(".", "-") for t in sp + nq + extra))
+          print(len(u), "tickers")
+          d = yf.download(u, period="60d", interval="5m", prepost=False, auto_adjust=False, group_by="column", threads=True, progress=False)
+          for f in ["Open","High","Low","Close","Volume"]:
+              d[f].to_csv(f"datos_daytrader/{f}_5m.csv.gz", float_format="%.4f")
+          print("5m", d["Close"].dropna(axis=1, how="all").shape)
+          hist = open("tickers_hist.txt").read().split()
+          u2 = sorted(set(u) | set(hist))
+          d = yf.download(u2, start="2009-01-01", interval="1d", auto_adjust=True, group_by="column", threads=True, progress=False)
+          for f in ["Open","High","Low","Close","Volume"]:
+              d[f].to_csv(f"datos_daytrader/{f}_1d.csv.gz", float_format="%.4f")
+          print("1d", d["Close"].dropna(axis=1, how="all").shape)
+          PY
+      - run: |
+          git config user.name "github-actions"; git config user.email "actions@github.com"
+          git add datos_daytrader; git commit -m "Datos para backtest Day Trader Skill"; git push
