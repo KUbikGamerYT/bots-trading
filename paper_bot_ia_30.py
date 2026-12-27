@@ -1,0 +1,362 @@
+"""
+Bot de PAPER TRADING "Agente IA · 30 acciones con stops" (experimento), valorado en euros.
+
+Solo acciones (nada de criptos). El mismo equipo de IAs que el "Agente IA" (TradingAgents con Gemini,
+ver paper_bot_ia.py) elige entre 30 empresas grandes de EE. UU. y Europa de varios sectores, con sus
+propios 100 € simulados.  Lo importante de este bot es cuidar las pérdidas:
+
+1. Filtro sencillo (no gasta IA): solo mira empresas en tendencia alcista
+   (precio sobre su media de 50 días y esta sobre la de 200).  Las ordena por lo que han subido en 6 meses.
+2. Análisis antes de entrar: cada día de bolsa, antes de abrir, la IA analiza hasta 3 candidatas
+   (gráfico, noticias y redes).  Solo con Buy u Overweight se compra; si no, espera.
+   (3 análisis ≈ 75 llamadas a Gemini; con los otros bots se queda por debajo de las 500 gratis.)
+   La compra se hace en la primera pasada con la bolsa de esa empresa abierta, al precio de ese momento;
+   si ha abierto más de un 3 % por encima del precio analizado, no la persigue y la descarta por hoy.
+3. Tamaño: Buy = 20 % del capital, Overweight = 10 % (menos convicción, menos dinero).  Máximo 5 a la vez.
+4. Stop desde el primer momento a 2,5 veces lo que se mueve la empresa en un día normal (ATR de 14 días),
+   para que un vaivén normal no la saque.  Con un ATR del 2 % el stop queda a −5 %: en una posición
+   del 20 % eso es perder ~1 % del capital total.
+5. Asegurar ganancias (solo cuando ya va ganando):
+     - si llega a +10 %, el stop sube a precio de entrada (+0,5 % para cubrir costes): ya no puede perder;
+     - si llega a +40 %, el stop sube a +20 %; a +60 % sube a +40 %; y así cada 20 %.
+   Se probó con datos de 2005-2026 (90 empresas europeas): asegurar muy pronto (p. ej. stop a +4 %
+   en cuanto gana un 5 %) gana más veces pero pierde dinero, porque el vaivén normal lo saca de las que
+   iban a subir mucho.  Este escalonado holgado cuesta poco.  (Backtest en la carpeta del proyecto,
+   agente-trading/asegurar_ganancias/.)
+6. Salidas: stop (cualquier pasada, cada 15 min con la bolsa europea abierta y cada hora el resto),
+   si la empresa cierra por debajo de su media de 200 días (tendencia rota) o si la IA, al repasarla,
+   da Underweight o Sell.  Los stops se simulan como una orden stop real en el bróker: si el precio del
+   día toca el stop se vende al stop, y si abre por debajo (hueco) se vende al precio de apertura, peor.
+7. Reentradas: después de vender, la empresa puede volver a comprarse si vuelve a pasar el filtro y un
+   análisis nuevo de la IA (posterior a la venta) da Buy u Overweight.
+8. Si hay 5 posiciones abiertas, la IA usa su turno para repasar la que lleva más días sin analizar.
+Coste simulado 0,2 % por lado.  Cambio dólar/euro del día.
+SIN BACKTEST de la IA posible (recuerda el pasado): solo vale lo que haga de hoy en adelante.
+Para que la IA aporte algo, tiene que hacerlo mejor que comprar las 30 a partes iguales y no tocar
+nada: el bot guarda también esa referencia (comparar_con en el estado).
+
+Archivos: estado_bot_ia_30.json, operaciones_ia_30.csv, capital_ia_30.csv, decisiones_ia_30.csv
+Uso:  python paper_bot_ia_30.py             (vigilar stops, hacer compras pendientes y valorar)
+      python paper_bot_ia_30.py --decidir   (además, la decisión diaria con la IA; --forzar para repetir)
+"""
+import argparse, json, math, os, sys, time
+from datetime import datetime, timezone
+import pandas as pd
+import paper_bot_ia as ia
+
+HERE = ia.HERE
+STATE = os.path.join(HERE, "estado_bot_ia_30.json")
+TRADES = os.path.join(HERE, "operaciones_ia_30.csv")
+EQUITY = os.path.join(HERE, "capital_ia_30.csv")
+DECISIONES = os.path.join(HERE, "decisiones_ia_30.csv")
+CAPITAL = 100.0
+COST = 0.002
+MAX_POS = 5
+TAMANO = {"Buy": 0.20, "Overweight": 0.10}  # parte del capital por compra según la nota
+STOP_ATR = 2.5              # stop inicial, en ATR por debajo de la entrada
+SIN_PERDER = 0.10           # a +10 % el stop sube a la entrada
+MARGEN_SIN_PERDER = 0.005   # (+0,5 % para cubrir costes)
+ESCALON = 0.20              # a +40 % asegura +20 %, a +60 % +40 %...
+ANALISIS_DIA = 3            # análisis de la IA como máximo por día (cuota gratis de Gemini)
+REPASO_DIAS = 7             # no repite el análisis de una empresa antes de 7 días
+NO_PERSEGUIR = 0.03         # no compra si abrió más de un 3 % por encima del precio analizado
+
+EMPRESAS = {
+    # EE. UU. (dólares)
+    "AAPL": "Apple", "MSFT": "Microsoft", "NVDA": "Nvidia", "AMZN": "Amazon", "GOOGL": "Google",
+    "META": "Meta", "JPM": "JPMorgan", "V": "Visa", "JNJ": "Johnson & Johnson", "UNH": "UnitedHealth",
+    "LLY": "Eli Lilly", "XOM": "ExxonMobil", "PG": "Procter & Gamble", "KO": "Coca-Cola", "COST": "Costco",
+    "WMT": "Walmart", "HD": "Home Depot", "CAT": "Caterpillar",
+    # Europa (euros)
+    "ASML.AS": "ASML", "SAP.DE": "SAP", "MC.PA": "LVMH", "SIE.DE": "Siemens", "ALV.DE": "Allianz",
+    "TTE.PA": "TotalEnergies", "SAN.PA": "Sanofi", "OR.PA": "L'Oréal", "AIR.PA": "Airbus",
+    "IBE.MC": "Iberdrola", "ITX.MC": "Inditex", "BBVA.MC": "BBVA",
+}
+TICKERS = list(EMPRESAS)
+EUROPA = {s for s in TICKERS if "." in s}
+
+ia.NOMBRE.update(EMPRESAS)
+ia.TIPO.update({s: "stock" for s in TICKERS})
+ia.TICKERS = TICKERS
+ia.RESUMEN = ("Último análisis del equipo de IAs por empresa. Cada día de bolsa analiza hasta 3 candidatas "
+              "en tendencia alcista (o repasa una que ya tiene); solo compra con Buy u Overweight.")
+
+
+def datos():
+    """Velas diarias de 1 año (precios reales, sin ajustar, como los ve el bróker) y el cambio EUR/USD."""
+    import yfinance as yf
+    d = yf.download(TICKERS + ["EURUSD=X"], period="1y", interval="1d", auto_adjust=False,
+                    progress=False, threads=False)
+    hoy = datetime.now(ia.MADRID).date()
+    fx = float(d["Close"]["EURUSD=X"].dropna().iloc[-1])
+    out = {}
+    for s in TICKERS:
+        try:
+            o, h, l, c = (d[k][s] for k in ("Open", "High", "Low", "Close"))
+        except KeyError:
+            continue
+        ok = c.notna()
+        o, h, l, c = o[ok], h[ok], l[ok], c[ok]
+        if len(c) < 210:
+            continue
+        sesion = c.index[-1].date() == hoy
+        cer = c[c.index.date < hoy]           # solo cierres ya terminados para el filtro y el ATR
+        hc, lc = h[h.index.date < hoy], l[l.index.date < hoy]
+        tr = pd.concat([hc - lc, (hc - cer.shift()).abs(), (lc - cer.shift()).abs()], axis=1).max(axis=1)
+        out[s] = dict(px=float(c.iloc[-1]), sesion=sesion, dia=str(c.index[-1].date()),
+                      o=float(o.iloc[-1]), h=float(h.iloc[-1]), l=float(l.iloc[-1]),
+                      cierre=float(cer.iloc[-1]), fecha_cierre=str(cer.index[-1].date()),
+                      atr=float(tr.tail(14).mean() / cer.iloc[-1]),
+                      sma50=float(cer.tail(50).mean()), sma200=float(cer.tail(200).mean()),
+                      mom6=float(cer.iloc[-1] / cer.iloc[-127] - 1),
+                      fx=1.0 if s in EUROPA else 1.0 / fx)   # multiplica el precio local para pasarlo a €
+    return out
+
+
+def alcista(m):
+    return m["cierre"] > m["sma50"] > m["sma200"]
+
+
+def load_state():
+    if os.path.exists(STATE):
+        with open(STATE) as f:
+            return json.load(f)
+    return dict(cash=CAPITAL, pos={}, pendientes={}, analizado={}, positions={}, last_bar=None,
+                start=datetime.now(timezone.utc).isoformat(), referencia=None)
+
+
+def ahora():
+    return datetime.now(ia.MADRID).strftime("%Y-%m-%d %H:%M")
+
+
+def equity(st, M):
+    tot = st["cash"]
+    for s, p in st["pos"].items():
+        m = M.get(s)
+        tot += p["units"] * (m["px"] * m["fx"] if m else p["valor_eur"] / p["units"])
+    return tot
+
+
+def vender(st, s, precio, motivo, m, log):
+    p = st["pos"].pop(s)
+    fill = precio * (1 - COST)
+    eur = p["units"] * fill * m["fx"]
+    st["cash"] += eur
+    pnl = eur - p["coste_eur"]
+    st.setdefault("vendidas", {})[s] = ahora()
+    ia.append_csv(TRADES, dict(simbolo=s, entrada=p["time"], salida=ahora(), precio_entrada=round(p["entry"], 4),
+                               precio_salida=round(fill, 4), beneficio=round(pnl, 2),
+                               resultado_pct=round((fill / p["entry"] - 1) * 100, 2), motivo=motivo))
+    log(f"  VENTA  {EMPRESAS[s]:<18} a {fill:.2f} ({motivo})  resultado {pnl:+.2f} € ({(fill / p['entry'] - 1) * 100:+.1f} %)")
+
+
+def nuevo_stop(p, m):
+    """Stop que asegura ganancias según lo máximo que ha llegado a ganar la posición."""
+    g = p["max"] / p["entry"] - 1
+    st = p["stop"]
+    if g >= SIN_PERDER:
+        st = max(st, p["entry"] * (1 + MARGEN_SIN_PERDER))
+    if g >= 2 * ESCALON:
+        st = max(st, p["entry"] * (1 + (math.floor(g / ESCALON + 1e-9) - 1) * ESCALON))
+    return st
+
+
+def vigilar(st, M, log=print):
+    """Stops como orden real del bróker y subida del stop cuando va ganando (no gasta IA)."""
+    hoy = str(datetime.now(ia.MADRID).date())
+    for s in list(st["pos"]):
+        p, m = st["pos"][s], M.get(s)
+        if not m or not m["sesion"]:
+            continue
+        # Hoy entera solo si compró antes de hoy y el stop no ha cambiado hoy (si no, el mínimo del día
+        # pudo ser antes de comprar o de subir el stop): entonces solo cuenta el precio actual.
+        dia_entero = p["time"][:10] < hoy and p.get("stop_dia") != hoy
+        bajo, alto = (m["l"], m["h"]) if dia_entero else (m["px"], m["px"])
+        if bajo <= p["stop"]:
+            fill = min(m["o"], p["stop"]) if dia_entero else min(m["px"], p["stop"])
+            g = p["stop"] / p["entry"] - 1
+            motivo = ("stop: asegura ganancia" if g > 0.05 else "stop: sin pérdida" if g >= 0
+                      else f"stop {STOP_ATR:g} ATR")
+            vender(st, s, fill, motivo, m, log)
+            continue
+        p["max"] = max(p["max"], alto)
+        ns = round(nuevo_stop(p, m), 4)
+        if ns > p["stop"]:
+            log(f"  SUBE STOP {EMPRESAS[s]:<14} de {p['stop']:.2f} a {ns:.2f} (llegó a {(p['max'] / p['entry'] - 1) * 100:+.1f} %)")
+            p["stop"], p["stop_dia"] = ns, hoy
+        p["valor_eur"] = p["units"] * m["px"] * m["fx"]
+
+
+def ejecutar_pendientes(st, M, log=print):
+    """Compras y ventas que decidió la IA, en cuanto abre la bolsa de cada empresa."""
+    hoy = str(datetime.now(ia.MADRID).date())
+    for s, q in list(st["pendientes"].items()):
+        m = M.get(s)
+        if q["tipo"] == "compra" and q["dia"] < hoy:
+            log(f"  {EMPRESAS[s]}: la orden de {q['tipo']} del {q['dia']} no se pudo ejecutar; se descarta.")
+            st["pendientes"].pop(s)
+            continue
+        if not m or not m["sesion"]:
+            continue
+        st["pendientes"].pop(s)
+        if q["tipo"] == "venta":
+            if s in st["pos"]:
+                vender(st, s, m["px"], q["motivo"], m, log)
+            continue
+        if s in st["pos"] or len(st["pos"]) >= MAX_POS:
+            continue
+        if m["px"] > q["precio"] * (1 + NO_PERSEGUIR):
+            log(f"  {EMPRESAS[s]}: ha abierto un {(m['px'] / q['precio'] - 1) * 100:.1f} % por encima del análisis; no la persigue.")
+            continue
+        stop = m["px"] * (1 - STOP_ATR * m["atr"])
+        eq = equity(st, M)
+        gasto = min(TAMANO[q["nota"]] * eq, st["cash"])
+        if gasto < 1:
+            log(f"  {EMPRESAS[s]}: sin liquidez para comprar.")
+            continue
+        fill = m["px"] * (1 + COST)
+        u = gasto / (fill * m["fx"])
+        st["cash"] -= gasto
+        st["pos"][s] = dict(units=u, entry=fill, stop=round(stop, 4), max=fill, atr=round(m["atr"], 5), nota=q["nota"],
+                            time=ahora(), coste_eur=gasto, valor_eur=gasto, stop_dia=hoy)
+        log(f"  COMPRA {EMPRESAS[s]:<18} a {fill:.2f} por {gasto:.2f} € ({q['nota']}); stop {stop:.2f} "
+            f"({-STOP_ATR * m['atr'] * 100:.1f} %), a +{SIN_PERDER * 100:.0f} % el stop sube a la entrada")
+
+
+def preguntar(s, fecha, log):
+    for intento in (1, 2):
+        try:
+            return ia.preguntar_ia(s, fecha)
+        except Exception as e:
+            err = f"{type(e).__name__}: {e}"[:300]
+            if intento == 1:
+                log(f"  {EMPRESAS[s]}: fallo de la IA, reintento en 2 min: {err[:120]}")
+                time.sleep(120)
+    return "ERROR", err
+
+
+def decidir(st, M, forzar=False, log=print):
+    hoy = str(datetime.now(ia.MADRID).date())
+    if datetime.now(ia.MADRID).weekday() >= 5:
+        print("Fin de semana: la IA no decide.")
+        return
+    if st.get("decidido_dia") == hoy and not forzar:
+        print("La IA ya decidió hoy. Nada que hacer.")
+        return
+    # 1. Tendencia rota en las que tiene: venta al abrir (no gasta IA)
+    for s, p in st["pos"].items():
+        m = M.get(s)
+        if m and m["cierre"] < m["sma200"] and s not in st["pendientes"]:
+            st["pendientes"][s] = dict(tipo="venta", dia=hoy, motivo="tendencia rota (bajo su media de 200 días)")
+            log(f"  {EMPRESAS[s]} cerró bajo su media de 200 días: se venderá al abrir.")
+    # 2. Candidatas: en tendencia alcista, sin analizar en 7 días (o vendidas después de su último análisis)
+    huecos = MAX_POS - len(st["pos"]) - sum(1 for q in st["pendientes"].values() if q["tipo"] == "compra")
+    an = st.setdefault("analizado", {})
+
+    def libre(s):
+        ult = an.get(s, {}).get("dia", "")
+        if not ult:
+            return True
+        dias = (pd.Timestamp(hoy) - pd.Timestamp(ult)).days
+        return dias >= REPASO_DIAS or st.get("vendidas", {}).get(s, "")[:10] > ult
+    cand = sorted([s for s, m in M.items() if s not in st["pos"] and s not in st["pendientes"] and alcista(m) and libre(s)],
+                  key=lambda s: -M[s]["mom6"])
+    tareas = [("entrada", s) for s in cand[:min(ANALISIS_DIA, max(0, huecos))]]
+    # 3. Si sobra turno, repasa la posición que lleva más tiempo sin analizar
+    if len(tareas) < ANALISIS_DIA:
+        rep = sorted((an.get(s, {}).get("dia", ""), s) for s in st["pos"] if s not in st["pendientes"])
+        tareas += [("repaso", s) for d, s in rep[:ANALISIS_DIA - len(tareas)]
+                   if not d or (pd.Timestamp(hoy) - pd.Timestamp(d)).days >= REPASO_DIAS]
+    print(f"En tendencia alcista: {sum(alcista(m) for m in M.values())} de {len(M)} empresas. Huecos libres: {max(0, huecos)}.")
+    if not tareas:
+        print("Nada que analizar hoy.")
+    fallos = 0
+    for i, (tipo, s) in enumerate(tareas):
+        m = M[s]
+        if i:
+            time.sleep(60)   # respiro para el límite por minuto de Gemini
+        log(f"  Analiza {EMPRESAS[s]} ({'posible entrada' if tipo == 'entrada' else 'repaso de una que tiene'}), "
+            f"cierre del {m['fecha_cierre']}, 6 meses {m['mom6'] * 100:+.0f} %")
+        nota, texto = preguntar(s, m["fecha_cierre"], log)
+        log(f"  {EMPRESAS[s]:<18} nota de la IA: {nota}")
+        if texto:
+            log(f"           {' '.join(texto.split())[:250]}")
+        ia.append_csv(DECISIONES, dict(fecha=m["fecha_cierre"], simbolo=s, tipo=tipo, nota=nota,
+                                       resumen=" ".join(texto.split())[:400]))
+        st["positions"] = st["pos"]          # guardar_analisis marca "cartera" si la tiene
+        ia.guardar_analisis(st, s, nota, texto, m["fecha_cierre"])
+        if nota in ("ERROR", "REVIEW"):
+            fallos += 1
+            continue
+        an[s] = dict(dia=hoy, nota=nota)
+        if tipo == "entrada" and nota in TAMANO:
+            st["pendientes"][s] = dict(tipo="compra", nota=nota, dia=hoy, precio=m["cierre"])
+            log(f"  -> comprará {EMPRESAS[s]} al abrir su bolsa ({TAMANO[nota] * 100:.0f} % del capital).")
+        elif tipo == "repaso" and nota in ia.VENDER:
+            st["pendientes"][s] = dict(tipo="venta", dia=hoy, motivo=f"IA: {nota}")
+            log(f"  -> venderá {EMPRESAS[s]} al abrir su bolsa.")
+    if fallos:
+        log(f"  {fallos} análisis fallaron: se reintentarán en la pasada de la tarde.")
+    else:
+        st["decidido_dia"] = hoy
+    st["ultima_decision"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
+
+
+def posiciones(st, M):
+    """Para el panel: en euros (entrada, stop y precio) para que se puedan comparar."""
+    out = {}
+    for s, p in st["pos"].items():
+        fx = M[s]["fx"] if s in M else 1.0
+        out[EMPRESAS[s]] = dict(units=p["units"], entry=p["entry"] * fx, stop=p["stop"] * fx, time=p["time"])
+    return out
+
+
+def referencia(st, M):
+    """Comprar las 30 a partes iguales el primer día y no tocar nada: lo que la IA tiene que superar."""
+    if not st.get("referencia"):
+        st["referencia"] = {s: CAPITAL / len(M) / (m["px"] * m["fx"]) for s, m in M.items()}
+    return sum(u * M[s]["px"] * M[s]["fx"] for s, u in st["referencia"].items() if s in M)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--decidir", action="store_true")
+    ap.add_argument("--forzar", action="store_true")
+    a = ap.parse_args()
+    try:
+        M = datos()
+    except Exception as e:
+        sys.exit(f"Error al descargar precios: {e}")
+    st = load_state()
+
+    vigilar(st, M)
+    if a.decidir:
+        if not os.environ.get("GOOGLE_API_KEY"):
+            print("Falta la clave GOOGLE_API_KEY (secret de GitHub). No se consulta a la IA.")
+        else:
+            decidir(st, M, a.forzar)
+    ejecutar_pendientes(st, M)
+
+    hoy = str(datetime.now(ia.MADRID).date())
+    eq = equity(st, M)
+    ref = referencia(st, M)
+    if st.get("last_bar") != hoy:
+        ia.append_csv(EQUITY, dict(fecha=hoy, capital=round(eq, 2), liquidez=round(st["cash"], 2),
+                                   posiciones=len(st["pos"]), comprar_las_30=round(ref, 2)))
+        st["last_bar"] = hoy
+    st["positions"] = posiciones(st, M)
+    st["prices"] = {EMPRESAS[s]: M[s]["px"] * M[s]["fx"] for s in st["pos"] if s in M}
+    st["comparar_con"] = dict(comprar_las_30=round(ref, 2), bot=round(eq, 2))
+    st["actualizado"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    with open(STATE, "w") as f:
+        json.dump(st, f, indent=2, default=str)
+    print(f"Capital simulado (agente IA 30 acciones): {eq:.2f} €  | comprar las 30 y no tocar: {ref:.2f} €")
+    for s, p in st["pos"].items():
+        m = M.get(s)
+        if m:
+            print(f"  {EMPRESAS[s]:<18} {(m['px'] / p['entry'] - 1) * 100:+.1f} %  stop {p['stop']:.2f} "
+                  f"({(p['stop'] / p['entry'] - 1) * 100:+.1f} % desde la entrada)")
+
+
+if __name__ == "__main__":
+    main()

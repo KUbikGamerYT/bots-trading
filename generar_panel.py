@@ -84,6 +84,16 @@ BOTS = [
                   "(hasta todo el capital). Sell o Underweight vende todo. Coste 0,2 % por lado. SIN BACKTEST posible. "
                   "No cuenta en la cartera combinada.",
          ret_anual=0.0, dd=-0.15, experimento=True, moneda="€", activo="Operación", inicial=1000.0),
+    dict(id="ia_30", nombre="Agente IA · 30 acciones con stops (€)", estado="estado_bot_ia_30.json",
+         capital="capital_ia_30.csv", ops="operaciones_ia_30.csv", registro="registro_bot_ia_30.txt",
+         esperado="EXPERIMENTO, solo acciones: 30 empresas grandes de EE. UU. y Europa. Un filtro deja solo las que van "
+                  "en tendencia alcista y, cada día de bolsa, la IA analiza hasta 3 antes de entrar: compra solo con Buy "
+                  "(20 % del capital) u Overweight (10 %), máximo 5 a la vez. Stop desde el principio a 2,5 veces lo que "
+                  "se mueve la empresa en un día normal. Asegura ganancias: a +10 % el stop sube a la entrada (ya no "
+                  "pierde) y a +40 % asegura +20 % (y así cada 20 %). Vende también si la tendencia se rompe o la IA lo "
+                  "desaconseja, y puede volver a entrar si un análisis nuevo lo aprueba. Tiene que superar a comprar las "
+                  "30 y no tocar nada. SIN BACKTEST posible de la IA. No cuenta en la cartera combinada.",
+         ret_anual=0.0, dd=-0.20, experimento=True, moneda="€", activo="Empresa"),
 ]
 
 
@@ -94,7 +104,8 @@ CORTO = {"diario": ("12 criptos", "Cripto · diario"), "4h": ("BTC 4h", "Cripto 
          "ftmo": ("Prueba FTMO", "Agente IA en 8 activos · reglas FTMO · no cuenta"),
          "ia": ("Agente IA", "BTC, S&P 500, oro · diario · no cuenta"),
          "ia_acc": ("Agente IA acciones", "Apple, Microsoft, Nvidia, Amazon, Google · no cuenta"),
-         "ia_san": ("Agente IA Santander", "Banco Santander · 2 análisis al día · stops · no cuenta")}
+         "ia_san": ("Agente IA Santander", "Banco Santander · 2 análisis al día · stops · no cuenta"),
+         "ia_30": ("Agente IA 30 acciones", "Solo acciones · la IA elige · stops que aseguran ganancias · no cuenta")}
 INICIAL = 100.0
 
 
