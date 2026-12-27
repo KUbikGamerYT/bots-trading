@@ -4,7 +4,7 @@
   "pendientes": {},
   "analizado": {},
   "positions": {},
-  "last_bar": "2026-12-27",
+  "last_bar": "2026-12-28",
   "start": "2026-12-27T13:10:31.997093+00:00",
   "referencia": {
     "AAPL": 0.3088100541387483,
@@ -111,9 +111,9 @@
   "referencia_fondo": 75.72315754104945,
   "comparar_con": {
     "fondo_mundial": 10000.0,
-    "comprar_las_100": 10000.0,
-    "fecha": "2026-12-27"
+    "comprar_las_100": 9982.92,
+    "fecha": "2026-12-28"
   },
   "prices": {},
-  "actualizado": "2026-12-27T22:10:14+00:00"
+  "actualizado": "2026-12-27T23:08:16+00:00"
 }
