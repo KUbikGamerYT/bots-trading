@@ -1,0 +1,44 @@
+name: Lista de 30 empresas (la elige la IA cada mes)
+
+on:
+  schedule:
+    - cron: "30 4 1 * *"     # día 1 de cada mes, antes de la decisión diaria de ia.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bots
+  cancel-in-progress: false
+
+jobs:
+  elegir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      TZ: Europe/Madrid
+      GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar
+        run: pip install pandas yfinance
+
+      - name: La IA elige las 30
+        run: python lista_30.py
+
+      - name: Guardar la lista
+        run: |
+          git config user.name "bot-trading"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add lista_30.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Lista de 30 empresas elegida por la IA $(date '+%d/%m/%Y')"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
