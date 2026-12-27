@@ -11,7 +11,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: bots
+  group: ${{ github.event_name == 'pull_request' && 'lista-pr' || 'bots' }}   # en un PR no bloquea a los bots
   cancel-in-progress: false
 
 jobs:
