@@ -15,6 +15,7 @@ jobs:
       - run: pip install yfinance pandas lxml requests
       - name: Descargar velas de 5 min (60 dias) y diarias
         run: |
+          mkdir -p datos_daytrader
           python - <<'PY'
           import io, requests, pandas as pd, yfinance as yf
           h = {"User-Agent": "Mozilla/5.0"}
