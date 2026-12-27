@@ -36,7 +36,15 @@ Solo acciones (nada de criptos), con sus propios 10.000 € simulados.  Lo impor
    día toca el stop se vende al stop, y si abre por debajo (hueco) se vende al precio de apertura, peor.
 7. Reentradas: después de vender, la empresa puede volver a comprarse si vuelve a pasar el filtro y un
    análisis nuevo de la IA (posterior a la venta) da Buy u Overweight.
-8. Si hay 10 posiciones abiertas (o ningún hueco), la IA usa su turno para repasar la que lleva más días sin analizar.
+8. Frenos extra:
+     - Si la bolsa de su zona (S&P 500 para EE. UU., Euro Stoxx 50 para Europa) está bajo su media de 200
+       días, no compra empresas de esa zona (las que tiene siguen con sus stops).  Probado 2005-2026 con
+       las europeas: +9,6 %/año y peor caída −36 %, frente a +8,3 % y −41 % sin freno.  Vender todo al
+       saltar el freno salió peor (+7,5 %).
+     - No compra si la empresa presenta resultados en los próximos 7 días (riesgo de hueco que se salta el stop).
+     - Como mucho 3 empresas del mismo sector a la vez.
+     - Apunta en cada operación por qué compró (resumen de la IA) para revisar luego qué razones aciertan.
+9. Si no quedan huecos, la IA usa su turno para repasar la que lleva más días sin analizar.
 Coste simulado 0,2 % por lado.  Cambio dólar/euro del día.
 SIN BACKTEST de la IA posible (recuerda el pasado): solo vale lo que haga de hoy en adelante.
 Para que la IA aporte algo, tiene que hacerlo mejor que comprar las ~100 empresas del universo a partes
@@ -68,6 +76,9 @@ ESCALON_ATR = 10            # al ganar 20 ATR asegura 10 ATR, a 30 asegura 20...
 ANALISIS_DIA = 3            # análisis de la IA como máximo por día (cuota gratis de Gemini)
 REPASO_DIAS = 7             # no repite el análisis de una empresa antes de 7 días
 NO_PERSEGUIR = 0.03         # no compra si abrió más de un 3 % por encima del precio analizado
+MAX_SECTOR = 3              # como mucho 3 empresas del mismo sector a la vez (suelen caer juntas)
+DIAS_RESULTADOS = 7         # no compra si la empresa presenta resultados en los próximos 7 días
+INDICE = {"EE. UU.": "SPY", "Europa": "^STOXX50E"}   # freno: si su bolsa está bajo la media de 200, no compra
 
 import lista_30
 LISTA = os.path.join(HERE, "lista_30.json")
@@ -79,14 +90,15 @@ EMPRESAS = dict(lista_30.UNIVERSO)
 
 
 def lista():
-    """Las 30 que eligió la IA (lista_30.py, se renueva cada mes)."""
+    """Las 30 que eligió la IA (lista_30.py, se renueva cada mes) y el sector de cada una."""
     if os.path.exists(LISTA):
         with open(LISTA, encoding="utf-8") as f:
-            return [e["ticker"] for e in json.load(f)["elegidas"] if e["ticker"] in EMPRESAS]
-    return RESERVA
+            el = [e for e in json.load(f)["elegidas"] if e["ticker"] in EMPRESAS]
+        return [e["ticker"] for e in el], {e["ticker"]: e.get("sector") or e["ticker"] for e in el}
+    return RESERVA, {}
 
 
-TICKERS = lista()
+TICKERS, SECTOR = lista()
 EUROPA = {s for s in EMPRESAS if "." in s}
 
 ia.NOMBRE.update(EMPRESAS)
@@ -104,11 +116,18 @@ if os.path.exists(LISTA):
 def datos(tickers):
     """Velas diarias de 1 año (precios reales, sin ajustar, como los ve el bróker) y el cambio EUR/USD."""
     import yfinance as yf
-    d = yf.download(list(tickers) + ["EURUSD=X"], period="1y", interval="1d", auto_adjust=False,
+    d = yf.download(list(tickers) + ["EURUSD=X"] + list(INDICE.values()), period="1y", interval="1d", auto_adjust=False,
                     progress=False, threads=False)
     hoy = datetime.now(ia.MADRID).date()
     fx = float(d["Close"]["EURUSD=X"].dropna().iloc[-1])
-    out = {}
+    out, mercado = {}, {}
+    for reg, ix in INDICE.items():           # freno: ¿la bolsa de esa zona está sobre su media de 200 días?
+        try:
+            c = d["Close"][ix].dropna()
+            c = c[c.index.date < hoy]
+            mercado[reg] = bool(c.iloc[-1] > c.tail(200).mean())
+        except Exception:
+            mercado[reg] = True
     for s in tickers:
         try:
             o, h, l, c = (d[k][s] for k in ("Open", "High", "Low", "Close"))
@@ -129,7 +148,27 @@ def datos(tickers):
                       sma50=float(cer.tail(50).mean()), sma200=float(cer.tail(200).mean()),
                       mom6=float(cer.iloc[-1] / cer.iloc[-127] - 1),
                       fx=1.0 if s in EUROPA else 1.0 / fx)   # multiplica el precio local para pasarlo a €
-    return out
+    return out, mercado
+
+
+def region(s):
+    return "Europa" if s in EUROPA else "EE. UU."
+
+
+def presenta_resultados(s):
+    """Fecha de la próxima presentación de resultados si cae en los próximos DIAS_RESULTADOS días (si no, None)."""
+    try:
+        import yfinance as yf
+        cal = yf.Ticker(s).calendar or {}
+        fechas = cal.get("Earnings Date") or []
+        hoy = datetime.now(ia.MADRID).date()
+        for f in fechas:
+            f = getattr(f, "date", lambda: f)()
+            if 0 <= (f - hoy).days <= DIAS_RESULTADOS:
+                return str(f)
+    except Exception:
+        pass
+    return None
 
 
 def alcista(m):
@@ -165,7 +204,8 @@ def vender(st, s, precio, motivo, m, log):
     st.setdefault("vendidas", {})[s] = ahora()
     ia.append_csv(TRADES, dict(simbolo=s, entrada=p["time"], salida=ahora(), precio_entrada=round(p["entry"], 4),
                                precio_salida=round(fill, 4), beneficio=round(pnl, 2),
-                               resultado_pct=round((fill / p["entry"] - 1) * 100, 2), motivo=motivo))
+                               resultado_pct=round((fill / p["entry"] - 1) * 100, 2), motivo=motivo,
+                               nota_ia=p.get("nota", ""), por_que_compro=p.get("motivo_ia", "")[:500]))
     log(f"  VENTA  {EMPRESAS[s]:<18} a {fill:.2f} ({motivo})  resultado {pnl:+.2f} € ({(fill / p['entry'] - 1) * 100:+.1f} %)")
 
 
@@ -239,6 +279,7 @@ def ejecutar_pendientes(st, M, log=print):
         u = gasto / (fill * m["fx"])
         st["cash"] -= gasto
         st["pos"][s] = dict(units=u, entry=fill, stop=round(stop, 4), max=fill, atr=round(m["atr"], 5), nota=q["nota"],
+                            motivo_ia=q.get("motivo_ia", ""),
                             time=ahora(), coste_eur=gasto, valor_eur=gasto, stop_dia=hoy)
         log(f"  COMPRA {EMPRESAS[s]:<18} a {fill:.2f} por {gasto:.2f} € ({q['nota']}, se mueve ±{m['atr'] * 100:.1f} % al día); "
             f"stop {stop:.2f} ({-STOP_ATR * m['atr'] * 100:.1f} %), a +{SIN_PERDER_ATR * m['atr'] * 100:.0f} % el stop sube a la entrada")
@@ -256,7 +297,7 @@ def preguntar(s, fecha, log):
     return "ERROR", err
 
 
-def decidir(st, M, forzar=False, log=print):
+def decidir(st, M, mercado, forzar=False, log=print):
     hoy = str(datetime.now(ia.MADRID).date())
     if datetime.now(ia.MADRID).weekday() >= 5:
         print("Fin de semana: la IA no decide.")
@@ -282,7 +323,26 @@ def decidir(st, M, forzar=False, log=print):
         return dias >= REPASO_DIAS or st.get("vendidas", {}).get(s, "")[:10] > ult
     cand = sorted([s for s, m in M.items() if s in TICKERS and s not in st["pos"] and s not in st["pendientes"] and alcista(m) and libre(s)],
                   key=lambda s: -M[s]["mom6"])
-    tareas = [("entrada", s) for s in cand[:min(ANALISIS_DIA, max(0, huecos))]]
+    for reg, ok in mercado.items():
+        if not ok:
+            log(f"  FRENO: la bolsa de {reg} está bajo su media de 200 días: no compra empresas de allí hasta que se recupere.")
+    sectores = [SECTOR.get(x, x) for x in list(st["pos"]) + [x for x, q in st["pendientes"].items() if q["tipo"] == "compra"]]
+    tareas = []
+    for s in cand:
+        if len(tareas) >= min(ANALISIS_DIA, max(0, huecos)):
+            break
+        if not mercado.get(region(s), True):
+            continue
+        sec = SECTOR.get(s, s)
+        if sectores.count(sec) >= MAX_SECTOR:
+            log(f"  {EMPRESAS[s]}: ya tiene {MAX_SECTOR} de {sec}; no la analiza para no repetir la misma apuesta.")
+            continue
+        fr = presenta_resultados(s)
+        if fr:
+            log(f"  {EMPRESAS[s]}: presenta resultados el {fr}; no compra justo antes (puede abrir con un hueco y saltarse el stop).")
+            continue
+        tareas.append(("entrada", s))
+        sectores.append(sec)
     # 3. Si sobra turno, repasa la posición que lleva más tiempo sin analizar
     if len(tareas) < ANALISIS_DIA:
         rep = sorted((an.get(s, {}).get("dia", ""), s) for s in st["pos"] if s not in st["pendientes"])
@@ -311,7 +371,8 @@ def decidir(st, M, forzar=False, log=print):
             continue
         an[s] = dict(dia=hoy, nota=nota)
         if tipo == "entrada" and nota in RIESGO:
-            st["pendientes"][s] = dict(tipo="compra", nota=nota, dia=hoy, precio=m["cierre"])
+            st["pendientes"][s] = dict(tipo="compra", nota=nota, dia=hoy, precio=m["cierre"],
+                                       motivo_ia=" ".join(texto.split())[:500])
             log(f"  -> comprará {EMPRESAS[s]} al abrir su bolsa (arriesgando el {RIESGO[nota] * 100:g} % del capital).")
         elif tipo == "repaso" and nota in ia.VENDER:
             st["pendientes"][s] = dict(tipo="venta", dia=hoy, motivo=f"IA: {nota}")
@@ -352,7 +413,7 @@ def main():
     a = ap.parse_args()
     st = load_state()
     try:
-        M = datos(dict.fromkeys(TICKERS + list(st["pos"])))
+        M, mercado = datos(dict.fromkeys(TICKERS + list(st["pos"])))
     except Exception as e:
         sys.exit(f"Error al descargar precios: {e}")
 
@@ -361,7 +422,7 @@ def main():
         if not os.environ.get("GOOGLE_API_KEY"):
             print("Falta la clave GOOGLE_API_KEY (secret de GitHub). No se consulta a la IA.")
         else:
-            decidir(st, M, a.forzar)
+            decidir(st, M, mercado, a.forzar)
     ejecutar_pendientes(st, M)
 
     hoy = str(datetime.now(ia.MADRID).date())

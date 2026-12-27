@@ -92,7 +92,7 @@ BOTS = [
                   "empresa con su propio riesgo según lo que se mueve en un día normal (ATR): stop a 2,5 veces ese "
                   "movimiento y tamaño para perder ~1 % del capital si salta (máx. 40 % por empresa). Asegura "
                   "ganancias: al ganar 5 veces su movimiento normal el stop sube a la entrada, y luego asegura por "
-                  "escalones. Vende si la tendencia se rompe o la IA lo desaconseja; puede volver a entrar. Tiene que "
+                  "escalones. No compra si la bolsa de su zona está en tendencia bajista, justo antes de resultados, ni más de 3 del mismo sector. Vende si la tendencia se rompe o la IA lo desaconseja; puede volver a entrar. Tiene que "
                   "superar a comprar las 100 y no tocar nada. SIN BACKTEST posible de la IA. No cuenta en la cartera.",
          ret_anual=0.0, dd=-0.40, experimento=True, moneda="€", activo="Empresa", inicial=10000.0),
 ]
