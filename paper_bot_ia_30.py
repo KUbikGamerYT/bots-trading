@@ -1,28 +1,35 @@
 """
 Bot de PAPER TRADING "Agente IA · 30 acciones con stops" (experimento), valorado en euros.
 
-Solo acciones (nada de criptos). El mismo equipo de IAs que el "Agente IA" (TradingAgents con Gemini,
-ver paper_bot_ia.py) elige entre 30 empresas grandes de EE. UU. y Europa de varios sectores, con sus
-propios 100 € simulados.  Lo importante de este bot es cuidar las pérdidas:
+Solo acciones (nada de criptos), con sus propios 100 € simulados.  Lo importante es cuidar las pérdidas.
 
-1. Filtro sencillo (no gasta IA): solo mira empresas en tendencia alcista
+0. Lista de 30: cada mes la IA (Gemini, lista_30.py) elige, entre unas 100 empresas muy grandes de
+   EE. UU. y Europa, las 30 con mejores perspectivas a 1-3 años (crecimiento, márgenes, deuda, precio,
+   sector), con un motivo para cada una (lista_30.json).  Si una que tiene sale de la lista, no la vende
+   por eso: sigue con sus stops y reglas, pero no la recompra mientras no vuelva a la lista.
+
+1. Filtro sencillo (no gasta IA): de esas 30, solo mira las que van en tendencia alcista
    (precio sobre su media de 50 días y esta sobre la de 200).  Las ordena por lo que han subido en 6 meses.
 2. Análisis antes de entrar: cada día de bolsa, antes de abrir, la IA analiza hasta 3 candidatas
    (gráfico, noticias y redes).  Solo con Buy u Overweight se compra; si no, espera.
    (3 análisis ≈ 75 llamadas a Gemini; con los otros bots se queda por debajo de las 500 gratis.)
    La compra se hace en la primera pasada con la bolsa de esa empresa abierta, al precio de ese momento;
    si ha abierto más de un 3 % por encima del precio analizado, no la persigue y la descarta por hoy.
-3. Tamaño: Buy = 20 % del capital, Overweight = 10 % (menos convicción, menos dinero).  Máximo 5 a la vez.
-4. Stop desde el primer momento a 2,5 veces lo que se mueve la empresa en un día normal (ATR de 14 días),
-   para que un vaivén normal no la saque.  Con un ATR del 2 % el stop queda a −5 %: en una posición
-   del 20 % eso es perder ~1 % del capital total.
-5. Asegurar ganancias (solo cuando ya va ganando):
-     - si llega a +10 %, el stop sube a precio de entrada (+0,5 % para cubrir costes): ya no puede perder;
-     - si llega a +40 %, el stop sube a +20 %; a +60 % sube a +40 %; y así cada 20 %.
-   Se probó con datos de 2005-2026 (90 empresas europeas): asegurar muy pronto (p. ej. stop a +4 %
-   en cuanto gana un 5 %) gana más veces pero pierde dinero, porque el vaivén normal lo saca de las que
-   iban a subir mucho.  Este escalonado holgado cuesta poco.  (Backtest en la carpeta del proyecto,
-   agente-trading/asegurar_ganancias/.)
+3. Cada empresa con su propio riesgo: todo se mide con el ATR de 14 días de ESA empresa (lo que se mueve
+   en un día normal), así lo que es normal para una no saca a otra:
+     - Stop inicial a 2,5 ATR (ATR 1,5 %: −3,75 %; ATR 4 %: −10 %).
+     - Tamaño: el que haga que, si salta el stop, se pierda ~1 % del capital (0,5 % con Overweight),
+       nunca más del 20 % en una empresa.  Las tranquilas llevan más dinero y las movidas menos.
+       Máximo 5 a la vez.
+4. Asegurar ganancias (solo cuando ya va ganando), también en ATR de cada empresa:
+     - al ganar 5 ATR el stop sube a la entrada (+0,5 % para costes): ya no puede perder
+       (ATR 2 %: a +10 %; ATR 4 %: a +20 %);
+     - al ganar 20 ATR asegura 10 ATR, a 30 asegura 20, y así cada 10 (ATR 2 %: a +40 % asegura +20 %).
+5. Lo probado con datos de 2005-2026 (90 empresas europeas, entradas al azar entre las alcistas):
+   asegurar muy pronto (stop a +4 % en cuanto gana un 5 %) gana más veces pero pierde dinero (−4 %/año),
+   porque el vaivén normal lo saca de las que iban a subir mucho.  Los escalones en ATR dieron más que
+   los de % fijo, y el tamaño por riesgo bajó la peor caída de −39 % a −30 % (2015-2026) a cambio de
+   ganar algo menos.  (Backtest en la carpeta del proyecto, agente-trading/asegurar_ganancias/.)
 6. Salidas: stop (cualquier pasada, cada 15 min con la bolsa europea abierta y cada hora el resto),
    si la empresa cierra por debajo de su media de 200 días (tendencia rota) o si la IA, al repasarla,
    da Underweight o Sell.  Los stops se simulan como una orden stop real en el bróker: si el precio del
@@ -32,8 +39,8 @@ propios 100 € simulados.  Lo importante de este bot es cuidar las pérdidas:
 8. Si hay 5 posiciones abiertas, la IA usa su turno para repasar la que lleva más días sin analizar.
 Coste simulado 0,2 % por lado.  Cambio dólar/euro del día.
 SIN BACKTEST de la IA posible (recuerda el pasado): solo vale lo que haga de hoy en adelante.
-Para que la IA aporte algo, tiene que hacerlo mejor que comprar las 30 a partes iguales y no tocar
-nada: el bot guarda también esa referencia (comparar_con en el estado).
+Para que la IA aporte algo, tiene que hacerlo mejor que comprar las ~100 empresas del universo a partes
+iguales y no tocar nada: el bot guarda esa referencia (comparar_con en el estado y en capital_ia_30.csv).
 
 Archivos: estado_bot_ia_30.json, operaciones_ia_30.csv, capital_ia_30.csv, decisiones_ia_30.csv
 Uso:  python paper_bot_ia_30.py             (vigilar stops, hacer compras pendientes y valorar)
@@ -52,45 +59,57 @@ DECISIONES = os.path.join(HERE, "decisiones_ia_30.csv")
 CAPITAL = 100.0
 COST = 0.002
 MAX_POS = 5
-TAMANO = {"Buy": 0.20, "Overweight": 0.10}  # parte del capital por compra según la nota
-STOP_ATR = 2.5              # stop inicial, en ATR por debajo de la entrada
-SIN_PERDER = 0.10           # a +10 % el stop sube a la entrada
+RIESGO = {"Buy": 0.01, "Overweight": 0.005}  # parte del capital que se pierde si salta el stop inicial
+MAX_EMPRESA = 0.20          # nunca más del 20 % del capital en una empresa
+STOP_ATR = 2.5              # stop inicial, en ATR (movimiento normal de un día de ESA empresa)
+SIN_PERDER_ATR = 5          # al ganar 5 ATR el stop sube a la entrada (ATR 2 % -> a +10 %)
 MARGEN_SIN_PERDER = 0.005   # (+0,5 % para cubrir costes)
-ESCALON = 0.20              # a +40 % asegura +20 %, a +60 % +40 %...
+ESCALON_ATR = 10            # al ganar 20 ATR asegura 10 ATR, a 30 asegura 20... (ATR 2 %: +40 % -> +20 %)
 ANALISIS_DIA = 3            # análisis de la IA como máximo por día (cuota gratis de Gemini)
 REPASO_DIAS = 7             # no repite el análisis de una empresa antes de 7 días
 NO_PERSEGUIR = 0.03         # no compra si abrió más de un 3 % por encima del precio analizado
 
-EMPRESAS = {
-    # EE. UU. (dólares)
-    "AAPL": "Apple", "MSFT": "Microsoft", "NVDA": "Nvidia", "AMZN": "Amazon", "GOOGL": "Google",
-    "META": "Meta", "JPM": "JPMorgan", "V": "Visa", "JNJ": "Johnson & Johnson", "UNH": "UnitedHealth",
-    "LLY": "Eli Lilly", "XOM": "ExxonMobil", "PG": "Procter & Gamble", "KO": "Coca-Cola", "COST": "Costco",
-    "WMT": "Walmart", "HD": "Home Depot", "CAT": "Caterpillar",
-    # Europa (euros)
-    "ASML.AS": "ASML", "SAP.DE": "SAP", "MC.PA": "LVMH", "SIE.DE": "Siemens", "ALV.DE": "Allianz",
-    "TTE.PA": "TotalEnergies", "SAN.PA": "Sanofi", "OR.PA": "L'Oréal", "AIR.PA": "Airbus",
-    "IBE.MC": "Iberdrola", "ITX.MC": "Inditex", "BBVA.MC": "BBVA",
-}
-TICKERS = list(EMPRESAS)
-EUROPA = {s for s in TICKERS if "." in s}
+import lista_30
+LISTA = os.path.join(HERE, "lista_30.json")
+# Lista fija de reserva (la primera, elegida a mano) por si aún no existe lista_30.json
+RESERVA = ["AAPL", "MSFT", "NVDA", "AMZN", "GOOGL", "META", "JPM", "V", "JNJ", "UNH", "LLY", "XOM", "PG", "KO",
+           "COST", "WMT", "HD", "CAT", "ASML.AS", "SAP.DE", "MC.PA", "SIE.DE", "ALV.DE", "TTE.PA", "SAN.PA",
+           "OR.PA", "AIR.PA", "IBE.MC", "ITX.MC", "BBVA.MC"]
+EMPRESAS = dict(lista_30.UNIVERSO)
+
+
+def lista():
+    """Las 30 que eligió la IA (lista_30.py, se renueva cada mes)."""
+    if os.path.exists(LISTA):
+        with open(LISTA, encoding="utf-8") as f:
+            return [e["ticker"] for e in json.load(f)["elegidas"] if e["ticker"] in EMPRESAS]
+    return RESERVA
+
+
+TICKERS = lista()
+EUROPA = {s for s in EMPRESAS if "." in s}
 
 ia.NOMBRE.update(EMPRESAS)
-ia.TIPO.update({s: "stock" for s in TICKERS})
-ia.TICKERS = TICKERS
+ia.TIPO.update({s: "stock" for s in EMPRESAS})
+ia.TICKERS = list(EMPRESAS)
 ia.RESUMEN = ("Último análisis del equipo de IAs por empresa. Cada día de bolsa analiza hasta 3 candidatas "
               "en tendencia alcista (o repasa una que ya tiene); solo compra con Buy u Overweight.")
+if os.path.exists(LISTA):
+    with open(LISTA, encoding="utf-8") as _f:
+        _l = json.load(_f)
+    ia.RESUMEN += (f" Lista de {len(_l['elegidas'])} empresas elegida por la IA el {_l['fecha'][:10]}: "
+                   + ", ".join(e["empresa"] for e in _l["elegidas"]) + ".")
 
 
-def datos():
+def datos(tickers):
     """Velas diarias de 1 año (precios reales, sin ajustar, como los ve el bróker) y el cambio EUR/USD."""
     import yfinance as yf
-    d = yf.download(TICKERS + ["EURUSD=X"], period="1y", interval="1d", auto_adjust=False,
+    d = yf.download(list(tickers) + ["EURUSD=X"], period="1y", interval="1d", auto_adjust=False,
                     progress=False, threads=False)
     hoy = datetime.now(ia.MADRID).date()
     fx = float(d["Close"]["EURUSD=X"].dropna().iloc[-1])
     out = {}
-    for s in TICKERS:
+    for s in tickers:
         try:
             o, h, l, c = (d[k][s] for k in ("Open", "High", "Low", "Close"))
         except KeyError:
@@ -152,12 +171,13 @@ def vender(st, s, precio, motivo, m, log):
 
 def nuevo_stop(p, m):
     """Stop que asegura ganancias según lo máximo que ha llegado a ganar la posición."""
-    g = p["max"] / p["entry"] - 1
+    a = p["atr"]                                   # ATR de la empresa al comprar
+    g = (p["max"] / p["entry"] - 1) / a            # lo máximo que ha ganado, en ATR
     st = p["stop"]
-    if g >= SIN_PERDER:
+    if g >= SIN_PERDER_ATR:
         st = max(st, p["entry"] * (1 + MARGEN_SIN_PERDER))
-    if g >= 2 * ESCALON:
-        st = max(st, p["entry"] * (1 + (math.floor(g / ESCALON + 1e-9) - 1) * ESCALON))
+    if g >= 2 * ESCALON_ATR:
+        st = max(st, p["entry"] * (1 + (math.floor(g / ESCALON_ATR + 1e-9) - 1) * ESCALON_ATR * a))
     return st
 
 
@@ -210,7 +230,8 @@ def ejecutar_pendientes(st, M, log=print):
             continue
         stop = m["px"] * (1 - STOP_ATR * m["atr"])
         eq = equity(st, M)
-        gasto = min(TAMANO[q["nota"]] * eq, st["cash"])
+        # tamaño según lo que se mueve la empresa: si salta el stop, pierde ~1 % del capital (0,5 % con Overweight)
+        gasto = min(RIESGO[q["nota"]] * eq / (STOP_ATR * m["atr"] + 2 * COST + 0.003), MAX_EMPRESA * eq, st["cash"])
         if gasto < 1:
             log(f"  {EMPRESAS[s]}: sin liquidez para comprar.")
             continue
@@ -219,8 +240,8 @@ def ejecutar_pendientes(st, M, log=print):
         st["cash"] -= gasto
         st["pos"][s] = dict(units=u, entry=fill, stop=round(stop, 4), max=fill, atr=round(m["atr"], 5), nota=q["nota"],
                             time=ahora(), coste_eur=gasto, valor_eur=gasto, stop_dia=hoy)
-        log(f"  COMPRA {EMPRESAS[s]:<18} a {fill:.2f} por {gasto:.2f} € ({q['nota']}); stop {stop:.2f} "
-            f"({-STOP_ATR * m['atr'] * 100:.1f} %), a +{SIN_PERDER * 100:.0f} % el stop sube a la entrada")
+        log(f"  COMPRA {EMPRESAS[s]:<18} a {fill:.2f} por {gasto:.2f} € ({q['nota']}, se mueve ±{m['atr'] * 100:.1f} % al día); "
+            f"stop {stop:.2f} ({-STOP_ATR * m['atr'] * 100:.1f} %), a +{SIN_PERDER_ATR * m['atr'] * 100:.0f} % el stop sube a la entrada")
 
 
 def preguntar(s, fecha, log):
@@ -259,7 +280,7 @@ def decidir(st, M, forzar=False, log=print):
             return True
         dias = (pd.Timestamp(hoy) - pd.Timestamp(ult)).days
         return dias >= REPASO_DIAS or st.get("vendidas", {}).get(s, "")[:10] > ult
-    cand = sorted([s for s, m in M.items() if s not in st["pos"] and s not in st["pendientes"] and alcista(m) and libre(s)],
+    cand = sorted([s for s, m in M.items() if s in TICKERS and s not in st["pos"] and s not in st["pendientes"] and alcista(m) and libre(s)],
                   key=lambda s: -M[s]["mom6"])
     tareas = [("entrada", s) for s in cand[:min(ANALISIS_DIA, max(0, huecos))]]
     # 3. Si sobra turno, repasa la posición que lleva más tiempo sin analizar
@@ -289,9 +310,9 @@ def decidir(st, M, forzar=False, log=print):
             fallos += 1
             continue
         an[s] = dict(dia=hoy, nota=nota)
-        if tipo == "entrada" and nota in TAMANO:
+        if tipo == "entrada" and nota in RIESGO:
             st["pendientes"][s] = dict(tipo="compra", nota=nota, dia=hoy, precio=m["cierre"])
-            log(f"  -> comprará {EMPRESAS[s]} al abrir su bolsa ({TAMANO[nota] * 100:.0f} % del capital).")
+            log(f"  -> comprará {EMPRESAS[s]} al abrir su bolsa (arriesgando el {RIESGO[nota] * 100:g} % del capital).")
         elif tipo == "repaso" and nota in ia.VENDER:
             st["pendientes"][s] = dict(tipo="venta", dia=hoy, motivo=f"IA: {nota}")
             log(f"  -> venderá {EMPRESAS[s]} al abrir su bolsa.")
@@ -311,11 +332,17 @@ def posiciones(st, M):
     return out
 
 
-def referencia(st, M):
-    """Comprar las 30 a partes iguales el primer día y no tocar nada: lo que la IA tiene que superar."""
+def referencia(st):
+    """Comprar las ~100 empresas del universo a partes iguales el primer día y no tocar nada: lo que la IA
+    (elegir las 30 y decidir cuándo entrar y salir) tiene que superar.  Se calcula una vez al día."""
+    import yfinance as yf
+    d = yf.download(list(EMPRESAS) + ["EURUSD=X"], period="5d", interval="1d", auto_adjust=False,
+                    progress=False, threads=False)["Close"].ffill().iloc[-1]
+    px = {s: float(d[s]) / (1.0 if s in EUROPA else float(d["EURUSD=X"])) for s in EMPRESAS
+          if s in d and d[s] == d[s]}
     if not st.get("referencia"):
-        st["referencia"] = {s: CAPITAL / len(M) / (m["px"] * m["fx"]) for s, m in M.items()}
-    return sum(u * M[s]["px"] * M[s]["fx"] for s, u in st["referencia"].items() if s in M)
+        st["referencia"] = {s: CAPITAL / len(px) / p for s, p in px.items()}
+    return sum(u * px.get(s, 0) for s, u in st["referencia"].items())
 
 
 def main():
@@ -323,11 +350,11 @@ def main():
     ap.add_argument("--decidir", action="store_true")
     ap.add_argument("--forzar", action="store_true")
     a = ap.parse_args()
+    st = load_state()
     try:
-        M = datos()
+        M = datos(dict.fromkeys(TICKERS + list(st["pos"])))
     except Exception as e:
         sys.exit(f"Error al descargar precios: {e}")
-    st = load_state()
 
     vigilar(st, M)
     if a.decidir:
@@ -339,19 +366,25 @@ def main():
 
     hoy = str(datetime.now(ia.MADRID).date())
     eq = equity(st, M)
-    ref = referencia(st, M)
     if st.get("last_bar") != hoy:
+        try:
+            st["comparar_con"] = dict(comprar_las_100=round(referencia(st), 2), fecha=hoy)
+        except Exception as e:
+            print(f"No se pudo calcular la referencia: {e}")
         ia.append_csv(EQUITY, dict(fecha=hoy, capital=round(eq, 2), liquidez=round(st["cash"], 2),
-                                   posiciones=len(st["pos"]), comprar_las_30=round(ref, 2)))
+                                   posiciones=len(st["pos"]),
+                                   comprar_las_100=st.get("comparar_con", {}).get("comprar_las_100")))
         st["last_bar"] = hoy
+    ref = st.get("comparar_con", {}).get("comprar_las_100")
     st["positions"] = posiciones(st, M)
     st["prices"] = {EMPRESAS[s]: M[s]["px"] * M[s]["fx"] for s in st["pos"] if s in M}
-    st["comparar_con"] = dict(comprar_las_30=round(ref, 2), bot=round(eq, 2))
     st["actualizado"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
     with open(STATE, "w") as f:
         json.dump(st, f, indent=2, default=str)
-    print(f"Capital simulado (agente IA 30 acciones): {eq:.2f} €  | comprar las 30 y no tocar: {ref:.2f} €")
+    print(f"Capital simulado (agente IA 30 acciones): {eq:.2f} €  | comprar las ~100 y no tocar: {ref} €")
     for s, p in st["pos"].items():
+        if s not in TICKERS:
+            print(f"  ({EMPRESAS[s]} ya no está en la lista de la IA: se queda con sus stops, sin recompras)")
         m = M.get(s)
         if m:
             print(f"  {EMPRESAS[s]:<18} {(m['px'] / p['entry'] - 1) * 100:+.1f} %  stop {p['stop']:.2f} "

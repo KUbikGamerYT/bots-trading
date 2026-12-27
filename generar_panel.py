@@ -86,13 +86,14 @@ BOTS = [
          ret_anual=0.0, dd=-0.15, experimento=True, moneda="€", activo="Operación", inicial=1000.0),
     dict(id="ia_30", nombre="Agente IA · 30 acciones con stops (€)", estado="estado_bot_ia_30.json",
          capital="capital_ia_30.csv", ops="operaciones_ia_30.csv", registro="registro_bot_ia_30.txt",
-         esperado="EXPERIMENTO, solo acciones: 30 empresas grandes de EE. UU. y Europa. Un filtro deja solo las que van "
-                  "en tendencia alcista y, cada día de bolsa, la IA analiza hasta 3 antes de entrar: compra solo con Buy "
-                  "(20 % del capital) u Overweight (10 %), máximo 5 a la vez. Stop desde el principio a 2,5 veces lo que "
-                  "se mueve la empresa en un día normal. Asegura ganancias: a +10 % el stop sube a la entrada (ya no "
-                  "pierde) y a +40 % asegura +20 % (y así cada 20 %). Vende también si la tendencia se rompe o la IA lo "
-                  "desaconseja, y puede volver a entrar si un análisis nuevo lo aprueba. Tiene que superar a comprar las "
-                  "30 y no tocar nada. SIN BACKTEST posible de la IA. No cuenta en la cartera combinada.",
+         esperado="EXPERIMENTO, solo acciones. Cada mes la IA elige, entre 100 empresas grandes de EE. UU. y Europa, "
+                  "las 30 con mejor futuro. De esas, un filtro deja las que van en tendencia alcista y cada día de bolsa "
+                  "la IA analiza hasta 3 antes de entrar: compra solo con Buy u Overweight, máximo 5 a la vez. Cada "
+                  "empresa con su propio riesgo según lo que se mueve en un día normal (ATR): stop a 2,5 veces ese "
+                  "movimiento y tamaño para perder ~1 % del capital si salta (máx. 20 % por empresa). Asegura "
+                  "ganancias: al ganar 5 veces su movimiento normal el stop sube a la entrada, y luego asegura por "
+                  "escalones. Vende si la tendencia se rompe o la IA lo desaconseja; puede volver a entrar. Tiene que "
+                  "superar a comprar las 100 y no tocar nada. SIN BACKTEST posible de la IA. No cuenta en la cartera.",
          ret_anual=0.0, dd=-0.20, experimento=True, moneda="€", activo="Empresa"),
 ]
 
