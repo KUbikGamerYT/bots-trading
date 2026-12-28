@@ -17,7 +17,7 @@
     }
   },
   "positions": {},
-  "last_bar": "2026-12-28",
+  "last_bar": "2026-12-29",
   "start": "2026-12-27T13:10:31.997093+00:00",
   "referencia": {
     "AAPL": 0.3088100541387483,
@@ -123,12 +123,12 @@
   },
   "referencia_fondo": 75.72315754104945,
   "comparar_con": {
-    "fondo_mundial": 10000.0,
-    "comprar_las_100": 9982.92,
-    "fecha": "2026-12-28"
+    "fondo_mundial": 10020.45,
+    "comprar_las_100": 9998.31,
+    "fecha": "2026-12-29"
   },
   "prices": {},
-  "actualizado": "2026-12-28T22:08:22+00:00",
+  "actualizado": "2026-12-28T23:08:23+00:00",
   "analisis": {
     "resumen": "\u00daltimo an\u00e1lisis del equipo de IAs por empresa. Cada d\u00eda de bolsa analiza hasta 3 candidatas en tendencia alcista (o repasa una que ya tiene); solo compra con Buy u Overweight. Lista de 30 empresas elegida por la IA el 2026-12-27: Microsoft, Nvidia, Broadcom, ASML, SAP, Salesforce, Meta, Deutsche Telekom, Eli Lilly, Thermo Fisher, AbbVie, Sanofi, Visa, Mastercard, BlackRock, JPMorgan, Munich Re, Caterpillar, Union Pacific, Siemens, Schneider Electric, Lockheed Martin, Rheinmetall, Inditex, Ferrari, Coca-Cola, Costco, ExxonMobil, TotalEnergies, Linde.",
     "filas": [
