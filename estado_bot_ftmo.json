@@ -2,7 +2,7 @@
   "start": "2026-12-21T09:43:28.352089+00:00",
   "cobrado": 0.0,
   "cobros": 0,
-  "ultima_vela": "2026-12-28T15:30:00+00:00",
+  "ultima_vela": "2026-12-28T16:30:00+00:00",
   "fase": 1,
   "balance": 9998.215790369833,
   "positions": {
@@ -28,7 +28,13 @@
       "motivo": "IA: Sell (2026-12-21)"
     }
   },
-  "pendientes": {},
+  "pendientes": {
+    "SPY": {
+      "nota": "Overweight",
+      "fecha": "2026-12-27",
+      "desde": "2026-12-28T17:41:38+00:00"
+    }
+  },
   "inicio_fase": "2026-12-21",
   "dias_op": [
     "2026-12-21",
@@ -84,23 +90,23 @@
     }
   },
   "vistas": {
-    "BTC-USD": "2026-12-26 Hold",
-    "SPY": "2026-12-26 Hold",
-    "GLD": "2026-12-26 Hold",
-    "ETH-USD": "2026-12-26 Hold",
+    "BTC-USD": "2026-12-27 Hold",
+    "SPY": "2026-12-27 Overweight",
+    "GLD": "2026-12-27 Hold",
+    "ETH-USD": "2026-12-27 Hold",
     "QQQ": "2026-12-24 Hold",
     "EWG": "2026-12-24 Hold",
     "USO": "2026-12-24 Hold",
     "FXE": "2026-12-24 Hold"
   },
   "prices": {
-    "QQQ": 675.8989868164062,
-    "SPY": 737.239990234375,
+    "QQQ": 675.780029296875,
+    "SPY": 737.260009765625,
     "FXE": 98.48999786376953
   },
   "cash": 14633.809582485754,
   "analisis": {
-    "fecha": "2026-12-28T16:52:58+00:00",
+    "fecha": "2026-12-28T17:41:38+00:00",
     "filas": [
       [
         "Situaci\u00f3n",
@@ -120,17 +126,17 @@
       [
         "Bitcoin",
         "cerca",
-        "Sin posici\u00f3n. \u00daltima nota de la IA: Hold (cierre del 2026-12-26).\n\n**Rating**: Hold **Executive Summary**: Mantener la asignaci\u00f3n actual en BTC-USD sin realizar movimientos adicionales. Se recomienda vigilar de cerca la resistencia de la banda superior de Bollinger en $50,516 o la p\u00e9rdida del soporte en la banda media cerca de $47,013 antes de reevaluar la exposici\u00f3n. **Investment Thesis**: El debate refleja un escenario equilibrado donde la recuperaci\u00f3n t\u00e1ctica "
+        "Sin posici\u00f3n. \u00daltima nota de la IA: Hold (cierre del 2026-12-27).\n\n**Rating**: Hold **Executive Summary**: Mantener la asignaci\u00f3n actual en BTC-USD sin incrementar la exposici\u00f3n neta, operando de forma estrictamente t\u00e1ctica ante la divergencia entre el rebote a corto plazo y la resistencia macroecon\u00f3mica. Se recomienda vigilar la zona de $50,700 - $51,000 USD para posibles tomas de beneficios parciales y mantener un stop-loss protector ajustado. **Investment Thes"
       ],
       [
         "Ethereum",
         "cerca",
-        "Sin posici\u00f3n. \u00daltima nota de la IA: Hold (cierre del 2026-12-26).\n\n**Rating**: Hold\n\n**Executive Summary**: Mantener la asignaci\u00f3n actual en ETH-USD sin incrementar ni reducir exposici\u00f3n. Esperar una confirmaci\u00f3n direccional clara tras el periodo festivo, monitoreando de cerca la resistencia de la SMA de 50 periodos en 1649.57 USD y el soporte din\u00e1mico de la EMA de 10 periodos en 1534.07 USD.\n\n**Investment Thesis**: El debate refleja un equilibrio entre el optimismo t\u00e9cnico de corto plazo impulsado por el analista agresivo \u2014se\u00f1alando un RSI en 52.33, divergencia positiva en el MACD (31.34) y la defensa de la EMA de 10 periodos en 1534.07 USD\u2014 y la prudencia estructural defendida por los analistas conservador y neutral. Estos \u00faltimos advierten correctamente sobre la tendencia bajista macroecon\u00f3mica dominante con el precio operando muy por debajo de la SMA de 200 periodos (2034.94 USD), un volumen contra\u00eddo por las festividades de 5,589 millones de d\u00f3lares y riesgos latentes como incidentes de ciberseguridad y pausas de compras de tesorer\u00edas. Dado que el precio actual en 1578.08 USD se encuentra atrapado entre estas fuerzas contrapuestas y sin una profundidad institucional s\u00f3lida debido a la liquidez festiva, la evidencia permanece equilibrada. Lo que cambiar\u00eda esta postura de espera ser\u00eda una ruptura confirmada por encima de la media de 50 periodos (1649.57 USD) o una p\u00e9rdida del soporte din\u00e1mico a corto plazo.\n\n**Price Target**: not provided\n\n**Time Horizon**: 3-6 months"
+        "Sin posici\u00f3n. \u00daltima nota de la IA: Hold (cierre del 2026-12-27).\n\n**Rating**: Hold\n\n**Executive Summary**: Mantener la asignaci\u00f3n actual de ETH-USD sin realizar compras ni ventas adicionales, operando en un rango neutral entre $1,540 y $1,615. El horizonte de inversi\u00f3n se sit\u00faa a corto plazo de 1 a 3 meses, condicionado a la evoluci\u00f3n de la liquidez estacional de fin de a\u00f1o. Se establece un stop loss estricto en $1,475.00 para proteger el capital frente a la persistente tendencia bajista macro.\n\n**Investment Thesis**: La decisi\u00f3n de mantener una postura de Hold se fundamenta en un an\u00e1lisis equilibrado de fuerzas contrapuestas que no permite inclinar la balanza de manera definitiva hacia una compra o venta agresiva. Por un lado, el argumento alcista destaca la resiliencia t\u00e9cnica del rebote desde los m\u00ednimos de diciembre, superando la EMA de 10 periodos ($1,541.97), un RSI neutral en 52.28 y un MACD positivo (+29.48), adem\u00e1s de s\u00f3lidos catalizadores a largo plazo como la migraci\u00f3n de Scroll (SCR) y las stablecoins institucionales (JPYSC) de cara a enero de 2027. Por otro lado, el bando conservador y neutral advierte con raz\u00f3n que la tendencia estructural de mayor plazo sigue siendo bajista, ya que el precio actual de $1,577.55 cotiza holgadamente por debajo de la SMA de 50 periodos ($1,636.39) y de la media de 200 periodos ($2,034.72), situ\u00e1ndose cerca de la Banda Superior de Bollinger en un contexto de baja liquidez estacional y recientes riesgos de seguridad en dApps. Dado que la evidencia de corto plazo y el riesgo macroecon\u00f3mico se contrarrestan mutuamente, la postura m\u00e1s prudente y objetiva es la inacci\u00f3n t\u00e1ctica. Lo que cambiar\u00eda esta tesis y justificar\u00eda un cambio hacia una postura de compra (Buy) ser\u00eda una ruptura clara y con volumen por encima de la SMA de 50 periodos, mientras que una vulneraci\u00f3n del soporte cr\u00edtico en $1,475.00 obligar\u00eda a reevaluar la exposici\u00f3n a la baja.\n\n**Price Target**: not provided\n\n**Time Horizon**: 1-3 months"
       ],
       [
         "S&P 500",
         "cartera",
-        "Comprado desde 2026-12-22 16:30 a 728.59, stop 704.89. \u00daltima nota de la IA: Hold (cierre del 2026-12-26).\n\n**Rating**: Hold **Executive Summary**: Mantener la exposici\u00f3n actual en SPY sin incrementar nuevas posiciones (0% de asignaci\u00f3n adicional). Evitar ejecutar la propuesta de compra hasta que el \u00edndice confirme una ruptura decisiva de la resistencia superior o se disipen los riesgos de correcci\u00f3n macroecon\u00f3mica. **Investment Thesis**: El debate presenta tensiones claras entre la resiliencia t\u00e9cnica "
+        "Comprado desde 2026-12-22 16:30 a 728.59, stop 704.89. \u00daltima nota de la IA: Overweight (cierre del 2026-12-27).\n\n**Rating**: Overweight **Executive Summary**: Initiate gradual exposure in SPY using a tactical allocation of 2% to 5% to capture ongoing technical momentum. Execute scale-in purchases near the current market price of ~740.23, utilizing a protective stop-loss at 728.35 and targeting the upper Bollinger Band near 752.20 over a 3-6 month horizon. **Investment Thesis**: The investment thesis is drive"
       ],
       [
         "Nasdaq 100",
@@ -145,7 +151,7 @@
       [
         "Oro",
         "cerca",
-        "Sin posici\u00f3n. \u00daltima nota de la IA: Hold (cierre del 2026-12-26).\n\n**Rating**: Hold **Executive Summary**: Mantener la exposici\u00f3n actual en GLD sin realizar nuevas compras ni recortes. Esperar una confirmaci\u00f3n t\u00e9cnica m\u00e1s s\u00f3lida de cambio de tendencia o una ruptura clara de las resistencias en 337.62 antes de modificar el tama\u00f1o de la posici\u00f3n. Horizonte temporal indefinido sujeto a la evoluci\u00f3n macroecon\u00f3mica y de precios. **Investment Thesis**: El an\u00e1lisis pond"
+        "Sin posici\u00f3n. \u00daltima nota de la IA: Hold (cierre del 2026-12-27).\n\n**Rating**: Hold - **Executive Summary**: Se mantiene la recomendaci\u00f3n de **Hold** sobre **GLD**. La postura prudente prevalece ante la combinaci\u00f3n de una tendencia bajista de fondo \u2014con el precio cotizando muy por debajo de sus medias m\u00f3viles de 50 d\u00edas (351.67) y 200 d\u00edas (390.58)\u2014 y la ausencia de una confirmaci\u00f3n clara de un giro en el ciclo monetario de la Fed. Aunque existen argumentos s\u00f3lid"
       ],
       [
         "Petr\u00f3leo",
@@ -160,6 +166,6 @@
     ],
     "resumen": "Prueba FTMO de 10.000 $ con las notas del equipo de IAs en 8 activos (compra con Buy/Overweight, corto con Sell, cierra con Underweight). Sin backtest posible."
   },
-  "last_bar": "2026-12-28 15:30",
-  "actualizado": "2026-12-28T16:52:58+00:00"
+  "last_bar": "2026-12-28 16:30",
+  "actualizado": "2026-12-28T17:41:38+00:00"
 }

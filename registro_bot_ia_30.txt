@@ -170,3 +170,5 @@ En tendencia alcista: 10 de 30 empresas. Huecos libres: 10.
   fallo con gemini-3.8-flash: HTTPError HTTP Error 503: Service Unavailable
   -> NO compra Mastercard: la segunda opinión encontró un motivo serio: La acción acumula una subida del 37% en seis meses y cotiza al borde de la resistencia de 690 $ sin aportar un precio objetivo que demuestre potencial alcista.
 Capital simulado (agente IA 30 acciones): 10000.00 €  | fondo MSCI World con el mismo dinero: 10000.0 €
+--- 28/12/2026 18:42
+Capital simulado (agente IA 30 acciones): 10000.00 €  | fondo MSCI World con el mismo dinero: 10000.0 €
