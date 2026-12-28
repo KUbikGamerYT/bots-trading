@@ -1,6 +1,3 @@
---- 24/12/2026 15:14 DECISIÓN DIARIA
-Reddit RSS fetch failed for r/Bitcoin+CryptoCurrency+CryptoMarkets · BTC: HTTP Error 404: Not Found
-Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
 Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
 Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
 Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
@@ -598,3 +595,6 @@ Capital simulado (agente IA): 105.35 €
 --- 28/12/2026 08:08
 Capital simulado (agente IA): 105.32 €
   S&P 500  valor 34.83 €  (+6.4 %)
+--- 28/12/2026 08:23
+Capital simulado (agente IA): 105.35 €
+  S&P 500  valor 34.86 €  (+6.5 %)
