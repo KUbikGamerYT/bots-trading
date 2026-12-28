@@ -84,3 +84,5 @@ Capital simulado (agente IA 30 acciones): 10000.00 €  | fondo MSCI World con e
 Capital simulado (agente IA 30 acciones): 10000.00 €  | fondo MSCI World con el mismo dinero: 10000.0 €
 --- 28/12/2026 11:08
 Capital simulado (agente IA 30 acciones): 10000.00 €  | fondo MSCI World con el mismo dinero: 10000.0 €
+--- 28/12/2026 11:23
+Capital simulado (agente IA 30 acciones): 10000.00 €  | fondo MSCI World con el mismo dinero: 10000.0 €
