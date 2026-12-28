@@ -1,6 +1,3 @@
-           **Rating**: Underweight **Executive Summary**: Reducir la exposición en GLD en un 50% respecto a una asignación estándar mediante una posición corta táctica. Se establece una entrada en el precio actual de 331.31, protegiendo con un stop loss en 344.
-Capital simulado (agente IA): 105.01 €
-  S&P 500  valor 34.51 €  (+5.4 %)
 --- 24/12/2026 15:42
 Capital simulado (agente IA): 105.20 €
   S&P 500  valor 34.71 €  (+6.0 %)
@@ -596,5 +593,8 @@ Capital simulado (agente IA): 105.35 €
 Capital simulado (agente IA): 105.37 €
   S&P 500  valor 34.88 €  (+6.5 %)
 --- 28/12/2026 09:55
+Capital simulado (agente IA): 105.37 €
+  S&P 500  valor 34.88 €  (+6.5 %)
+--- 28/12/2026 10:08
 Capital simulado (agente IA): 105.37 €
   S&P 500  valor 34.88 €  (+6.5 %)
