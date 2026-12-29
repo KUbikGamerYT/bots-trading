@@ -1,5 +1,3 @@
---- 25/12/2026 04:07
-Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 10,056.08 $, intento 1
 --- 25/12/2026 04:09
 Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 10,056.08 $, intento 1
 --- 25/12/2026 05:07
@@ -598,3 +596,5 @@ Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 10,072.28 $, intento 1
 --- 29/12/2026 18:55
   CIERRA CORTO Euro/dólar     a 98.22  resultado +58.74 $ (IA: Underweight (2026-12-28))
 Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 10,075.85 $, intento 1
+--- 29/12/2026 19:07
+Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 10,073.23 $, intento 1
