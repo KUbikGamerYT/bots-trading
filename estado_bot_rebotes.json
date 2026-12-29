@@ -11,11 +11,11 @@
   "last_bar": "2026-12-28",
   "start": "2026-11-12T19:38:36.588794+00:00",
   "prices": {
-    "TLT": 74.61892630179426
+    "TLT": 74.67468774016012
   },
-  "actualizado": "2026-12-29T02:29:58+00:00",
+  "actualizado": "2026-12-29T03:08:16+00:00",
   "analisis": {
-    "fecha": "2026-12-29T02:29:58+00:00",
+    "fecha": "2026-12-29T03:08:16+00:00",
     "filas": [
       [
         "Bonos EE.UU. 20+",
@@ -25,22 +25,22 @@
       [
         "S&P 500",
         "no",
-        "Tendencia alcista, pero RSI(2) 74: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
+        "Tendencia alcista, pero RSI(2) 63: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
       ],
       [
         "Nasdaq 100",
         "no",
-        "Tendencia alcista, pero RSI(2) 67: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
+        "Tendencia alcista, pero RSI(2) 54: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
       ],
       [
         "Peque\u00f1as EE.UU.",
         "no",
-        "Tendencia alcista, pero RSI(2) 63: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
+        "Tendencia alcista, pero RSI(2) 47: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
       ],
       [
         "Desarrollados ex-EE.UU.",
         "no",
-        "Tendencia alcista, pero RSI(2) 79: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
+        "Tendencia alcista, pero RSI(2) 58: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
       ],
       [
         "Emergentes",
