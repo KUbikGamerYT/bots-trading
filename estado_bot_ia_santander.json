@@ -32,22 +32,22 @@
     }
   },
   "last_bar": "2026-12-29",
-  "ultima_nota": "Hold",
+  "ultima_nota": "Overweight",
   "start": "2026-12-21T19:44:45.762914+00:00",
   "prices": {
     "SAN.MC": 10.739999771118164
   },
-  "actualizado": "2026-12-29T00:08:05+00:00",
+  "actualizado": "2026-12-29T00:32:28+00:00",
   "analisis": {
     "resumen": "\u00daltimo an\u00e1lisis del equipo de IAs sobre Banco Santander (dos veces cada d\u00eda de bolsa: antes de abrir y por la tarde).",
     "filas": [
       [
         "Santander",
         "cartera",
-        "Nota de la IA: Hold (no toca nada). An\u00e1lisis del 2026-12-28 (tarde):\n\n**Rating**: Hold\n\n**Executive Summary**: Mantener la posicion actual en SAN.MC sin realizar modificaciones en la asignacion de capital. Se recomienda vigilar el soporte clave en la EMA de 10 sesiones (10.5258 EUR) y el stop-loss en 10.25 EUR, esperando una ruptura confirmada por volumen por encima de la media movil de 50 sesiones (10.7299 EUR). El horizonte temporal sugerido es de 3 a 6 meses.\n\n**Investment Thesis**: Tras analizar los argumentos de los analistas, la evidencia se mantiene en un punto de equilibrio entre los factores fundamentales positivos y las restricciones tecnicas de resistencia. Por un lado, el analisis fundamental respalda a Banco Santander (SAN.MC) gracias a una solida ejecucion hacia 2026, expectativas de estabilidad de tipos del BCE con una probabilidad del 94% para febrero de 2027, un RSI neutral en 52.81 y un giro positivo en el histograma MACD (0.0626). Por otro lado, la realidad tecnica impone cautela ya que la cotizacion continua bloqueada por debajo de la media movil de 200 sesiones en 11.2071 EUR y testeando la resistencia dinamica de la 50 SMA en 10.7299 EUR, con una volatilidad comprimida reflejada en un ATR de 0.2356 EUR. Dado que los argumentos alcistas y conservadores se contrarrestan al encontrarse el precio en un rango lateral sin confirmacion de volumen, la postura neutral de mantener es la mas prudente para proteger el patrimonio y evitar trampas de liquidez. Lo que cambiaria esta tesis seria una ruptura clara y confirmada por volumen de la resistencia de la 50 SMA o una perdida del soporte de 10.25 EUR.\n\n**Price Target**: not provided\n\n**Time Horizon**: 3-6 months"
+        "Nota de la IA: Overweight (compra / mantiene su parte). An\u00e1lisis del 2026-12-24 (ma\u00f1ana):\n\n**Rating**: Overweight\n\n**Executive Summary**: Se recomienda una postura Overweight sobre SAN.MC, acumulando de forma gradual en el entorno de los 10.74 EUR. Se aconseja una asignaci\u00f3n inicial controlada de 0.75x, escalando la posici\u00f3n si se supera la media m\u00f3vil de 50 sesiones (10.75 EUR) hacia el objetivo de 11.20 EUR, mientras se protege el riesgo con un stop-loss en 10.25 EUR.\n\n**Investment Thesis**: El caso alcista gana peso gracias a la s\u00f3lida generaci\u00f3n de caja de SAN.MC, que proyecta superar los 15.000 millones de euros en beneficio subyacente para 2026 y un fuerte compromiso con el dividendo, respaldado adem\u00e1s por indicadores t\u00e9cnicos de corto plazo como un RSI neutral-alcista en 53.90 y un MACD positivo que confirman la atenuaci\u00f3n de la presi\u00f3n vendedora. Aunque la cotizaci\u00f3n se mantiene por debajo de la media m\u00f3vil de 200 sesiones (11.20 EUR), lo que impide calificar la operaci\u00f3n como un 'Buy' rotundo, los fundamentales operativos y la estabilidad del soporte din\u00e1mico justifican incrementar la exposici\u00f3n de manera constructiva y fraccionada.\n\n**Price Target**: 11.2\n\n**Time Horizon**: 3-6 months"
       ]
     ],
-    "fecha": "2026-12-28T17:21:55+00:00"
+    "fecha": "2026-12-29T00:32:28+00:00"
   },
   "turnos_hechos": [
     "2026-12-21 tarde",
@@ -55,8 +55,9 @@
     "2026-12-23 tarde",
     "2026-12-24 tarde",
     "2026-12-25 ma\u00f1ana",
-    "2026-12-28 tarde"
+    "2026-12-28 tarde",
+    "2026-12-29 ma\u00f1ana"
   ],
-  "ultima_decision": "2026-12-28T17:21:55+00:00",
+  "ultima_decision": "2026-12-29T00:32:28+00:00",
   "n_ops": 1
 }

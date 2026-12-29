@@ -128,10 +128,20 @@
     "fecha": "2026-12-29"
   },
   "prices": {},
-  "actualizado": "2026-12-29T00:08:09+00:00",
+  "actualizado": "2026-12-29T01:31:20+00:00",
   "analisis": {
     "resumen": "\u00daltimo an\u00e1lisis del equipo de IAs por empresa. Cada d\u00eda de bolsa analiza hasta 3 candidatas en tendencia alcista (o repasa una que ya tiene); solo compra con Buy u Overweight. Lista de 30 empresas elegida por la IA el 2026-12-27: Microsoft, Nvidia, Broadcom, ASML, SAP, Salesforce, Meta, Deutsche Telekom, Eli Lilly, Thermo Fisher, AbbVie, Sanofi, Visa, Mastercard, BlackRock, JPMorgan, Munich Re, Caterpillar, Union Pacific, Siemens, Schneider Electric, Lockheed Martin, Rheinmetall, Inditex, Ferrari, Coca-Cola, Costco, ExxonMobil, TotalEnergies, Linde.",
     "filas": [
+      [
+        "Meta",
+        "no",
+        "Nota de la IA: ERROR (error: se reintenta ma\u00f1ana). An\u00e1lisis del 2026-12-24:\n\nGoogleRateLimitError: Error calling model 'gemini-3.5-flash-lite' (RESOURCE_EXHAUSTED): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do"
+      ],
+      [
+        "Visa",
+        "no",
+        "Nota de la IA: ERROR (error: se reintenta ma\u00f1ana). An\u00e1lisis del 2026-12-24:\n\nGoogleRateLimitError: Error calling model 'gemini-3.5-flash-lite' (RESOURCE_EXHAUSTED): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do"
+      ],
       [
         "Mastercard",
         "si",
@@ -143,13 +153,18 @@
         "Nota de la IA: Overweight (compra / mantiene su parte). An\u00e1lisis del 2026-12-24:\n\n**Rating**: Overweight\n\n**Executive Summary**: Se recomienda sobreponderar TMO abriendo una posici\u00f3n inicial del 75% al precio de mercado de 728.27 USD y completando el 25% restante mediante correcciones t\u00e1cticas hacia la EMA de 10 d\u00edas (709.77 USD) o SMA de 50 d\u00edas (694.83 USD). Se establece un stop loss estricto en 694.50 USD y un objetivo de toma de beneficios en 755.00 USD con un horizonte temporal de mediano plazo.\n\n**Investment Thesis**: La tesis alcista respaldada por el analista agresivo y el plan del Research Manager se impone con mayor solidez gracias a la tendencia t\u00e9cnica favorable, el MACD con aceleraci\u00f3n positiva (histograma en 4.03), el RSI en 61.62 y fundamentales operativos robustos como la expansi\u00f3n del Americas NanoPort y la inclusi\u00f3n en el Russell Top 50. Aunque los analistas conservador y neutral advierten sobre la volatilidad (ATR de 18.40) y los riesgos de valoraci\u00f3n en m\u00e1ximos de 52 semanas, la postura defensiva pura carece de justificaci\u00f3n frente al fuerte impulso institucional. La estrategia equilibrada de tramos y el stop loss anclado en 694.50 USD mitigan adecuadamente los riesgos de retroceso sin perder el potencial de apreciaci\u00f3n hacia el valor razonable estimado en 766.01 USD. Lo que cambiar\u00eda esta tesis ser\u00eda una ruptura sostenida por debajo de la SMA de 50 d\u00edas y un cambio de tendencia macroecon\u00f3mica en el gasto biotecnol\u00f3gico.\n\n**Price Target**: 755.0\n\n**Time Horizon**: 3-6 meses"
       ],
       [
+        "Lockheed Martin",
+        "no",
+        "Nota de la IA: ERROR (error: se reintenta ma\u00f1ana). An\u00e1lisis del 2026-12-24:\n\nGoogleRateLimitError: Error calling model 'gemini-3.5-flash-lite' (RESOURCE_EXHAUSTED): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do"
+      ],
+      [
         "Sanofi",
         "cerca",
         "Nota de la IA: Hold (no toca nada). An\u00e1lisis del 2026-12-24:\n\n**Rating**: Hold\n\n**Executive Summary**: Mantener la posici\u00f3n actual en SAN.PA sin realizar nuevas compras a los niveles de precios actuales de 100.80 EUR debido a los riesgos de sobrecompra a corto plazo. Esperar a un retroceso t\u00e1ctico hacia la zona de la EMA de 10 periodos (aprox. 98.83 EUR) o soporte inferior antes de reevaluar un incremento de exposici\u00f3n, con un stop loss estructurado en los 96.00 EUR.\n\n**Investment Thesis**: La tesis neutral y conservadora se impone al sopesar la evidencia t\u00e9cnica a corto plazo frente a los s\u00f3lidos fundamentos a largo plazo de Sanofi (SAN.PA). Si bien el analista agresivo destaca catalizadores clave como la aprobaci\u00f3n regulatoria de Dupixent en Jap\u00f3n y una estructura alcista con el precio cotizando por encima de las medias m\u00f3viles de 50 y 200 periodos, los indicadores de impulso y volatilidad se\u00f1alan un agotamiento inminente. Espec\u00edficamente, el RSI se sit\u00faa en 69.62 al borde de la sobrecompra, el precio roza la Banda de Bollinger superior (101.41 EUR) y el histograma MACD muestra un valor negativo (macdh = -0.46), lo que evidencia una desaceleraci\u00f3n temporal del impulso comprador. Comprar de manera agresiva en los m\u00e1ximos actuales expone la cartera a una correcci\u00f3n t\u00e1ctica de digesti\u00f3n de beneficios. Por tanto, la postura de mantener es la m\u00e1s adecuada para preservar capital, a la espera de un pullback saludable que confirme la continuidad del rally estructural antes de realizar nuevas incorporaciones.\n\n**Price Target**: 104.5\n\n**Time Horizon**: 3-6 meses"
       ]
     ],
-    "fecha": "2026-12-28T17:37:31+00:00"
+    "fecha": "2026-12-29T01:31:20+00:00"
   },
   "decidido_dia": "2026-12-28",
-  "ultima_decision": "2026-12-28T17:40:46+00:00"
+  "ultima_decision": "2026-12-29T01:31:20+00:00"
 }

@@ -598,3 +598,32 @@ Capital simulado (agente IA): 105.31 €
 --- 29/12/2026 01:08
 Capital simulado (agente IA): 105.30 €
   S&P 500  valor 34.81 €  (+6.3 %)
+--- 29/12/2026 01:15 DECISIÓN DIARIA
+Reddit RSS fetch failed for r/Bitcoin+CryptoCurrency+CryptoMarkets · BTC: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · SPY: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · GLD: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Decisión diaria: Bitcoin (cierre del 2026-12-28), S&P 500 (cierre del 2026-12-28), Oro (cierre del 2026-12-28)
+  Bitcoin   nota de la IA: Hold
+           **Rating**: Hold **Executive Summary**: Mantener la posición actual en BTC-USD sin realizar nuevas incorporaciones de capital ni cierres forzados. Se recomienda conservar el tamaño actual de la cartera y esperar una ruptura clara de las Bandas de Bol
+  S&P 500   nota de la IA: Overweight
+           **Rating**: Overweight **Executive Summary**: Inicie una acumulación gradual de SPY aprovechando los retrocesos hacia la zona de soporte técnico entre $735.83 y $726.85. Utilice un tamaño de posición reducido para mitigar la volatilidad actual, estab
+  Oro       nota de la IA: Underweight
+           **Rating**: Underweight **Executive Summary**: Adoptar una postura de subponderación en GLD reduciendo gradualmente la exposición actual mediante salidas escalonadas en rebotes técnicos. Implementar un estricto control de riesgo utilizando el ATR de 
+Capital simulado (agente IA): 105.30 €
+  S&P 500  valor 34.80 €  (+6.3 %)
