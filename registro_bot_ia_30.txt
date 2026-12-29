@@ -301,3 +301,35 @@ Capital simulado (agente IA 30 acciones): 10000.00 €  | fondo MSCI World con e
 Capital simulado (agente IA 30 acciones): 10000.00 €  | fondo MSCI World con el mismo dinero: 10020.45 €
 --- 29/12/2026 16:08
 Capital simulado (agente IA 30 acciones): 10000.00 €  | fondo MSCI World con el mismo dinero: 10020.45 €
+--- 29/12/2026 16:29 DECISIÓN DIARIA
+Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · V: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · META: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · LMT: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+En tendencia alcista: 11 de 30 empresas. Huecos libres: 10.
+  Analiza Visa (posible entrada), cierre del 2026-12-28, 6 meses +31 %
+  Visa               nota de la IA: Overweight
+           **Rating**: Overweight **Executive Summary**: Acumular gradualmente posiciones en V utilizando retrocesos tácticos hacia la banda media de Bollinger o la EMA de 10 días para evitar la persecución de precios en máximos históricos. Se sugiere asignar u
+  fallo con gemini-3.8-flash: HTTPError HTTP Error 503: Service Unavailable
+  fallo con gemini-3.8-flash: HTTPError HTTP Error 503: Service Unavailable
+  -> NO compra Visa: la segunda opinión encontró un motivo serio: Visa enfrenta un riesgo regulatorio severo por la demanda antimonopolio del Departamento de Justicia de EE. UU. y la cotización muestra sobrecompra extrema cerca de máximos históricos.
+  Analiza Meta (posible entrada), cierre del 2026-12-28, 6 meses +30 %
+  Meta               nota de la IA: Hold
+           **Rating**: Hold **Executive Summary**: Mantener la posicion actual en META sin realizar nuevas compras ni ventas. La estrategia consiste en conservar el capital y monitorear la resistencia superior de la Banda de Bollinger en $752.28 y la media movi
+  Analiza Lockheed Martin (posible entrada), cierre del 2026-12-28, 6 meses +24 %
+  Lockheed Martin    nota de la IA: Overweight
+           **Rating**: Overweight **Executive Summary**: Se recomienda acumular posiciones gradualmente en LMT aprovechando los retrocesos hacia la zona de 612.00 - 615.00, evitando comprar en el pico de la banda superior. Asigne un 4% de la cartera y establezc
+  fallo con gemini-3.8-flash: HTTPError HTTP Error 503: Service Unavailable
+  fallo con gemini-3.8-flash: HTTPError HTTP Error 503: Service Unavailable
+  Segunda opinión: sin motivos serios para no comprar Lockheed Martin.
+  -> comprará Lockheed Martin al abrir su bolsa (arriesgando el 0.3 % del capital).
+  COMPRA Lockheed Martin    a 627.50 por 524.76 € (Overweight, se mueve ±2.0 % al día); stop 594.83 (-5.0 %), a +10 % el stop sube a la entrada
+Capital simulado (agente IA 30 acciones): 9998.95 €  | fondo MSCI World con el mismo dinero: 10020.45 €
+  Lockheed Martin    -0.2 %  stop 594.83 (-5.2 % desde la entrada)

@@ -32,22 +32,22 @@
     }
   },
   "last_bar": "2026-12-29",
-  "ultima_nota": "Overweight",
+  "ultima_nota": "Hold",
   "start": "2026-12-21T19:44:45.762914+00:00",
   "prices": {
-    "SAN.MC": 10.760000228881836
+    "SAN.MC": 10.758000373840332
   },
-  "actualizado": "2026-12-29T15:08:14+00:00",
+  "actualizado": "2026-12-29T15:23:40+00:00",
   "analisis": {
     "resumen": "\u00daltimo an\u00e1lisis del equipo de IAs sobre Banco Santander (dos veces cada d\u00eda de bolsa: antes de abrir y por la tarde).",
     "filas": [
       [
         "Santander",
         "cartera",
-        "Nota de la IA: Overweight (compra / mantiene su parte). An\u00e1lisis del 2026-12-24 (ma\u00f1ana):\n\n**Rating**: Overweight\n\n**Executive Summary**: Se recomienda una postura Overweight sobre SAN.MC, acumulando de forma gradual en el entorno de los 10.74 EUR. Se aconseja una asignaci\u00f3n inicial controlada de 0.75x, escalando la posici\u00f3n si se supera la media m\u00f3vil de 50 sesiones (10.75 EUR) hacia el objetivo de 11.20 EUR, mientras se protege el riesgo con un stop-loss en 10.25 EUR.\n\n**Investment Thesis**: El caso alcista gana peso gracias a la s\u00f3lida generaci\u00f3n de caja de SAN.MC, que proyecta superar los 15.000 millones de euros en beneficio subyacente para 2026 y un fuerte compromiso con el dividendo, respaldado adem\u00e1s por indicadores t\u00e9cnicos de corto plazo como un RSI neutral-alcista en 53.90 y un MACD positivo que confirman la atenuaci\u00f3n de la presi\u00f3n vendedora. Aunque la cotizaci\u00f3n se mantiene por debajo de la media m\u00f3vil de 200 sesiones (11.20 EUR), lo que impide calificar la operaci\u00f3n como un 'Buy' rotundo, los fundamentales operativos y la estabilidad del soporte din\u00e1mico justifican incrementar la exposici\u00f3n de manera constructiva y fraccionada.\n\n**Price Target**: 11.2\n\n**Time Horizon**: 3-6 months"
+        "Nota de la IA: Hold (no toca nada). An\u00e1lisis del 2026-12-29 (tarde):\n\n**Rating**: Hold\n\n**Executive Summary**: Mantener la asignaci\u00f3n actual en SAN.MC sin incrementar la exposici\u00f3n larga. Evitar la compra de nuevas posiciones hasta que el precio logre superar de manera consistente la media m\u00f3vil de 200 sesiones situada en 11.21. Proteger el capital existente estableciendo un nivel de vigilancia defensivo en torno al soporte de la banda inferior de Bollinger en 10.00.\n\n**Investment Thesis**: El debate refleja una clara tensi\u00f3n entre el optimismo t\u00e1ctico a corto plazo defendido por el analista agresivo, apoyado en el cruce del MACD y la superaci\u00f3n de la media de 50 sesiones (10.71), y la cautela estructural del analista conservador y el neutral. Aunque existen catalizadores macroecon\u00f3micos positivos como la disciplina de costes y la rotaci\u00f3n hacia valores europeos, la evidencia demuestra que el precio sigue operando por debajo de la media m\u00f3vil de 200 sesiones (11.21), un muro t\u00e9cnico relevante. La falta de fuerza para romper esta resistencia de largo plazo equilibra el panorama, haciendo que la postura de mantener sea la m\u00e1s adecuada hasta que se confirme una ruptura definitiva o se produzca un retroceso controlado hacia soportes clave.\n\n**Price Target**: 11.21\n\n**Time Horizon**: 3-6 months"
       ]
     ],
-    "fecha": "2026-12-29T00:32:28+00:00"
+    "fecha": "2026-12-29T15:23:40+00:00"
   },
   "turnos_hechos": [
     "2026-12-21 tarde",
@@ -56,8 +56,9 @@
     "2026-12-24 tarde",
     "2026-12-25 ma\u00f1ana",
     "2026-12-28 tarde",
-    "2026-12-29 ma\u00f1ana"
+    "2026-12-29 ma\u00f1ana",
+    "2026-12-29 tarde"
   ],
-  "ultima_decision": "2026-12-29T00:32:28+00:00",
+  "ultima_decision": "2026-12-29T15:23:40+00:00",
   "n_ops": 1
 }

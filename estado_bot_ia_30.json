@@ -1,6 +1,20 @@
 {
-  "cash": 10000.0,
-  "pos": {},
+  "cash": 9475.237372410524,
+  "pos": {
+    "LMT": {
+      "units": 0.8929757212452023,
+      "entry": 627.5025,
+      "stop": 594.8318,
+      "max": 627.5025,
+      "atr": 0.02007,
+      "nota": "Overweight",
+      "motivo_ia": "**Rating**: Overweight **Executive Summary**: Se recomienda acumular posiciones gradualmente en LMT aprovechando los retrocesos hacia la zona de 612.00 - 615.00, evitando comprar en el pico de la banda superior. Asigne un 4% de la cartera y establezca un stop-loss estricto en 601.50 para mitigar el riesgo derivado de una volatilidad moderada-alta. **Investment Thesis**: La tesis alcista prevalece gracias a la s\u00f3lida estructura t\u00e9cnica de LMT, respaldada por cotizar por encima de la EMA de 10 y l",
+      "time": "2026-12-29 16:41",
+      "coste_eur": 524.7626275894756,
+      "valor_eur": 524.7626275894756,
+      "stop_dia": "2026-12-29"
+    }
+  },
   "pendientes": {},
   "analizado": {
     "TMO": {
@@ -14,9 +28,28 @@
     "MA": {
       "dia": "2026-12-28",
       "nota": "Overweight"
+    },
+    "V": {
+      "dia": "2026-12-29",
+      "nota": "Overweight"
+    },
+    "META": {
+      "dia": "2026-12-29",
+      "nota": "Hold"
+    },
+    "LMT": {
+      "dia": "2026-12-29",
+      "nota": "Overweight"
     }
   },
-  "positions": {},
+  "positions": {
+    "Lockheed Martin": {
+      "units": 0.8929757212452023,
+      "entry": 587.656097589893,
+      "stop": 557.0599867098086,
+      "time": "2026-12-29 16:41"
+    }
+  },
   "last_bar": "2026-12-29",
   "start": "2026-12-27T13:10:31.997093+00:00",
   "referencia": {
@@ -127,20 +160,22 @@
     "comprar_las_100": 9998.31,
     "fecha": "2026-12-29"
   },
-  "prices": {},
-  "actualizado": "2026-12-29T15:08:21+00:00",
+  "prices": {
+    "Lockheed Martin": 586.4831313272384
+  },
+  "actualizado": "2026-12-29T15:41:10+00:00",
   "analisis": {
     "resumen": "\u00daltimo an\u00e1lisis del equipo de IAs por empresa. Cada d\u00eda de bolsa analiza hasta 3 candidatas en tendencia alcista (o repasa una que ya tiene); solo compra con Buy u Overweight. Lista de 30 empresas elegida por la IA el 2026-12-27: Microsoft, Nvidia, Broadcom, ASML, SAP, Salesforce, Meta, Deutsche Telekom, Eli Lilly, Thermo Fisher, AbbVie, Sanofi, Visa, Mastercard, BlackRock, JPMorgan, Munich Re, Caterpillar, Union Pacific, Siemens, Schneider Electric, Lockheed Martin, Rheinmetall, Inditex, Ferrari, Coca-Cola, Costco, ExxonMobil, TotalEnergies, Linde.",
     "filas": [
       [
         "Meta",
-        "no",
-        "Nota de la IA: ERROR (error: se reintenta ma\u00f1ana). An\u00e1lisis del 2026-12-24:\n\nGoogleRateLimitError: Error calling model 'gemini-3.5-flash-lite' (RESOURCE_EXHAUSTED): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do"
+        "cerca",
+        "Nota de la IA: Hold (no toca nada). An\u00e1lisis del 2026-12-28:\n\n**Rating**: Hold\n\n**Executive Summary**: Mantener la posicion actual en META sin realizar nuevas compras ni ventas. La estrategia consiste en conservar el capital y monitorear la resistencia superior de la Banda de Bollinger en $752.28 y la media movil de 50 periodos en $648.36. El horizonte temporal sugerido es de corto a mediano plazo.\n\n**Investment Thesis**: La tesis se basa en la evaluacion equilibrada de los analistas, donde la fuerte estructura tecnica alcista (precio en $729.11, por encima de las medias moviles de 50 y 200 periodos, y un RSI saludable de 65.74) choca contra un perfil de riesgo-beneficio desfavorable a corto plazo debido al estrecho margen frente a la resistencia de la Banda de Bollinger en $752.28. Adicionalmente, el analista conservador y el neutral advierten sobre los riesgos fundamentales asociados al elevado CapEx en inteligencia artificial y la alta volatilidad reflejada por el ATR de $22.61, lo que justifica una postura de espera frente a una entrada agresiva.\n\n**Price Target**: 752.28\n\n**Time Horizon**: 3-6 months"
       ],
       [
         "Visa",
-        "no",
-        "Nota de la IA: ERROR (error: se reintenta ma\u00f1ana). An\u00e1lisis del 2026-12-24:\n\nGoogleRateLimitError: Error calling model 'gemini-3.5-flash-lite' (RESOURCE_EXHAUSTED): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do"
+        "si",
+        "Nota de la IA: Overweight (compra / mantiene su parte). An\u00e1lisis del 2026-12-28:\n\n**Rating**: Overweight\n\n**Executive Summary**: Acumular gradualmente posiciones en V utilizando retrocesos t\u00e1cticos hacia la banda media de Bollinger o la EMA de 10 d\u00edas para evitar la persecuci\u00f3n de precios en m\u00e1ximos hist\u00f3ricos. Se sugiere asignar un 5% del portafolio con un stop-loss en 407.11, manteniendo un horizonte temporal de mediano a largo plazo.\n\n**Investment Thesis**: La tesis alcista se fundamenta en los s\u00f3lidos resultados operativos de V, destacando un crecimiento de ingresos netos del 13% interanual y una robusta tendencia t\u00e9cnica respaldada por medias m\u00f3viles alineadas (SMA de 50 en 421.78 y SMA de 200 en 361.58). Aunque el analista conservador y el neutral advierten sobre el riesgo de la proximidad a la banda superior de Bollinger (447.85) y un RSI elevado de 66.27, la combinaci\u00f3n de un foso defensivo imbatible y la estrategia de entradas fraccionadas propuesta por el trader mitiga eficazmente el riesgo de reversi\u00f3n a corto plazo. Lo que cambiar\u00eda esta perspectiva ser\u00eda una ruptura bajista sostenida del soporte clave o un deterioro imprevisto en el entorno regulatorio global.\n\n**Price Target**: 472.5\n\n**Time Horizon**: 3-6 meses"
       ],
       [
         "Mastercard",
@@ -154,8 +189,8 @@
       ],
       [
         "Lockheed Martin",
-        "no",
-        "Nota de la IA: ERROR (error: se reintenta ma\u00f1ana). An\u00e1lisis del 2026-12-24:\n\nGoogleRateLimitError: Error calling model 'gemini-3.5-flash-lite' (RESOURCE_EXHAUSTED): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do"
+        "si",
+        "Nota de la IA: Overweight (compra / mantiene su parte). An\u00e1lisis del 2026-12-28:\n\n**Rating**: Overweight\n\n**Executive Summary**: Se recomienda acumular posiciones gradualmente en LMT aprovechando los retrocesos hacia la zona de 612.00 - 615.00, evitando comprar en el pico de la banda superior. Asigne un 4% de la cartera y establezca un stop-loss estricto en 601.50 para mitigar el riesgo derivado de una volatilidad moderada-alta.\n\n**Investment Thesis**: La tesis alcista prevalece gracias a la s\u00f3lida estructura t\u00e9cnica de LMT, respaldada por cotizar por encima de la EMA de 10 y las SMA de 50 y 200, un RSI en 59.60 que indica impulso comprador sano y un MACD positivo. Aunque el analista conservador advierte con raz\u00f3n sobre la volatilidad a corto plazo y la proximidad de la banda superior de Bollinger, el analista neutral y el gestor coinciden en que descartar la tendencia estructural por ruido geopol\u00edtico es un error. La estrategia de sobreponderar con un tama\u00f1o controlado y entradas escalonadas permite capturar el impulso alcista protegi\u00e9ndose del riesgo de correcci\u00f3n a corto plazo.\n\n**Price Target**: not provided\n\n**Time Horizon**: 3-6 months"
       ],
       [
         "Sanofi",
@@ -163,8 +198,8 @@
         "Nota de la IA: Hold (no toca nada). An\u00e1lisis del 2026-12-24:\n\n**Rating**: Hold\n\n**Executive Summary**: Mantener la posici\u00f3n actual en SAN.PA sin realizar nuevas compras a los niveles de precios actuales de 100.80 EUR debido a los riesgos de sobrecompra a corto plazo. Esperar a un retroceso t\u00e1ctico hacia la zona de la EMA de 10 periodos (aprox. 98.83 EUR) o soporte inferior antes de reevaluar un incremento de exposici\u00f3n, con un stop loss estructurado en los 96.00 EUR.\n\n**Investment Thesis**: La tesis neutral y conservadora se impone al sopesar la evidencia t\u00e9cnica a corto plazo frente a los s\u00f3lidos fundamentos a largo plazo de Sanofi (SAN.PA). Si bien el analista agresivo destaca catalizadores clave como la aprobaci\u00f3n regulatoria de Dupixent en Jap\u00f3n y una estructura alcista con el precio cotizando por encima de las medias m\u00f3viles de 50 y 200 periodos, los indicadores de impulso y volatilidad se\u00f1alan un agotamiento inminente. Espec\u00edficamente, el RSI se sit\u00faa en 69.62 al borde de la sobrecompra, el precio roza la Banda de Bollinger superior (101.41 EUR) y el histograma MACD muestra un valor negativo (macdh = -0.46), lo que evidencia una desaceleraci\u00f3n temporal del impulso comprador. Comprar de manera agresiva en los m\u00e1ximos actuales expone la cartera a una correcci\u00f3n t\u00e1ctica de digesti\u00f3n de beneficios. Por tanto, la postura de mantener es la m\u00e1s adecuada para preservar capital, a la espera de un pullback saludable que confirme la continuidad del rally estructural antes de realizar nuevas incorporaciones.\n\n**Price Target**: 104.5\n\n**Time Horizon**: 3-6 meses"
       ]
     ],
-    "fecha": "2026-12-29T01:31:20+00:00"
+    "fecha": "2026-12-29T15:39:40+00:00"
   },
-  "decidido_dia": "2026-12-28",
-  "ultima_decision": "2026-12-29T01:31:20+00:00"
+  "decidido_dia": "2026-12-29",
+  "ultima_decision": "2026-12-29T15:41:10+00:00"
 }
