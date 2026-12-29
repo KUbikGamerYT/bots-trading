@@ -2,7 +2,7 @@
   "start": "2026-12-21T09:43:28.352089+00:00",
   "cobrado": 0.0,
   "cobros": 0,
-  "ultima_vela": "2026-12-28T23:00:00+00:00",
+  "ultima_vela": "2026-12-29T00:00:00+00:00",
   "fase": 1,
   "balance": 9996.786024965797,
   "positions": {
@@ -28,7 +28,13 @@
       "motivo": "IA: Sell (2026-12-21)"
     }
   },
-  "pendientes": {},
+  "pendientes": {
+    "SPY": {
+      "nota": "Overweight",
+      "fecha": "2026-12-28",
+      "desde": "2026-12-29T01:33:31+00:00"
+    }
+  },
   "inicio_fase": "2026-12-21",
   "dias_op": [
     "2026-12-21",
@@ -84,12 +90,12 @@
     }
   },
   "vistas": {
-    "BTC-USD": "2026-12-27 Hold",
-    "SPY": "2026-12-27 Overweight",
-    "GLD": "2026-12-27 Hold",
-    "ETH-USD": "2026-12-27 Hold",
-    "QQQ": "2026-12-24 Hold",
-    "EWG": "2026-12-24 Hold",
+    "BTC-USD": "2026-12-28 Hold",
+    "SPY": "2026-12-28 Overweight",
+    "GLD": "2026-12-28 Underweight",
+    "ETH-USD": "2026-12-28 Underweight",
+    "QQQ": "2026-12-28 Hold",
+    "EWG": "2026-12-28 Underweight",
     "USO": "2026-12-24 Hold",
     "FXE": "2026-12-24 Hold"
   },
@@ -100,7 +106,7 @@
   },
   "cash": 14632.379817081717,
   "analisis": {
-    "fecha": "2026-12-29T00:07:44+00:00",
+    "fecha": "2026-12-29T01:33:31+00:00",
     "filas": [
       [
         "Situaci\u00f3n",
@@ -120,46 +126,46 @@
       [
         "Bitcoin",
         "cerca",
-        "Sin posici\u00f3n. \u00daltima nota de la IA: Hold (cierre del 2026-12-27).\n\n**Rating**: Hold **Executive Summary**: Mantener la asignaci\u00f3n actual en BTC-USD sin incrementar la exposici\u00f3n neta, operando de forma estrictamente t\u00e1ctica ante la divergencia entre el rebote a corto plazo y la resistencia macroecon\u00f3mica. Se recomienda vigilar la zona de $50,700 - $51,000 USD para posibles tomas de beneficios parciales y mantener un stop-loss protector ajustado. **Investment Thes"
+        "Sin posici\u00f3n. \u00daltima nota de la IA: Hold (cierre del 2026-12-28).\n\n**Rating**: Hold **Executive Summary**: Mantener la posici\u00f3n actual en BTC-USD sin realizar nuevas incorporaciones de capital ni cierres forzados. Se recomienda conservar el tama\u00f1o actual de la cartera y esperar una ruptura clara de las Bandas de Bollinger, ya sea superando la resistencia superior en $50,737.39 USD o perdiendo el soporte inferior, antes de comprometer capital adicional. **Investme"
       ],
       [
         "Ethereum",
-        "cerca",
-        "Sin posici\u00f3n. \u00daltima nota de la IA: Hold (cierre del 2026-12-27).\n\n**Rating**: Hold\n\n**Executive Summary**: Mantener la asignaci\u00f3n actual de ETH-USD sin realizar compras ni ventas adicionales, operando en un rango neutral entre $1,540 y $1,615. El horizonte de inversi\u00f3n se sit\u00faa a corto plazo de 1 a 3 meses, condicionado a la evoluci\u00f3n de la liquidez estacional de fin de a\u00f1o. Se establece un stop loss estricto en $1,475.00 para proteger el capital frente a la persistente tendencia bajista macro.\n\n**Investment Thesis**: La decisi\u00f3n de mantener una postura de Hold se fundamenta en un an\u00e1lisis equilibrado de fuerzas contrapuestas que no permite inclinar la balanza de manera definitiva hacia una compra o venta agresiva. Por un lado, el argumento alcista destaca la resiliencia t\u00e9cnica del rebote desde los m\u00ednimos de diciembre, superando la EMA de 10 periodos ($1,541.97), un RSI neutral en 52.28 y un MACD positivo (+29.48), adem\u00e1s de s\u00f3lidos catalizadores a largo plazo como la migraci\u00f3n de Scroll (SCR) y las stablecoins institucionales (JPYSC) de cara a enero de 2027. Por otro lado, el bando conservador y neutral advierte con raz\u00f3n que la tendencia estructural de mayor plazo sigue siendo bajista, ya que el precio actual de $1,577.55 cotiza holgadamente por debajo de la SMA de 50 periodos ($1,636.39) y de la media de 200 periodos ($2,034.72), situ\u00e1ndose cerca de la Banda Superior de Bollinger en un contexto de baja liquidez estacional y recientes riesgos de seguridad en dApps. Dado que la evidencia de corto plazo y el riesgo macroecon\u00f3mico se contrarrestan mutuamente, la postura m\u00e1s prudente y objetiva es la inacci\u00f3n t\u00e1ctica. Lo que cambiar\u00eda esta tesis y justificar\u00eda un cambio hacia una postura de compra (Buy) ser\u00eda una ruptura clara y con volumen por encima de la SMA de 50 periodos, mientras que una vulneraci\u00f3n del soporte cr\u00edtico en $1,475.00 obligar\u00eda a reevaluar la exposici\u00f3n a la baja.\n\n**Price Target**: not provided\n\n**Time Horizon**: 1-3 months"
+        "no",
+        "Sin posici\u00f3n. \u00daltima nota de la IA: Underweight (cierre del 2026-12-28).\n\n**Rating**: Underweight\n\n**Executive Summary**: Reducir gradualmente la exposici\u00f3n actual en ETH-USD recortando un 25% de la asignaci\u00f3n est\u00e1ndar para mitigar el riesgo de una ruptura hacia la media de Bollinger en 1489.80 USD. Utilizar las resistencias actuales, como la SMA de 50 periodos en 1636.39 USD, como puntos de salida t\u00e1cticos. El horizonte temporal recomendado es de 3 a 6 meses.\n\n**Investment Thesis**: La tesis bajista se impone debido a la fuerte tendencia macro en contra, con el precio cotizando a 1577.55 USD muy por debajo de la media m\u00f3vil de 200 d\u00edas situada en 2034.72 USD. A esto se suman fundamentos deteriorados, como la contracci\u00f3n en la cuota de mercado de tokenizaci\u00f3n RWA del 56.4% al 33.4% y la pausa en la acumulaci\u00f3n por parte de grandes tesorer\u00edas. Aunque el analista agresivo se\u00f1ala un RSI neutral en 52.28 y un histograma MACD positivo que sugieren un rebote t\u00e9cnico menor, los argumentos estructurales y el riesgo geopol\u00edtico pesan m\u00e1s, haciendo que la cautela y la reducci\u00f3n parcial sean la decisi\u00f3n m\u00e1s rigurosa para proteger el capital.\n\n**Price Target**: not provided\n\n**Time Horizon**: 3-6 meses"
       ],
       [
         "S&P 500",
         "cartera",
-        "Comprado desde 2026-12-22 16:30 a 728.59, stop 704.89. \u00daltima nota de la IA: Overweight (cierre del 2026-12-27).\n\n**Rating**: Overweight **Executive Summary**: Initiate gradual exposure in SPY using a tactical allocation of 2% to 5% to capture ongoing technical momentum. Execute scale-in purchases near the current market price of ~740.23, utilizing a protective stop-loss at 728.35 and targeting the upper Bollinger Band near 752.20 over a 3-6 month horizon. **Investment Thesis**: The investment thesis is drive"
+        "Comprado desde 2026-12-22 16:30 a 728.59, stop 704.89. \u00daltima nota de la IA: Overweight (cierre del 2026-12-28).\n\n**Rating**: Overweight **Executive Summary**: Inicie una acumulaci\u00f3n gradual de SPY aprovechando los retrocesos hacia la zona de soporte t\u00e9cnico entre $735.83 y $726.85. Utilice un tama\u00f1o de posici\u00f3n reducido para mitigar la volatilidad actual, establezca un stop-loss din\u00e1mico y fije un objetivo operativo inicial en la resistencia de $753.76 con un horizonte temporal a medio plazo. **Investment Th"
       ],
       [
         "Nasdaq 100",
         "cartera",
-        "Comprado desde 2026-12-21 15:30 a 679.97, stop 650.27. \u00daltima nota de la IA: Hold (cierre del 2026-12-24).\n\n**Rating**: Hold\n\n**Executive Summary**: Mantener la asignacion actual de QQQ sin incrementar exposicion hasta que el precio rompa y confirme de manera clara la SMA de 200 periodos en 686.63. Utilizar un enfoque defensivo gestionando el riesgo con un ATR de 15.79 para evitar falsas rupturas en la zona de resistencia critica.\n\n**Investment Thesis**: Tras sopesar las posturas del debate, el argumento de cautela resulta mas convincente debido a la presencia de una fuerte zona de congestion tecnica justo por debajo de la SMA de 200 periodos (686.63) y la banda superior de Bollinger (690.15). Aunque el analista agresivo destaca con razon el impulso alcista a corto plazo por encima de la EMA de 10 y la SMA de 50, asi como un RSI neutral-fuerte de 56.88 y un MACD positivo, minimizar los riesgos macroeconomicos como la inflacion PCE y las presiones en semiconductores expone a la cartera a un rechazo bajista innecesario. La postura intermedia y conservadora gana peso al exigir una confirmacion real de ruptura por encima de la media de 200 sesiones antes de comprometer nuevo capital. Un cambio en la tesis requeriria dicha ruptura confirmada con volumen o un cambio claro en el escenario macroeconomico fundamental.\n\n**Price Target**: not provided\n\n**Time Horizon**: 3-6 months"
+        "Comprado desde 2026-12-21 15:30 a 679.97, stop 650.27. \u00daltima nota de la IA: Hold (cierre del 2026-12-28).\n\n**Rating**: Hold\n\n**Executive Summary**: Mantener la asignaci\u00f3n actual en QQQ sin realizar nuevas compras ni reducciones de exposici\u00f3n. Esperar una confirmaci\u00f3n m\u00e1s clara: ya sea una ruptura sostenida por encima de la media m\u00f3vil de 200 sesiones (687.05) para considerar incrementar la posici\u00f3n, o una p\u00e9rdida del soporte de la media de 50 sesiones (670.80) para justificar una salida defensiva. Utilizar \u00f3rdenes de control de riesgo basadas en el ATR actual (15.28) con un stop loss en 655.51.\n\n**Investment Thesis**: El debate presenta argumentos encontrados pero equilibrados. Por un lado, el analista alcista se\u00f1ala correctamente que QQQ se mantiene por encima de su media m\u00f3vil de 50 sesiones (670.80) y de la de 10 sesiones (667.64), con un RSI neutral en 55.98 que deja espacio t\u00e9cnico hacia la banda superior de Bollinger en 692.83, impulsado por el motor de la inteligencia artificial. Por otro lado, el analista bajista expone con solidez que QQQ sigue cotizando por debajo de su media m\u00f3vil de 200 sesiones (687.05), lo que indica que el precio actual es un rebote dentro de una consolidaci\u00f3n mayor, agravado por vientos en contra macroecon\u00f3micos como el d\u00e9ficit comercial r\u00e9cord de EE. UU. (-162.7 mil millones) y tensiones geopol\u00edticas, todo ello respaldado por una volatilidad alta medida por un ATR de 15.28. Al sopesar ambas posturas, la evidencia t\u00e9cnica de corto plazo choca directamente con la resistencia a largo plazo y la incertidumbre macro, dejando el escenario neutral y sin una convicci\u00f3n definitiva para inclinar la balanza hacia la compra o la venta.\n\n**Price Target**: 692.83\n\n**Time Horizon**: 3-6 months"
       ],
       [
         "DAX (Alemania)",
-        "cerca",
-        "Sin posici\u00f3n. \u00daltima nota de la IA: Hold (cierre del 2026-12-24).\n\n**Rating**: Hold\n\n**Executive Summary**: Mantener una postura neutral (Hold) sobre EWG sin realizar nuevas aperturas de posiciones largas o cortas. Se aconseja supervisar la reacci\u00f3n del precio frente a la resistencia clave de la SMA de 200 sesiones en $41.52 y la banda superior de Bollinger en $41.58, esperando una ruptura confirmada o un retroceso controlado hacia soportes din\u00e1micos antes de comprometer capital.\n\n**Investment Thesis**: La evidencia t\u00e9cnica muestra un conflicto equilibrado entre el impulso alcista a corto plazo (cinco sesiones consecutivas al alza, RSI en 58.74 e histograma MACD positivo en 0.2092) y la s\u00f3lida barrera t\u00e9cnica representada por la media m\u00f3vil de 200 sesiones ($41.52) y la banda superior de Bollinger ($41.58). Como bien se\u00f1alan el analista conservador y el neutral, operar justo por debajo de estas resistencias en un entorno de bajo volumen festivo incrementa significativamente el riesgo de sufrir falsas rupturas (bull traps). Por lo tanto, carece de fundamento asumir una posici\u00f3n direccional agresiva en este momento. Lo que cambiar\u00eda esta postura de Hold ser\u00eda una ruptura clara y consolidada por encima de los $41.58 respaldada por volumen institucional, o un retroceso ordenado hacia la zona de soporte din\u00e1mico de la media de 50 sesiones en $41.04 o la EMA de 10 periodos en $40.16.\n\n**Price Target**: not provided\n\n**Time Horizon**: 3-6 months"
+        "no",
+        "Sin posici\u00f3n. \u00daltima nota de la IA: Underweight (cierre del 2026-12-28).\n\n**Rating**: Underweight\n\n**Executive Summary**: Reducir gradualmente la exposici\u00f3n en EWG aprovechando el rebote t\u00e9cnico actual hacia la zona de resistencia entre 40.90 y 41.20. Implementar una orden de stop loss en 41.65 y recortar la posici\u00f3n a un nivel inferior al est\u00e1ndar con un horizonte de corto a mediano plazo.\n\n**Investment Thesis**: El caso bajista prevalece al demostrar de manera s\u00f3lida que EWG sigue atrapado por debajo de las medias m\u00f3viles clave de mediano y largo plazo (SMA de 50 en 41.023 y SMA de 200 en 41.5298), las cuales act\u00faan como un techo estructural fuerte. Aunque el analista agresivo se\u00f1ala un RSI neutral en 55.20 y espacio hacia la banda superior de Bollinger en 41.63, el an\u00e1lisis de los datos confirma que este movimiento es un alivio temporal y que la tendencia macroecon\u00f3mica subyacente en Alemania sigue siendo d\u00e9bil y sin volumen real de respaldo. Lo que cambiar\u00eda esta tesis es una ruptura consolidada y con volumen por encima de la SMA de 200 periodos acompa\u00f1ada de un cambio fundamental en el entorno macro.\n\n**Price Target**: 39.65\n\n**Time Horizon**: 1-3 months"
       ],
       [
         "Oro",
-        "cerca",
-        "Sin posici\u00f3n. \u00daltima nota de la IA: Hold (cierre del 2026-12-27).\n\n**Rating**: Hold - **Executive Summary**: Se mantiene la recomendaci\u00f3n de **Hold** sobre **GLD**. La postura prudente prevalece ante la combinaci\u00f3n de una tendencia bajista de fondo \u2014con el precio cotizando muy por debajo de sus medias m\u00f3viles de 50 d\u00edas (351.67) y 200 d\u00edas (390.58)\u2014 y la ausencia de una confirmaci\u00f3n clara de un giro en el ciclo monetario de la Fed. Aunque existen argumentos s\u00f3lid"
+        "no",
+        "Sin posici\u00f3n. \u00daltima nota de la IA: Underweight (cierre del 2026-12-28).\n\n**Rating**: Underweight **Executive Summary**: Adoptar una postura de subponderaci\u00f3n en GLD reduciendo gradualmente la exposici\u00f3n actual mediante salidas escalonadas en rebotes t\u00e9cnicos. Implementar un estricto control de riesgo utilizando el ATR de 6.32 y un stop-loss en 341.66, evitando asignar nuevo capital hasta superar la media m\u00f3vil de 50 periodos. **Investment Thesis**: El an\u00e1lisis de la ev"
       ],
       [
         "Petr\u00f3leo",
         "cerca",
-        "Sin posici\u00f3n. \u00daltima nota de la IA: Hold (cierre del 2026-12-24).\n\n**Rating**: Hold\n\n**Executive Summary**: Mantener la posicion actual en USO sin realizar nuevas compras ni ventas ante la consolidacion neutral del activo. Se recomienda vigilar de cerca el soporte clave de la media movil de 200 periodos en 135.02 y el stop loss en 127.77, ajustando la exposicion unicamente si se perforan estos niveles o si se rompe con consistencia la resistencia de la EMA de 10 periodos en 136.54.\n\n**Investment Thesis**: La tesis de inversion se inclina hacia el mantenimiento prudente debido a que la evidencia tecnica y fundamental se encuentra altamente equilibrada. Por un lado, el analisis alcista destaca que el precio de cierre se ubica ligeramente por encima de la media movil de 200 periodos (136.02 frente a 135.02) y que el histograma MACD muestra un agotamiento del impulso bajista (0.96), respaldado por la prima de riesgo geopolitico. Por otro lado, el bando bajista argumenta de manera solida que USO sigue operando profundamente por debajo de la media movil de 50 periodos (145.54) y la linea principal del MACD (-1.72), enfrentando ademas riesgos estructurales por los costos de roll-over de cara a 2027. Con un RSI totalmente neutral en 46.84 y el precio estancado en una zona de compresion, no existe suficiente desequilibrio para justificar un cambio agresivo en la asignacion, lo que valida mantener la postura actual bajo estricta disciplina de riesgo.\n\n**Price Target**: not provided\n\n**Time Horizon**: 3-6 months"
+        "Sin posici\u00f3n. \u00daltima nota de la IA: Hold (cierre del 2026-12-24).\n\n**Rating**: Hold **Executive Summary**: Mantener la posicion actual en USO sin realizar nuevas compras ni ventas ante la consolidacion neutral del activo. Se recomienda vigilar de cerca el soporte clave de la media movil de 200 periodos en 135.02 y el stop loss en 127.77, ajustando la exposicion unicamente si se perforan estos niveles o si se rompe con consistencia la resistencia de la EMA de 10 p"
       ],
       [
         "Euro/d\u00f3lar",
         "cartera",
-        "Corto desde 2026-12-22 16:30 a 98.83, stop 99.75. \u00daltima nota de la IA: Hold (cierre del 2026-12-24).\n\n**Rating**: Hold\n\n**Executive Summary**: Mantener una postura neutral en FXE sin incrementar la exposici\u00f3n actual. Se recomienda evitar nuevas entradas largas o cortas hasta que el precio confirme una ruptura clara de los rangos actuales o una capitulaci\u00f3n definitiva con mayor volumen.\n\n**Investment Thesis**: El an\u00e1lisis t\u00e9cnico de FXE muestra se\u00f1ales mixtas. Por un lado, la estructura bajista de largo plazo est\u00e1 intacta, con el precio cotizando en 98.87, muy por debajo de la media m\u00f3vil de 50 sesiones (101.31) y de la de 200 sesiones (104.82), lo que respalda el argumento del analista agresivo sobre la debilidad fundamental. Sin embargo, como se\u00f1alan los analistas conservador y neutral, la cotizaci\u00f3n se encuentra extremadamente cerca de la banda inferior de Bollinger (98.02) y con un RSI de 38.7, lo que comprime dr\u00e1sticamente el perfil de riesgo-recompensa para una venta en corto inmediata y eleva el riesgo de un rebote t\u00e9cnico o trampa de volatilidad. La evidencia se mantiene equilibrada entre la tendencia bajista dominante y la proximidad a soportes cr\u00edticos, justificando conservar una posici\u00f3n neutral.\n\n**Price Target**: 98.02\n\n**Time Horizon**: 3-6 months"
+        "Corto desde 2026-12-22 16:30 a 98.83, stop 99.75. \u00daltima nota de la IA: Hold (cierre del 2026-12-24).\n\n**Rating**: Hold **Executive Summary**: Mantener una postura neutral en FXE sin incrementar la exposici\u00f3n actual. Se recomienda evitar nuevas entradas largas o cortas hasta que el precio confirme una ruptura clara de los rangos actuales o una capitulaci\u00f3n definitiva con mayor volumen. **Investment Thesis**: El an\u00e1lisis t\u00e9cnico de FXE muestra se\u00f1ales mixtas. Por un lado, la estructura bajista de la"
       ]
     ],
     "resumen": "Prueba FTMO de 10.000 $ con las notas del equipo de IAs en 8 activos (compra con Buy/Overweight, corto con Sell, cierra con Underweight). Sin backtest posible."
   },
-  "last_bar": "2026-12-28 23:00",
-  "actualizado": "2026-12-29T00:07:44+00:00"
+  "last_bar": "2026-12-29 00:00",
+  "actualizado": "2026-12-29T01:33:31+00:00"
 }
