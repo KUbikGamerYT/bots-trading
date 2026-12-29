@@ -2,7 +2,7 @@
   "start": "2026-12-21T09:43:28.352089+00:00",
   "cobrado": 0.0,
   "cobros": 0,
-  "ultima_vela": "2026-12-29T19:00:00+00:00",
+  "ultima_vela": "2026-12-29T20:00:00+00:00",
   "fase": 1,
   "balance": 10055.526751387895,
   "positions": {
@@ -88,17 +88,17 @@
     "FXE": "2026-12-28 Underweight"
   },
   "prices": {
-    "QQQ": 674.3499755859375,
-    "SPY": 736.0399780273438
+    "QQQ": 674.6614990234375,
+    "SPY": 736.2100219726562
   },
-  "cash": 4691.120543503816,
+  "cash": 4691.120543503817,
   "analisis": {
-    "fecha": "2026-12-29T20:07:49+00:00",
+    "fecha": "2026-12-29T21:07:54+00:00",
     "filas": [
       [
         "Situaci\u00f3n",
         "cerca",
-        "Fase 1 (objetivo +10 %). Cuenta: 10.068 $, faltan 932 $ para el objetivo (11.000 $). D\u00edas con operaciones en esta fase: 5 (m\u00ednimo 4)."
+        "Fase 1 (objetivo +10 %). Cuenta: 10.070 $, faltan 930 $ para el objetivo (11.000 $). D\u00edas con operaciones en esta fase: 5 (m\u00ednimo 4)."
       ],
       [
         "L\u00edmites",
@@ -153,6 +153,6 @@
     ],
     "resumen": "Prueba FTMO de 10.000 $ con las notas del equipo de IAs en 8 activos (compra con Buy/Overweight, corto con Sell, cierra con Underweight). Sin backtest posible."
   },
-  "last_bar": "2026-12-29 19:00",
-  "actualizado": "2026-12-29T20:07:49+00:00"
+  "last_bar": "2026-12-29 20:00",
+  "actualizado": "2026-12-29T21:07:54+00:00"
 }
