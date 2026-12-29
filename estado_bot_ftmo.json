@@ -2,7 +2,7 @@
   "start": "2026-12-21T09:43:28.352089+00:00",
   "cobrado": 0.0,
   "cobros": 0,
-  "ultima_vela": "2026-12-29T14:00:00+00:00",
+  "ultima_vela": "2026-12-29T14:30:00+00:00",
   "fase": 1,
   "balance": 9996.786024965797,
   "positions": {
@@ -29,10 +29,10 @@
     }
   },
   "pendientes": {
-    "SPY": {
-      "nota": "Overweight",
+    "FXE": {
+      "nota": "Underweight",
       "fecha": "2026-12-28",
-      "desde": "2026-12-29T01:33:31+00:00"
+      "desde": "2026-12-29T15:42:10+00:00"
     }
   },
   "inicio_fase": "2026-12-21",
@@ -96,22 +96,22 @@
     "ETH-USD": "2026-12-28 Underweight",
     "QQQ": "2026-12-28 Hold",
     "EWG": "2026-12-28 Underweight",
-    "USO": "2026-12-24 Hold",
-    "FXE": "2026-12-24 Hold"
+    "USO": "2026-12-28 Hold",
+    "FXE": "2026-12-28 Underweight"
   },
   "prices": {
-    "QQQ": 677.8300170898438,
-    "SPY": 737.9500122070312,
-    "FXE": 98.49739837646484
+    "QQQ": 678.8200073242188,
+    "SPY": 737.3201293945312,
+    "FXE": 98.55999755859375
   },
-  "cash": 14632.379817081717,
+  "cash": 14632.379817081719,
   "analisis": {
-    "fecha": "2026-12-29T15:07:41+00:00",
+    "fecha": "2026-12-29T15:42:10+00:00",
     "filas": [
       [
         "Situaci\u00f3n",
         "cerca",
-        "Fase 1 (objetivo +10 %). Cuenta: 10.063 $, faltan 937 $ para el objetivo (11.000 $). D\u00edas con operaciones en esta fase: 4 (m\u00ednimo 4)."
+        "Fase 1 (objetivo +10 %). Cuenta: 10.057 $, faltan 943 $ para el objetivo (11.000 $). D\u00edas con operaciones en esta fase: 4 (m\u00ednimo 4)."
       ],
       [
         "L\u00edmites",
@@ -156,16 +156,16 @@
       [
         "Petr\u00f3leo",
         "cerca",
-        "Sin posici\u00f3n. \u00daltima nota de la IA: Hold (cierre del 2026-12-24).\n\n**Rating**: Hold **Executive Summary**: Mantener la posicion actual en USO sin realizar nuevas compras ni ventas ante la consolidacion neutral del activo. Se recomienda vigilar de cerca el soporte clave de la media movil de 200 periodos en 135.02 y el stop loss en 127.77, ajustando la exposicion unicamente si se perforan estos niveles o si se rompe con consistencia la resistencia de la EMA de 10 p"
+        "Sin posici\u00f3n. \u00daltima nota de la IA: Hold (cierre del 2026-12-28).\n\n**Rating**: Hold\n\n**Executive Summary**: Mantener la asignaci\u00f3n actual en USO sin realizar nuevas compras ni ventas. Monitorear de cerca la ruptura de la resistencia de la EMA de 10 d\u00edas (136.35) con expansi\u00f3n de volumen para buscar posibles entradas, o vigilar el soporte de la SMA de 200 d\u00edas (135.107) para la gesti\u00f3n del riesgo.\n\n**Investment Thesis**: La evidencia t\u00e9cnica y fundamental presenta un equilibrio de fuerzas que impide una inclinaci\u00f3n definitiva. Por un lado, el analista agresivo se\u00f1ala acertadamente que USO respeta la SMA de 200 d\u00edas en 135.50, respaldado por un MACD con reducci\u00f3n de presi\u00f3n bajista (0.8039) y un ATR de 4.02 que anticipa volatilidad, sumado a los riesgos geopol\u00edticos persistentes en Oriente Medio. Por otro lado, los analistas conservador y neutral argumentan con solidez que el activo cotiza por debajo de la SMA de 50 d\u00edas (145.107) con un RSI neutral en 46.21, lo que refleja una compresi\u00f3n lateral sin direcci\u00f3n clara y un riesgo latente hacia la banda inferior de Bollinger en 127.657. Ante esta falta de confirmaci\u00f3n direccional y el riesgo de una falsa ruptura, la postura equilibrada y neutral prevalece hasta que el precio supere la resistencia din\u00e1mica o ceda el soporte cr\u00edtico.\n\n**Price Target**: not provided\n\n**Time Horizon**: 3-6 months"
       ],
       [
         "Euro/d\u00f3lar",
         "cartera",
-        "Corto desde 2026-12-22 16:30 a 98.83, stop 99.75. \u00daltima nota de la IA: Hold (cierre del 2026-12-24).\n\n**Rating**: Hold **Executive Summary**: Mantener una postura neutral en FXE sin incrementar la exposici\u00f3n actual. Se recomienda evitar nuevas entradas largas o cortas hasta que el precio confirme una ruptura clara de los rangos actuales o una capitulaci\u00f3n definitiva con mayor volumen. **Investment Thesis**: El an\u00e1lisis t\u00e9cnico de FXE muestra se\u00f1ales mixtas. Por un lado, la estructura bajista de la"
+        "Corto desde 2026-12-22 16:30 a 98.83, stop 99.75. \u00daltima nota de la IA: Underweight (cierre del 2026-12-28).\n\n**Rating**: Underweight\n\n**Executive Summary**: Adoptar una postura de Underweight sobre FXE reduciendo gradualmente la exposici\u00f3n actual en los rebotes t\u00e9cnicos de corto plazo hacia el \u00e1rea de las medias m\u00f3viles. Limitar el tama\u00f1o de la orden a una fracci\u00f3n menor de la asignaci\u00f3n est\u00e1ndar para gestionar el riesgo de volatilidad estacional y baja liquidez, manteniendo un stop loss ajustado en 99.82.\n\n**Investment Thesis**: La decisi\u00f3n de mantener una recomendaci\u00f3n de Underweight se fundamenta en la s\u00f3lida estructura bajista de fondo expuesta en el debate, donde el precio opera firmemente por debajo de la EMA de 10 (98.88), la SMA de 50 (101.21) y la SMA de 200 (104.79), respaldado por m\u00e1s de 79,000 contratos netos cortos de fondos apalancados reportados por la CFTC. Si bien el analista agresivo defiende una entrada en corto inmediata y el conservador advierte sobre la fragilidad del RSI en 35.78 y la baja liquidez festiva (63,500 acciones), la postura neutral equilibra ambos argumentos al reconocer la tendencia macroecon\u00f3mica bajista pero exigiendo disciplina quir\u00fargica y una fracci\u00f3n menor de asignaci\u00f3n para evitar falsas rupturas en los rebotes. Lo que cambiar\u00eda esta tesis ser\u00eda una ruptura consolidada por encima de las medias m\u00f3viles r\u00e1pidas acompa\u00f1ada de un incremento sostenido en el volumen comprador.\n\n**Price Target**: 95.0\n\n**Time Horizon**: 1-3 months"
       ]
     ],
     "resumen": "Prueba FTMO de 10.000 $ con las notas del equipo de IAs en 8 activos (compra con Buy/Overweight, corto con Sell, cierra con Underweight). Sin backtest posible."
   },
-  "last_bar": "2026-12-29 14:00",
-  "actualizado": "2026-12-29T15:07:41+00:00"
+  "last_bar": "2026-12-29 14:30",
+  "actualizado": "2026-12-29T15:42:10+00:00"
 }

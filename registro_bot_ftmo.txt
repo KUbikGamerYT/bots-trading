@@ -1,18 +1,3 @@
---- 24/12/2026 17:52
-Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 10,057.16 $, intento 1
---- 24/12/2026 18:07
-Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 10,061.31 $, intento 1
---- 24/12/2026 18:09
-Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 10,063.26 $, intento 1
---- 24/12/2026 18:13
-Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 10,058.14 $, intento 1
---- 24/12/2026 19:07
-Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 10,052.23 $, intento 1
---- 24/12/2026 20:07
-Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 10,048.80 $, intento 1
---- 24/12/2026 21:07
-Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 10,048.80 $, intento 1
---- 24/12/2026 21:47 DECISIÓN DIARIA
 La IA ya analizó el último cierre de los 5 activos propios. Nada que hacer.
 --- 24/12/2026 22:07
 Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 10,048.80 $, intento 1
@@ -610,3 +595,6 @@ Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environme
 Decisión diaria: Petróleo (cierre del 2026-12-28), Euro/dólar (cierre del 2026-12-28)
   Petróleo       nota de la IA: Hold
   Euro/dólar     nota de la IA: Underweight
+--- 29/12/2026 16:42
+  Nota nueva de la IA para Euro/dólar: Underweight (cierre del 2026-12-28); se ejecuta en la próxima vela de 1 h
+Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 10,057.09 $, intento 1
