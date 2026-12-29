@@ -1,6 +1,3 @@
---- 25/12/2026 12:38
-Capital simulado (agente IA Santander): 1001.82 €  (precio 10.740 €, hoy +0.0 %, lo normal ±2.0 %)
-  op. 1: 1/3 tramos, invertido 65.80 €, valor 67.62 €, stop 9.331 €
 --- 25/12/2026 12:53
 Capital simulado (agente IA Santander): 1001.82 €  (precio 10.740 €, hoy +0.0 %, lo normal ±2.0 %)
   op. 1: 1/3 tramos, invertido 65.80 €, valor 67.62 €, stop 9.331 €
@@ -598,3 +595,6 @@ Capital simulado (agente IA Santander): 1001.96 €  (precio 10.762 €, hoy +0.
 --- 29/12/2026 10:23
 Capital simulado (agente IA Santander): 1001.83 €  (precio 10.742 €, hoy +0.4 %, lo normal ±2.0 %)
   op. 1: 1/3 tramos, invertido 65.80 €, valor 67.63 €, stop 9.331 €
+--- 29/12/2026 10:25
+Capital simulado (agente IA Santander): 1001.80 €  (precio 10.736 €, hoy +0.3 %, lo normal ±2.0 %)
+  op. 1: 1/3 tramos, invertido 65.80 €, valor 67.60 €, stop 9.331 €
