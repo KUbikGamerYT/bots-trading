@@ -1,6 +1,3 @@
-           **Rating**: Hold **Executive Summary**: Mantener la asignación actual sin incrementar exposición en GLD. Evitar nuevas compras hasta que el instrumento supere con volumen operativo las medias móviles clave y confirme una ruptura real de su tendencia 
-Capital simulado (agente IA): 105.25 €
-  S&P 500  valor 34.76 €  (+6.2 %)
 --- 25/12/2026 15:37
 Capital simulado (agente IA): 105.25 €
   S&P 500  valor 34.76 €  (+6.2 %)
@@ -596,5 +593,8 @@ Capital simulado (agente IA): 105.33 €
 Capital simulado (agente IA): 105.32 €
   S&P 500  valor 34.83 €  (+6.4 %)
 --- 29/12/2026 07:09
+Capital simulado (agente IA): 105.31 €
+  S&P 500  valor 34.82 €  (+6.4 %)
+--- 29/12/2026 08:08
 Capital simulado (agente IA): 105.31 €
   S&P 500  valor 34.82 €  (+6.4 %)
