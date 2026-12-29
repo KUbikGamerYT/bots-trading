@@ -1,6 +1,4 @@
 Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 10,048.80 $, intento 1
---- 24/12/2026 23:07
-Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 10,048.80 $, intento 1
 --- 24/12/2026 23:09
 Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 10,048.80 $, intento 1
 --- 24/12/2026 23:47
@@ -598,3 +596,5 @@ Decisión diaria: Petróleo (cierre del 2026-12-28), Euro/dólar (cierre del 202
 Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 10,057.09 $, intento 1
 --- 29/12/2026 16:52
 Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 10,057.49 $, intento 1
+--- 29/12/2026 17:07
+Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 10,054.46 $, intento 1
