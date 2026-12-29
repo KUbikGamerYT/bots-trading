@@ -1,6 +1,3 @@
-Decisión diaria: Bitcoin (cierre del 2026-12-24), S&P 500 (cierre del 2026-12-24), Oro (cierre del 2026-12-24)
-  Bitcoin   nota de la IA: Hold
-           **Rating**: Hold **Executive Summary**: Mantener la asignación actual de BTC-USD sin realizar nuevas compras ni ventas ante la indecisión técnica en la resistencia de $50,000. Se recomienda conservar el stop loss en $42,800.0 con un horizonte de medi
   S&P 500   nota de la IA: Overweight
            **Rating**: Overweight **Executive Summary**: Adoptar una postura Overweight mediante una acumulación gradual y escalonada de SPY, dividiendo la exposición en tramos para mitigar el riesgo de volatilidad derivado de un ATR de $11.85. Establecer un st
   Oro       nota de la IA: Hold
@@ -597,4 +594,7 @@ Capital simulado (agente IA): 105.32 €
   S&P 500  valor 34.83 €  (+6.4 %)
 --- 29/12/2026 06:08
 Capital simulado (agente IA): 105.33 €
+  S&P 500  valor 34.83 €  (+6.4 %)
+--- 29/12/2026 07:08
+Capital simulado (agente IA): 105.32 €
   S&P 500  valor 34.83 €  (+6.4 %)
