@@ -216,3 +216,5 @@ En tendencia alcista: 11 de 30 empresas. Huecos libres: 10.
 Capital simulado (agente IA 30 acciones): 10000.00 €  | fondo MSCI World con el mismo dinero: 10020.45 €
 --- 29/12/2026 02:33
 Capital simulado (agente IA 30 acciones): 10000.00 €  | fondo MSCI World con el mismo dinero: 10020.45 €
+--- 29/12/2026 02:47
+Capital simulado (agente IA 30 acciones): 10000.00 €  | fondo MSCI World con el mismo dinero: 10020.45 €

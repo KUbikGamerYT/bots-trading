@@ -1,6 +1,3 @@
-  S&P 500  valor 34.76 €  (+6.2 %)
---- 25/12/2026 15:11 DECISIÓN DIARIA
-Reddit RSS fetch failed for r/Bitcoin+CryptoCurrency+CryptoMarkets · BTC: HTTP Error 404: Not Found
 Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
 Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
 Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
@@ -598,3 +595,6 @@ Capital simulado (agente IA): 105.30 €
 --- 29/12/2026 02:33
 Capital simulado (agente IA): 105.37 €
   S&P 500  valor 34.87 €  (+6.5 %)
+--- 29/12/2026 02:47
+Capital simulado (agente IA): 105.37 €
+  S&P 500  valor 34.88 €  (+6.5 %)
