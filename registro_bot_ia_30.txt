@@ -336,3 +336,6 @@ Capital simulado (agente IA 30 acciones): 9998.95 €  | fondo MSCI World con el
 --- 29/12/2026 16:42
 Capital simulado (agente IA 30 acciones): 10000.00 €  | fondo MSCI World con el mismo dinero: 10020.45 €
   Lockheed Martin    -0.0 %  stop 594.83 (-5.2 % desde la entrada)
+--- 29/12/2026 16:53
+Capital simulado (agente IA 30 acciones): 9999.61 €  | fondo MSCI World con el mismo dinero: 10020.45 €
+  Lockheed Martin    -0.2 %  stop 594.83 (-5.2 % desde la entrada)

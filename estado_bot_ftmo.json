@@ -100,13 +100,13 @@
     "FXE": "2026-12-28 Underweight"
   },
   "prices": {
-    "QQQ": 678.8200073242188,
-    "SPY": 737.3201293945312,
-    "FXE": 98.55999755859375
+    "QQQ": 678.02001953125,
+    "SPY": 736.7337036132812,
+    "FXE": 98.50499725341797
   },
-  "cash": 14632.379817081719,
+  "cash": 14632.379817081717,
   "analisis": {
-    "fecha": "2026-12-29T15:42:10+00:00",
+    "fecha": "2026-12-29T15:52:45+00:00",
     "filas": [
       [
         "Situaci\u00f3n",
@@ -167,5 +167,5 @@
     "resumen": "Prueba FTMO de 10.000 $ con las notas del equipo de IAs en 8 activos (compra con Buy/Overweight, corto con Sell, cierra con Underweight). Sin backtest posible."
   },
   "last_bar": "2026-12-29 14:30",
-  "actualizado": "2026-12-29T15:42:10+00:00"
+  "actualizado": "2026-12-29T15:52:45+00:00"
 }
