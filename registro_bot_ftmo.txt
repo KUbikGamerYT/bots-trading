@@ -1,6 +1,4 @@
 Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
-Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
-Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
 Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · EWG: HTTP Error 404: Not Found
 Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
 Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
@@ -597,4 +595,6 @@ Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 10,069.11 $, intento 1
 --- 30/12/2026 12:53
 Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 10,069.11 $, intento 1
 --- 30/12/2026 13:07
+Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 10,069.11 $, intento 1
+--- 30/12/2026 13:22
 Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 10,069.11 $, intento 1
