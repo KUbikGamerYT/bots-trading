@@ -1,25 +1,3 @@
-Capital simulado (agente IA): 105.38 €
-  S&P 500  valor 34.89 €  (+6.6 %)
---- 27/12/2026 16:08
-Capital simulado (agente IA): 105.38 €
-  S&P 500  valor 34.89 €  (+6.6 %)
---- 27/12/2026 17:08
-Capital simulado (agente IA): 105.38 €
-  S&P 500  valor 34.89 €  (+6.6 %)
---- 27/12/2026 18:08
-Capital simulado (agente IA): 105.38 €
-  S&P 500  valor 34.89 €  (+6.6 %)
---- 27/12/2026 18:10
-Capital simulado (agente IA): 105.38 €
-  S&P 500  valor 34.89 €  (+6.6 %)
---- 27/12/2026 19:08
-Capital simulado (agente IA): 105.38 €
-  S&P 500  valor 34.89 €  (+6.6 %)
---- 27/12/2026 19:50
-Capital simulado (agente IA): 105.38 €
-  S&P 500  valor 34.89 €  (+6.6 %)
---- 27/12/2026 20:08
-Capital simulado (agente IA): 105.38 €
   S&P 500  valor 34.89 €  (+6.6 %)
 --- 27/12/2026 20:54 DECISIÓN DIARIA
 La IA ya analizó el último cierre de los 3 activos. Nada que hacer.
@@ -617,3 +595,6 @@ Decisión diaria: Bitcoin (cierre del 2026-12-29), S&P 500 (cierre del 2026-12-2
            **Rating**: Hold **Executive Summary**: Mantener la posición actual de GLD sin realizar nuevas compras ni recortes tácticos. Se recomienda observar de cerca el soporte en la banda inferior de Bollinger en 323.00 con un stop loss de referencia en 311.
 Capital simulado (agente IA): 105.37 €
   S&P 500  valor 34.87 €  (+6.5 %)
+--- 30/12/2026 16:40
+Capital simulado (agente IA): 105.26 €
+  S&P 500  valor 34.77 €  (+6.2 %)
