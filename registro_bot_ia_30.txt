@@ -582,3 +582,7 @@ Crumb fetch rate-limited (HTTP 429), continuing without crumb
 Capital simulado (agente IA 30 acciones): 10006.72 €  | fondo MSCI World con el mismo dinero: 10020.45 €
   Lockheed Martin    +0.8 %  stop 594.83 (-5.2 % desde la entrada)
   Munich Re          -0.2 %  stop 580.88 (-3.4 % desde la entrada)
+--- 30/12/2026 19:08
+Capital simulado (agente IA 30 acciones): 10006.63 €  | fondo MSCI World con el mismo dinero: 10020.45 €
+  Lockheed Martin    +0.9 %  stop 594.83 (-5.2 % desde la entrada)
+  Munich Re          -0.2 %  stop 580.88 (-3.4 % desde la entrada)
