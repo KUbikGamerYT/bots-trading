@@ -1,6 +1,4 @@
 Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 10,056.08 $, intento 1
---- 25/12/2026 21:09
-Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 10,056.08 $, intento 1
 --- 25/12/2026 21:46 DECISIÓN DIARIA
 La IA ya analizó el último cierre de los 5 activos propios. Nada que hacer.
 --- 25/12/2026 22:07
@@ -598,3 +596,5 @@ Decisión diaria: Ethereum (cierre del 2026-12-29), Nasdaq 100 (cierre del 2026-
 --- 30/12/2026 16:39
   Nota nueva de la IA para Nasdaq 100: Overweight (cierre del 2026-12-29); se ejecuta en la próxima vela de 1 h
 Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 10,054.57 $, intento 1
+--- 30/12/2026 16:52
+Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 10,056.09 $, intento 1
