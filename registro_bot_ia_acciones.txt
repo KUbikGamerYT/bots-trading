@@ -1,12 +1,5 @@
   Google   valor 21.49 €  (+9.1 %)
   Nvidia   valor 20.53 €  (+0.2 %)
---- 29/12/2026 05:08
-Capital simulado (agente IA acciones): 105.23 €
-  Apple    valor 20.44 €  (+2.2 %)
-  Microsoft valor 21.22 €  (+6.1 %)
-  Amazon   valor 21.55 €  (+8.7 %)
-  Google   valor 21.49 €  (+9.1 %)
-  Nvidia   valor 20.53 €  (+0.2 %)
 --- 29/12/2026 06:08
 Capital simulado (agente IA acciones): 105.25 €
   Apple    valor 20.44 €  (+2.2 %)
@@ -592,6 +585,13 @@ Capital simulado (agente IA acciones): 105.10 €
   Google   valor 21.26 €  (+8.0 %)
   Nvidia   valor 20.39 €  (-0.4 %)
 --- 30/12/2026 12:08
+Capital simulado (agente IA acciones): 105.08 €
+  Apple    valor 20.52 €  (+2.6 %)
+  Microsoft valor 21.25 €  (+6.2 %)
+  Amazon   valor 21.66 €  (+9.3 %)
+  Google   valor 21.26 €  (+7.9 %)
+  Nvidia   valor 20.39 €  (-0.5 %)
+--- 30/12/2026 12:23
 Capital simulado (agente IA acciones): 105.08 €
   Apple    valor 20.52 €  (+2.6 %)
   Microsoft valor 21.25 €  (+6.2 %)
