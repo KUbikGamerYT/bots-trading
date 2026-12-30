@@ -1,18 +1,31 @@
 {
-  "cash": 9475.237372410524,
+  "cash": 8702.814140733795,
   "pos": {
     "LMT": {
       "units": 0.8929757212452023,
       "entry": 627.5025,
       "stop": 594.8318,
-      "max": 631.0499877929688,
+      "max": 635.9899291992188,
       "atr": 0.02007,
       "nota": "Overweight",
       "motivo_ia": "**Rating**: Overweight **Executive Summary**: Se recomienda acumular posiciones gradualmente en LMT aprovechando los retrocesos hacia la zona de 612.00 - 615.00, evitando comprar en el pico de la banda superior. Asigne un 4% de la cartera y establezca un stop-loss estricto en 601.50 para mitigar el riesgo derivado de una volatilidad moderada-alta. **Investment Thesis**: La tesis alcista prevalece gracias a la s\u00f3lida estructura t\u00e9cnica de LMT, respaldada por cotizar por encima de la EMA de 10 y l",
       "time": "2026-12-29 16:41",
       "coste_eur": 524.7626275894756,
-      "valor_eur": 530.2013389834037,
+      "valor_eur": 532.9820323385052,
       "stop_dia": "2026-12-29"
+    },
+    "MUV2.DE": {
+      "units": 1.2848024478987483,
+      "entry": 601.2,
+      "stop": 580.8776,
+      "max": 601.2,
+      "atr": 0.01275,
+      "nota": "Overweight",
+      "motivo_ia": "**Rating**: Overweight **Executive Summary**: Ejecutar una entrada gradual en MUV2.DE incrementando la exposici\u00f3n de forma escalonada con un 50% de la posici\u00f3n planeada inicialmente. Se establece la gesti\u00f3n de riesgo con un stop loss en 580.98, manteniendo liquidez para ampliar si se produce un retroceso hacia la media m\u00f3vil de 50 periodos. **Investment Thesis**: La tesis alcista se impone gracias a la robusta estructura de MUV2.DE respaldada por una media m\u00f3vil de 200 sesiones en 521.38 y una S",
+      "time": "2026-12-30 16:38",
+      "coste_eur": 772.4232316767276,
+      "valor_eur": 772.4232316767276,
+      "stop_dia": "2026-12-30"
     }
   },
   "pendientes": {},
@@ -40,14 +53,32 @@
     "LMT": {
       "dia": "2026-12-29",
       "nota": "Overweight"
+    },
+    "TTE.PA": {
+      "dia": "2026-12-30",
+      "nota": "Hold"
+    },
+    "MUV2.DE": {
+      "dia": "2026-12-30",
+      "nota": "Overweight"
+    },
+    "RACE.MI": {
+      "dia": "2026-12-30",
+      "nota": "Hold"
     }
   },
   "positions": {
     "Lockheed Martin": {
       "units": 0.8929757212452023,
-      "entry": 590.6053651379334,
-      "stop": 559.8557016659761,
+      "entry": 591.1073572548956,
+      "stop": 560.3315577374952,
       "time": "2026-12-29 16:41"
+    },
+    "Munich Re": {
+      "units": 1.2848024478987483,
+      "entry": 601.2,
+      "stop": 580.8776,
+      "time": "2026-12-30 16:38"
     }
   },
   "last_bar": "2026-12-30",
@@ -161,9 +192,10 @@
     "fecha": "2026-12-30"
   },
   "prices": {
-    "Lockheed Martin": 593.7466454788591
+    "Lockheed Martin": 596.8606084780143,
+    "Munich Re": 600.0
   },
-  "actualizado": "2026-12-30T14:38:38+00:00",
+  "actualizado": "2026-12-30T15:38:53+00:00",
   "analisis": {
     "resumen": "\u00daltimo an\u00e1lisis del equipo de IAs por empresa. Cada d\u00eda de bolsa analiza hasta 3 candidatas en tendencia alcista (o repasa una que ya tiene); solo compra con Buy u Overweight. Lista de 30 empresas elegida por la IA el 2026-12-27: Microsoft, Nvidia, Broadcom, ASML, SAP, Salesforce, Meta, Deutsche Telekom, Eli Lilly, Thermo Fisher, AbbVie, Sanofi, Visa, Mastercard, BlackRock, JPMorgan, Munich Re, Caterpillar, Union Pacific, Siemens, Schneider Electric, Lockheed Martin, Rheinmetall, Inditex, Ferrari, Coca-Cola, Costco, ExxonMobil, TotalEnergies, Linde.",
     "filas": [
@@ -193,13 +225,28 @@
         "Nota de la IA: Overweight (compra / mantiene su parte). An\u00e1lisis del 2026-12-28:\n\n**Rating**: Overweight\n\n**Executive Summary**: Se recomienda acumular posiciones gradualmente en LMT aprovechando los retrocesos hacia la zona de 612.00 - 615.00, evitando comprar en el pico de la banda superior. Asigne un 4% de la cartera y establezca un stop-loss estricto en 601.50 para mitigar el riesgo derivado de una volatilidad moderada-alta.\n\n**Investment Thesis**: La tesis alcista prevalece gracias a la s\u00f3lida estructura t\u00e9cnica de LMT, respaldada por cotizar por encima de la EMA de 10 y las SMA de 50 y 200, un RSI en 59.60 que indica impulso comprador sano y un MACD positivo. Aunque el analista conservador advierte con raz\u00f3n sobre la volatilidad a corto plazo y la proximidad de la banda superior de Bollinger, el analista neutral y el gestor coinciden en que descartar la tendencia estructural por ruido geopol\u00edtico es un error. La estrategia de sobreponderar con un tama\u00f1o controlado y entradas escalonadas permite capturar el impulso alcista protegi\u00e9ndose del riesgo de correcci\u00f3n a corto plazo.\n\n**Price Target**: not provided\n\n**Time Horizon**: 3-6 months"
       ],
       [
+        "Munich Re",
+        "si",
+        "Nota de la IA: Overweight (compra / mantiene su parte). An\u00e1lisis del 2026-12-29:\n\n**Rating**: Overweight\n\n**Executive Summary**: Ejecutar una entrada gradual en MUV2.DE incrementando la exposici\u00f3n de forma escalonada con un 50% de la posici\u00f3n planeada inicialmente. Se establece la gesti\u00f3n de riesgo con un stop loss en 580.98, manteniendo liquidez para ampliar si se produce un retroceso hacia la media m\u00f3vil de 50 periodos.\n\n**Investment Thesis**: La tesis alcista se impone gracias a la robusta estructura de MUV2.DE respaldada por una media m\u00f3vil de 200 sesiones en 521.38 y una SMA de 50 en 576.06. Aunque los analistas conservadores y neutrales advierten correctamente sobre la proximidad de la banda superior de Bollinger en 600.69 y el riesgo de agotamiento estacional de fin de a\u00f1o, el impulso del MACD, el VWMA en 580.98 y un RSI de 63.71 demuestran fortaleza institucional sin sobrecompra extrema. Para conciliar estas posturas, la estrategia \u00f3ptima es una entrada fraccionada que captura la tendencia principal mitigando el riesgo de corto plazo.\n\n**Price Target**: not provided\n\n**Time Horizon**: 3-6 months"
+      ],
+      [
+        "TotalEnergies",
+        "cerca",
+        "Nota de la IA: Hold (no toca nada). An\u00e1lisis del 2026-12-29:\n\n**Rating**: Hold\n\n**Executive Summary**: Mantener la asignaci\u00f3n actual en TTE.PA sin realizar nuevas compras ni recortes. Vigilar de cerca el soporte din\u00e1mico en la zona de 79.80 - 80.00; si el precio perfora este nivel a la baja, se evaluar\u00e1 reducir la exposici\u00f3n hacia la media de 200 sesiones en 76.00 con un horizonte temporal a medio plazo.\n\n**Investment Thesis**: Tras sopesar las posturas de los analistas, la evidencia t\u00e9cnica muestra un escenario de consolidaci\u00f3n dubitativo m\u00e1s que una ruptura direccional clara. Aunque el analista agresivo se\u00f1ala correctamente la tendencia alcista por encima de las medias m\u00f3viles, el histograma MACD positivo y la mejora en el ranking de Zacks, la postura neutral y conservadora prevalece al destacar la fragilidad del rebote desde los m\u00ednimos de diciembre y la proximidad de los riesgos geopol\u00edticos sectoriales. Con el precio operando ajustadamente sobre el soporte din\u00e1mico de 79.89 y una media m\u00f3vil de 50 sesiones, la convicci\u00f3n compradora resulta insuficiente para justificar nuevas entradas, haciendo prudente mantener la posici\u00f3n actual y esperar una confirmaci\u00f3n de ruptura por encima de 81.00 o un retroceso controlado.\n\n**Price Target**: not provided\n\n**Time Horizon**: 3-6 months"
+      ],
+      [
         "Sanofi",
         "cerca",
         "Nota de la IA: Hold (no toca nada). An\u00e1lisis del 2026-12-24:\n\n**Rating**: Hold\n\n**Executive Summary**: Mantener la posici\u00f3n actual en SAN.PA sin realizar nuevas compras a los niveles de precios actuales de 100.80 EUR debido a los riesgos de sobrecompra a corto plazo. Esperar a un retroceso t\u00e1ctico hacia la zona de la EMA de 10 periodos (aprox. 98.83 EUR) o soporte inferior antes de reevaluar un incremento de exposici\u00f3n, con un stop loss estructurado en los 96.00 EUR.\n\n**Investment Thesis**: La tesis neutral y conservadora se impone al sopesar la evidencia t\u00e9cnica a corto plazo frente a los s\u00f3lidos fundamentos a largo plazo de Sanofi (SAN.PA). Si bien el analista agresivo destaca catalizadores clave como la aprobaci\u00f3n regulatoria de Dupixent en Jap\u00f3n y una estructura alcista con el precio cotizando por encima de las medias m\u00f3viles de 50 y 200 periodos, los indicadores de impulso y volatilidad se\u00f1alan un agotamiento inminente. Espec\u00edficamente, el RSI se sit\u00faa en 69.62 al borde de la sobrecompra, el precio roza la Banda de Bollinger superior (101.41 EUR) y el histograma MACD muestra un valor negativo (macdh = -0.46), lo que evidencia una desaceleraci\u00f3n temporal del impulso comprador. Comprar de manera agresiva en los m\u00e1ximos actuales expone la cartera a una correcci\u00f3n t\u00e1ctica de digesti\u00f3n de beneficios. Por tanto, la postura de mantener es la m\u00e1s adecuada para preservar capital, a la espera de un pullback saludable que confirme la continuidad del rally estructural antes de realizar nuevas incorporaciones.\n\n**Price Target**: 104.5\n\n**Time Horizon**: 3-6 meses"
+      ],
+      [
+        "Ferrari",
+        "cerca",
+        "Nota de la IA: Hold (no toca nada). An\u00e1lisis del 2026-12-29:\n\n**Rating**: Hold\n\n**Executive Summary**: Mantener una postura neutral de pausa y evitar compras agresivas en los m\u00e1ximos actuales (~386.20). Se recomienda una acumulaci\u00f3n t\u00e1ctica escalonada solo ante un retroceso hacia soportes t\u00e9cnicos para mitigar el riesgo de sobre-extensi\u00f3n a corto plazo. El horizonte temporal sugerido es de 3 a 6 meses.\n\n**Investment Thesis**: El debate refleja una tensi\u00f3n clara entre la solidez institucional a largo plazo de RACE.MI (respaldada por la cartera de pedidos hasta 2028 y la acumulaci\u00f3n de 'smart money' como Tiger Global) y la evidente sobre-extensi\u00f3n t\u00e9cnica a corto plazo (con el precio rozando la banda superior de Bollinger en 389.56 y un MACD robusto en 4.19). Aunque el analista agresivo defiende un rally de continuaci\u00f3n y el conservador exige una correcci\u00f3n profunda hasta los 368.79, la evidencia se equilibra al no existir un margen de error amplio en los precios actuales. La tesis se inclina hacia una pausa t\u00e1ctica o acumulaci\u00f3n fraccionada propuesta por el analista neutral para evitar deslizamientos por volatilidad (ATR de 8.10), manteniendo la cautela hasta que se confirme un respiro saludable hacia soportes din\u00e1micos.\n\n**Price Target**: 389.56\n\n**Time Horizon**: 3-6 months"
       ]
     ],
-    "fecha": "2026-12-29T15:39:40+00:00"
+    "fecha": "2026-12-30T15:38:53+00:00"
   },
-  "decidido_dia": "2026-12-29",
-  "ultima_decision": "2026-12-29T15:41:10+00:00"
+  "decidido_dia": "2026-12-30",
+  "ultima_decision": "2026-12-30T15:38:53+00:00"
 }

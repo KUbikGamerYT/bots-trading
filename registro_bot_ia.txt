@@ -598,3 +598,22 @@ Capital simulado (agente IA): 105.39 €
 --- 30/12/2026 15:38
 Capital simulado (agente IA): 105.37 €
   S&P 500  valor 34.87 €  (+6.5 %)
+--- 30/12/2026 15:39 DECISIÓN DIARIA
+Reddit RSS fetch failed for r/Bitcoin+CryptoCurrency+CryptoMarkets · BTC: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · SPY: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · GLD: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Decisión diaria: Bitcoin (cierre del 2026-12-29), S&P 500 (cierre del 2026-12-29), Oro (cierre del 2026-12-29)
+  Bitcoin   nota de la IA: Hold
+           **Rating**: Hold **Executive Summary**: Mantener la posicion actual en BTC-USD sin realizar compras ni ventas adicionales ante un mercado atrapado en una zona de compresion neutral. Monitorear de cerca el soporte clave en 47,000 USD y la resistencia 
+  S&P 500   nota de la IA: Hold
+           **Rating**: Hold **Executive Summary**: Mantener la asignación actual en SPY sin incrementar exposición ni realizar nuevas entradas tácticas. Se recomienda esperar a que regrese el volumen institucional y se disipen los riesgos estacionales y de cibe
+  Oro       nota de la IA: Hold
+           **Rating**: Hold **Executive Summary**: Mantener la posición actual de GLD sin realizar nuevas compras ni recortes tácticos. Se recomienda observar de cerca el soporte en la banda inferior de Bollinger en 323.00 con un stop loss de referencia en 311.
+Capital simulado (agente IA): 105.37 €
+  S&P 500  valor 34.87 €  (+6.5 %)

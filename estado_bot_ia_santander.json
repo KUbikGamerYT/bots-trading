@@ -35,19 +35,19 @@
   "ultima_nota": "Hold",
   "start": "2026-12-21T19:44:45.762914+00:00",
   "prices": {
-    "SAN.MC": 10.79800033569336
+    "SAN.MC": 10.779999732971191
   },
-  "actualizado": "2026-12-30T14:38:33+00:00",
+  "actualizado": "2026-12-30T15:11:49+00:00",
   "analisis": {
     "resumen": "\u00daltimo an\u00e1lisis del equipo de IAs sobre Banco Santander (dos veces cada d\u00eda de bolsa: antes de abrir y por la tarde).",
     "filas": [
       [
         "Santander",
         "cartera",
-        "Nota de la IA: Hold (no toca nada). An\u00e1lisis del 2026-12-29 (tarde):\n\n**Rating**: Hold\n\n**Executive Summary**: Mantener la asignaci\u00f3n actual en SAN.MC sin incrementar la exposici\u00f3n larga. Evitar la compra de nuevas posiciones hasta que el precio logre superar de manera consistente la media m\u00f3vil de 200 sesiones situada en 11.21. Proteger el capital existente estableciendo un nivel de vigilancia defensivo en torno al soporte de la banda inferior de Bollinger en 10.00.\n\n**Investment Thesis**: El debate refleja una clara tensi\u00f3n entre el optimismo t\u00e1ctico a corto plazo defendido por el analista agresivo, apoyado en el cruce del MACD y la superaci\u00f3n de la media de 50 sesiones (10.71), y la cautela estructural del analista conservador y el neutral. Aunque existen catalizadores macroecon\u00f3micos positivos como la disciplina de costes y la rotaci\u00f3n hacia valores europeos, la evidencia demuestra que el precio sigue operando por debajo de la media m\u00f3vil de 200 sesiones (11.21), un muro t\u00e9cnico relevante. La falta de fuerza para romper esta resistencia de largo plazo equilibra el panorama, haciendo que la postura de mantener sea la m\u00e1s adecuada hasta que se confirme una ruptura definitiva o se produzca un retroceso controlado hacia soportes clave.\n\n**Price Target**: 11.21\n\n**Time Horizon**: 3-6 months"
+        "Nota de la IA: Hold (no toca nada). An\u00e1lisis del 2026-12-30 (tarde):\n\n**Rating**: Hold\n\n**Executive Summary**: Mantener la posici\u00f3n actual en SAN.MC sin realizar nuevas compras ni ventas agresivas. Supervisar de cerca el comportamiento del precio en torno al soporte de la media de 50 sesiones (10.69) y la resistencia de la media de 200 sesiones (11.22) antes de comprometer nuevo capital.\n\n**Investment Thesis**: El debate refleja una tensi\u00f3n equilibrada entre el impulso t\u00e9cnico a corto plazo y la resistencia estructural a largo plazo. Por un lado, el analista agresivo destaca la superaci\u00f3n de la media de 50 sesiones (10.69), un MACD positivo (+0.0731), un RSI en 54.84 y s\u00f3lidos fundamentales de Banco Santander para 2026 junto con una rotaci\u00f3n de capital institucional hacia Europa. Por otro lado, el analista conservador advierte justificadamente que el precio sigue cotizando por debajo de la media de 200 sesiones (11.222), lo que denota una fase correctiva de fondo y limita el potencial ante la banda superior de Bollinger en 11.0665. El analista neutral propone un t\u00e9rmino medio de acumulaci\u00f3n en recortes (10.65-10.70). Al sopesar las posturas, la evidencia se equilibra entre el rebote t\u00e1ctico y el techo macroecon\u00f3mico, justificando una postura de espera prudente (Hold) hasta que ocurra una ruptura t\u00e9cnica clara.\n\n**Price Target**: not provided\n\n**Time Horizon**: 3-6 months"
       ]
     ],
-    "fecha": "2026-12-29T15:23:40+00:00"
+    "fecha": "2026-12-30T15:11:49+00:00"
   },
   "turnos_hechos": [
     "2026-12-21 tarde",
@@ -57,8 +57,9 @@
     "2026-12-25 ma\u00f1ana",
     "2026-12-28 tarde",
     "2026-12-29 ma\u00f1ana",
-    "2026-12-29 tarde"
+    "2026-12-29 tarde",
+    "2026-12-30 tarde"
   ],
-  "ultima_decision": "2026-12-29T15:23:40+00:00",
+  "ultima_decision": "2026-12-30T15:11:49+00:00",
   "n_ops": 1
 }
