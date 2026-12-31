@@ -1,6 +1,3 @@
-La sesión del 2026-12-24 ya está procesada. Nada que hacer.
-Capital simulado (rebotes): 96.98 €
-  Bonos EE.UU. 20+       valor 32.27 €  (-0.3 %)
 --- 28/12/2026 12:08
 La sesión del 2026-12-24 ya está procesada. Nada que hacer.
 Capital simulado (rebotes): 97.00 €
@@ -596,5 +593,8 @@ Capital simulado (rebotes): 97.06 €
 La sesión del 2026-12-30 ya está procesada. Nada que hacer.
 Capital simulado (rebotes): 97.06 €
 --- 31/12/2026 09:08
+La sesión del 2026-12-30 ya está procesada. Nada que hacer.
+Capital simulado (rebotes): 97.06 €
+--- 31/12/2026 09:23
 La sesión del 2026-12-30 ya está procesada. Nada que hacer.
 Capital simulado (rebotes): 97.06 €
