@@ -11,7 +11,7 @@
       "motivo_ia": "**Rating**: Overweight **Executive Summary**: Se recomienda acumular posiciones gradualmente en LMT aprovechando los retrocesos hacia la zona de 612.00 - 615.00, evitando comprar en el pico de la banda superior. Asigne un 4% de la cartera y establezca un stop-loss estricto en 601.50 para mitigar el riesgo derivado de una volatilidad moderada-alta. **Investment Thesis**: La tesis alcista prevalece gracias a la s\u00f3lida estructura t\u00e9cnica de LMT, respaldada por cotizar por encima de la EMA de 10 y l",
       "time": "2026-12-29 16:41",
       "coste_eur": 524.7626275894756,
-      "valor_eur": 530.8384904607315,
+      "valor_eur": 531.2119348534677,
       "stop_dia": "2026-12-29"
     },
     "MUV2.DE": {
@@ -74,8 +74,8 @@
   "positions": {
     "Lockheed Martin": {
       "units": 0.8929757212452023,
-      "entry": 594.7468582979027,
-      "stop": 563.7815694211359,
+      "entry": 594.8096282304573,
+      "stop": 563.8410712589252,
       "time": "2026-12-29 16:41"
     },
     "Munich Re": {
@@ -196,10 +196,10 @@
     "fecha": "2026-12-31"
   },
   "prices": {
-    "Lockheed Martin": 594.4601603731268,
+    "Lockheed Martin": 594.8783625524821,
     "Munich Re": 600.0
   },
-  "actualizado": "2026-12-31T18:08:25+00:00",
+  "actualizado": "2026-12-31T19:08:15+00:00",
   "analisis": {
     "resumen": "\u00daltimo an\u00e1lisis del equipo de IAs por empresa. Cada d\u00eda de bolsa analiza hasta 3 candidatas en tendencia alcista (o repasa una que ya tiene); solo compra con Buy u Overweight. Lista de 30 empresas elegida por la IA el 2026-12-27: Microsoft, Nvidia, Broadcom, ASML, SAP, Salesforce, Meta, Deutsche Telekom, Eli Lilly, Thermo Fisher, AbbVie, Sanofi, Visa, Mastercard, BlackRock, JPMorgan, Munich Re, Caterpillar, Union Pacific, Siemens, Schneider Electric, Lockheed Martin, Rheinmetall, Inditex, Ferrari, Coca-Cola, Costco, ExxonMobil, TotalEnergies, Linde.",
     "filas": [
