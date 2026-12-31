@@ -2,9 +2,9 @@
   "start": "2026-12-21T09:43:28.352089+00:00",
   "cobrado": 0.0,
   "cobros": 0,
-  "ultima_vela": "2026-12-31T15:00:00+00:00",
+  "ultima_vela": "2026-12-31T15:30:00+00:00",
   "fase": 1,
-  "balance": 10053.763110990783,
+  "balance": 10050.763110990783,
   "positions": {
     "QQQ": {
       "units": 3.3672669171486396,
@@ -19,26 +19,28 @@
       "time": "2026-12-22 16:30",
       "stop": 704.8944,
       "motivo": "IA: Overweight (2026-12-21)"
-    }
-  },
-  "pendientes": {
+    },
     "FXE": {
-      "nota": "Sell",
-      "fecha": "2026-12-30",
-      "desde": "2026-12-31T15:18:47+00:00"
+      "units": -102.43802211273888,
+      "entry": 97.62000274658203,
+      "time": "2026-12-31 16:30",
+      "stop": 98.41,
+      "motivo": "IA: Sell (2026-12-30)"
     }
   },
+  "pendientes": {},
   "inicio_fase": "2026-12-21",
   "dias_op": [
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
-    "2026-12-29"
+    "2026-12-29",
+    "2026-12-31"
   ],
   "dia": "2026-12-31",
   "inicio_dia": 10022.870833416093,
-  "ultima_op": "2026-12-29",
+  "ultima_op": "2026-12-31",
   "bloqueo_dia": null,
   "prudente": false,
   "intentos": 1,
@@ -94,17 +96,18 @@
     "FXE": "2026-12-30 Sell"
   },
   "prices": {
-    "QQQ": 660.2000122070312,
-    "SPY": 721.8300170898438
+    "QQQ": 659.3800048828125,
+    "SPY": 721.0599975585938,
+    "FXE": 97.5199966430664
   },
-  "cash": 4689.3569031067045,
+  "cash": 14686.356903106705,
   "analisis": {
-    "fecha": "2026-12-31T16:22:49+00:00",
+    "fecha": "2026-12-31T16:37:42+00:00",
     "filas": [
       [
         "Situaci\u00f3n",
         "cerca",
-        "Fase 1 (objetivo +10 %). Cuenta: 9.959 $, faltan 1.041 $ para el objetivo (11.000 $). D\u00edas con operaciones en esta fase: 5 (m\u00ednimo 4)."
+        "Fase 1 (objetivo +10 %). Cuenta: 9.960 $, faltan 1.040 $ para el objetivo (11.000 $). D\u00edas con operaciones en esta fase: 6 (m\u00ednimo 4)."
       ],
       [
         "L\u00edmites",
@@ -153,12 +156,12 @@
       ],
       [
         "Euro/d\u00f3lar",
-        "no",
-        "Orden pendiente: se ejecuta en la pr\u00f3xima vela de 1 hora. \u00daltima nota de la IA: Sell (cierre del 2026-12-30).\n\n**Rating**: Sell\n\n**Executive Summary**: Ejecutar una posici\u00f3n corta en FXE aprovechando un retroceso t\u00e9cnico hacia la EMA de 10 periodos en 98.57 o en los niveles actuales de 97.81. Establecer un stop loss en 98.95 para absorber la volatilidad y un take profit en 96.85, limitando el tama\u00f1o de la posici\u00f3n al 5% del portafolio con un horizonte de mediano plazo de 3 a 6 meses.\n\n**Investment Thesis**: La tesis bajista se impone con claridad respaldada por la fuerte alineaci\u00f3n de las medias m\u00f3viles, encontr\u00e1ndose el precio de FXE muy por debajo de la SMA de 50 (101.00) y de la SMA de 200 (104.72), adem\u00e1s de una divergencia macroecon\u00f3mica s\u00f3lida entre el BCE y la Reserva Federal. Aunque el analista conservador advirti\u00f3 sobre el RSI en 31.12 y el ruido estacional de diciembre, el an\u00e1lisis neutral y agresivo demuestra que la inercia del mercado es vendedora y que la sobreventa puede gestionarse esperando un pullback t\u00e1ctico hacia la zona de 98.57 en lugar de paralizarse por completo. Lo que invalidar\u00eda esta tesis ser\u00eda un rompimiento sostenido por encima del stop loss y la recuperaci\u00f3n de las medias m\u00f3viles de corto plazo.\n\n**Price Target**: 96.85\n\n**Time Horizon**: 3-6 months"
+        "cartera",
+        "Corto desde 2026-12-31 16:30 a 97.62, stop 98.41. \u00daltima nota de la IA: Sell (cierre del 2026-12-30).\n\n**Rating**: Sell\n\n**Executive Summary**: Ejecutar una posici\u00f3n corta en FXE aprovechando un retroceso t\u00e9cnico hacia la EMA de 10 periodos en 98.57 o en los niveles actuales de 97.81. Establecer un stop loss en 98.95 para absorber la volatilidad y un take profit en 96.85, limitando el tama\u00f1o de la posici\u00f3n al 5% del portafolio con un horizonte de mediano plazo de 3 a 6 meses.\n\n**Investment Thesis**: La tesis bajista se impone con claridad respaldada por la fuerte alineaci\u00f3n de las medias m\u00f3viles, encontr\u00e1ndose el precio de FXE muy por debajo de la SMA de 50 (101.00) y de la SMA de 200 (104.72), adem\u00e1s de una divergencia macroecon\u00f3mica s\u00f3lida entre el BCE y la Reserva Federal. Aunque el analista conservador advirti\u00f3 sobre el RSI en 31.12 y el ruido estacional de diciembre, el an\u00e1lisis neutral y agresivo demuestra que la inercia del mercado es vendedora y que la sobreventa puede gestionarse esperando un pullback t\u00e1ctico hacia la zona de 98.57 en lugar de paralizarse por completo. Lo que invalidar\u00eda esta tesis ser\u00eda un rompimiento sostenido por encima del stop loss y la recuperaci\u00f3n de las medias m\u00f3viles de corto plazo.\n\n**Price Target**: 96.85\n\n**Time Horizon**: 3-6 months"
       ]
     ],
     "resumen": "Prueba FTMO de 10.000 $ con las notas del equipo de IAs en 8 activos (compra con Buy/Overweight, corto con Sell, cierra con Underweight). Sin backtest posible."
   },
-  "last_bar": "2026-12-31 15:00",
-  "actualizado": "2026-12-31T16:22:49+00:00"
+  "last_bar": "2026-12-31 15:30",
+  "actualizado": "2026-12-31T16:37:42+00:00"
 }
