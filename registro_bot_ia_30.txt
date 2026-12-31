@@ -1,7 +1,3 @@
-  Analiza Mastercard (posible entrada), cierre del 2026-12-24, 6 meses +37 %
-  Mastercard         nota de la IA: Overweight
-           **Rating**: Overweight **Executive Summary**: Asignar una postura Overweight en MA de forma escalonada. Evitar la compra total al precio actual de $685.49 debido a su proximidad con la resistencia de los $690, buscando acumular gradualmente mediante 
-  fallo con gemini-3.8-flash: HTTPError HTTP Error 503: Service Unavailable
   fallo con gemini-3.8-flash: HTTPError HTTP Error 503: Service Unavailable
   -> NO compra Mastercard: la segunda opinión encontró un motivo serio: La acción acumula una subida del 37% en seis meses y cotiza al borde de la resistencia de 690 $ sin aportar un precio objetivo que demuestre potencial alcista.
 Capital simulado (agente IA 30 acciones): 10000.00 €  | fondo MSCI World con el mismo dinero: 10000.0 €
@@ -596,5 +592,9 @@ Capital simulado (agente IA 30 acciones): 10008.80 €  | fondo MSCI World con e
   Munich Re          -0.2 %  stop 580.88 (-3.4 % desde la entrada)
 --- 31/12/2026 13:53
 Capital simulado (agente IA 30 acciones): 10008.63 €  | fondo MSCI World con el mismo dinero: 10045.43 €
+  Lockheed Martin    +1.1 %  stop 594.83 (-5.2 % desde la entrada)
+  Munich Re          -0.2 %  stop 580.88 (-3.4 % desde la entrada)
+--- 31/12/2026 14:08
+Capital simulado (agente IA 30 acciones): 10008.57 €  | fondo MSCI World con el mismo dinero: 10045.43 €
   Lockheed Martin    +1.1 %  stop 594.83 (-5.2 % desde la entrada)
   Munich Re          -0.2 %  stop 580.88 (-3.4 % desde la entrada)
