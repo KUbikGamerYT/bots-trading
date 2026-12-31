@@ -1,6 +1,4 @@
 Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 10,053.23 $, intento 1
---- 27/12/2026 19:50
-Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 10,053.23 $, intento 1
 --- 27/12/2026 20:07
 Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 10,053.23 $, intento 1
 --- 27/12/2026 20:57 DECISIÓN DIARIA
@@ -598,3 +596,5 @@ Decisión diaria: Ethereum (cierre del 2026-12-30), Nasdaq 100 (cierre del 2026-
 --- 31/12/2026 16:18
   Nota nueva de la IA para Euro/dólar: Sell (cierre del 2026-12-30); se ejecuta en la próxima vela de 1 h
 Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 9,995.61 $, intento 1
+--- 31/12/2026 16:22
+Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 9,989.20 $, intento 1
