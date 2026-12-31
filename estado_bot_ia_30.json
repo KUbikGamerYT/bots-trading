@@ -11,7 +11,7 @@
       "motivo_ia": "**Rating**: Overweight **Executive Summary**: Se recomienda acumular posiciones gradualmente en LMT aprovechando los retrocesos hacia la zona de 612.00 - 615.00, evitando comprar en el pico de la banda superior. Asigne un 4% de la cartera y establezca un stop-loss estricto en 601.50 para mitigar el riesgo derivado de una volatilidad moderada-alta. **Investment Thesis**: La tesis alcista prevalece gracias a la s\u00f3lida estructura t\u00e9cnica de LMT, respaldada por cotizar por encima de la EMA de 10 y l",
       "time": "2026-12-29 16:41",
       "coste_eur": 524.7626275894756,
-      "valor_eur": 534.6431021277781,
+      "valor_eur": 531.680824660324,
       "stop_dia": "2026-12-29"
     },
     "MUV2.DE": {
@@ -65,13 +65,17 @@
     "RACE.MI": {
       "dia": "2026-12-30",
       "nota": "Hold"
+    },
+    "ITX.MC": {
+      "dia": "2026-12-31",
+      "nota": "Hold"
     }
   },
   "positions": {
     "Lockheed Martin": {
       "units": 0.8929757212452023,
-      "entry": 593.366320766904,
-      "stop": 562.4729090978202,
+      "entry": 593.2408676583257,
+      "stop": 562.3539876618238,
       "time": "2026-12-29 16:41"
     },
     "Munich Re": {
@@ -192,10 +196,10 @@
     "fecha": "2026-12-31"
   },
   "prices": {
-    "Lockheed Martin": 598.720759599432,
+    "Lockheed Martin": 595.403449400535,
     "Munich Re": 600.0
   },
-  "actualizado": "2026-12-31T14:38:39+00:00",
+  "actualizado": "2026-12-31T15:17:48+00:00",
   "analisis": {
     "resumen": "\u00daltimo an\u00e1lisis del equipo de IAs por empresa. Cada d\u00eda de bolsa analiza hasta 3 candidatas en tendencia alcista (o repasa una que ya tiene); solo compra con Buy u Overweight. Lista de 30 empresas elegida por la IA el 2026-12-27: Microsoft, Nvidia, Broadcom, ASML, SAP, Salesforce, Meta, Deutsche Telekom, Eli Lilly, Thermo Fisher, AbbVie, Sanofi, Visa, Mastercard, BlackRock, JPMorgan, Munich Re, Caterpillar, Union Pacific, Siemens, Schneider Electric, Lockheed Martin, Rheinmetall, Inditex, Ferrari, Coca-Cola, Costco, ExxonMobil, TotalEnergies, Linde.",
     "filas": [
@@ -240,13 +244,18 @@
         "Nota de la IA: Hold (no toca nada). An\u00e1lisis del 2026-12-24:\n\n**Rating**: Hold\n\n**Executive Summary**: Mantener la posici\u00f3n actual en SAN.PA sin realizar nuevas compras a los niveles de precios actuales de 100.80 EUR debido a los riesgos de sobrecompra a corto plazo. Esperar a un retroceso t\u00e1ctico hacia la zona de la EMA de 10 periodos (aprox. 98.83 EUR) o soporte inferior antes de reevaluar un incremento de exposici\u00f3n, con un stop loss estructurado en los 96.00 EUR.\n\n**Investment Thesis**: La tesis neutral y conservadora se impone al sopesar la evidencia t\u00e9cnica a corto plazo frente a los s\u00f3lidos fundamentos a largo plazo de Sanofi (SAN.PA). Si bien el analista agresivo destaca catalizadores clave como la aprobaci\u00f3n regulatoria de Dupixent en Jap\u00f3n y una estructura alcista con el precio cotizando por encima de las medias m\u00f3viles de 50 y 200 periodos, los indicadores de impulso y volatilidad se\u00f1alan un agotamiento inminente. Espec\u00edficamente, el RSI se sit\u00faa en 69.62 al borde de la sobrecompra, el precio roza la Banda de Bollinger superior (101.41 EUR) y el histograma MACD muestra un valor negativo (macdh = -0.46), lo que evidencia una desaceleraci\u00f3n temporal del impulso comprador. Comprar de manera agresiva en los m\u00e1ximos actuales expone la cartera a una correcci\u00f3n t\u00e1ctica de digesti\u00f3n de beneficios. Por tanto, la postura de mantener es la m\u00e1s adecuada para preservar capital, a la espera de un pullback saludable que confirme la continuidad del rally estructural antes de realizar nuevas incorporaciones.\n\n**Price Target**: 104.5\n\n**Time Horizon**: 3-6 meses"
       ],
       [
+        "Inditex",
+        "cerca",
+        "Nota de la IA: Hold (no toca nada). An\u00e1lisis del 2026-12-30:\n\n**Rating**: Hold\n\n**Executive Summary**: Mantener la actual exposici\u00f3n en ITX.MC sin realizar nuevas compras ni ventas en los niveles actuales. El precio cotiza a 59.70, muy cerca de la resistencia de la banda superior de Bollinger en 60.39, lo que deja un recorrido a corto plazo muy limitado y un ratio riesgo-beneficio desfavorable. Se recomienda vigilar el soporte de la media m\u00f3vil de 50 sesiones en 58.50 para reevaluar posibles entradas futuras.\n\n**Investment Thesis**: Tras sopesar los argumentos del debate, la postura neutral y conservadora se impone al demostrar que entrar de forma agresiva a las puertas de la resistencia de 60.39 expone al inversor a un riesgo de sobreextensi\u00f3n a corto plazo innecesario. Si bien el trasfondo fundamental sigue siendo s\u00f3lido \u2014respaldado por las medias m\u00f3viles alcistas de 50 y 200 sesiones, un RSI equilibrado en 58.19 y la reciente mejora de recomendaci\u00f3n de Erste Group para 2027\u2014, la inmediatez de la resistencia t\u00e9cnica frena un argumento de compra contundente. La evidencia actual favorece mantener la posici\u00f3n actual y esperar a una consolidaci\u00f3n ordenada o a un retroceso hacia el soporte de 58.50 antes de incrementar el riesgo. El escenario cambiar\u00eda radicalmente si se produce una ruptura clara y con volumen de la resistencia de 60.39 o, por el contrario, una p\u00e9rdida del soporte de 50 sesiones.\n\n**Price Target**: not provided\n\n**Time Horizon**: 1-3 months"
+      ],
+      [
         "Ferrari",
         "cerca",
         "Nota de la IA: Hold (no toca nada). An\u00e1lisis del 2026-12-29:\n\n**Rating**: Hold\n\n**Executive Summary**: Mantener una postura neutral de pausa y evitar compras agresivas en los m\u00e1ximos actuales (~386.20). Se recomienda una acumulaci\u00f3n t\u00e1ctica escalonada solo ante un retroceso hacia soportes t\u00e9cnicos para mitigar el riesgo de sobre-extensi\u00f3n a corto plazo. El horizonte temporal sugerido es de 3 a 6 meses.\n\n**Investment Thesis**: El debate refleja una tensi\u00f3n clara entre la solidez institucional a largo plazo de RACE.MI (respaldada por la cartera de pedidos hasta 2028 y la acumulaci\u00f3n de 'smart money' como Tiger Global) y la evidente sobre-extensi\u00f3n t\u00e9cnica a corto plazo (con el precio rozando la banda superior de Bollinger en 389.56 y un MACD robusto en 4.19). Aunque el analista agresivo defiende un rally de continuaci\u00f3n y el conservador exige una correcci\u00f3n profunda hasta los 368.79, la evidencia se equilibra al no existir un margen de error amplio en los precios actuales. La tesis se inclina hacia una pausa t\u00e1ctica o acumulaci\u00f3n fraccionada propuesta por el analista neutral para evitar deslizamientos por volatilidad (ATR de 8.10), manteniendo la cautela hasta que se confirme un respiro saludable hacia soportes din\u00e1micos.\n\n**Price Target**: 389.56\n\n**Time Horizon**: 3-6 months"
       ]
     ],
-    "fecha": "2026-12-30T15:38:53+00:00"
+    "fecha": "2026-12-31T15:17:48+00:00"
   },
-  "decidido_dia": "2026-12-30",
-  "ultima_decision": "2026-12-30T15:38:53+00:00"
+  "decidido_dia": "2026-12-31",
+  "ultima_decision": "2026-12-31T15:17:48+00:00"
 }

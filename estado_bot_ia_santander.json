@@ -37,17 +37,17 @@
   "prices": {
     "SAN.MC": 10.779999732971191
   },
-  "actualizado": "2026-12-31T14:38:31+00:00",
+  "actualizado": "2026-12-31T15:04:28+00:00",
   "analisis": {
     "resumen": "\u00daltimo an\u00e1lisis del equipo de IAs sobre Banco Santander (dos veces cada d\u00eda de bolsa: antes de abrir y por la tarde).",
     "filas": [
       [
         "Santander",
         "cartera",
-        "Nota de la IA: Hold (no toca nada). An\u00e1lisis del 2026-12-30 (tarde):\n\n**Rating**: Hold\n\n**Executive Summary**: Mantener la posici\u00f3n actual en SAN.MC sin realizar nuevas compras ni ventas agresivas. Supervisar de cerca el comportamiento del precio en torno al soporte de la media de 50 sesiones (10.69) y la resistencia de la media de 200 sesiones (11.22) antes de comprometer nuevo capital.\n\n**Investment Thesis**: El debate refleja una tensi\u00f3n equilibrada entre el impulso t\u00e9cnico a corto plazo y la resistencia estructural a largo plazo. Por un lado, el analista agresivo destaca la superaci\u00f3n de la media de 50 sesiones (10.69), un MACD positivo (+0.0731), un RSI en 54.84 y s\u00f3lidos fundamentales de Banco Santander para 2026 junto con una rotaci\u00f3n de capital institucional hacia Europa. Por otro lado, el analista conservador advierte justificadamente que el precio sigue cotizando por debajo de la media de 200 sesiones (11.222), lo que denota una fase correctiva de fondo y limita el potencial ante la banda superior de Bollinger en 11.0665. El analista neutral propone un t\u00e9rmino medio de acumulaci\u00f3n en recortes (10.65-10.70). Al sopesar las posturas, la evidencia se equilibra entre el rebote t\u00e1ctico y el techo macroecon\u00f3mico, justificando una postura de espera prudente (Hold) hasta que ocurra una ruptura t\u00e9cnica clara.\n\n**Price Target**: not provided\n\n**Time Horizon**: 3-6 months"
+        "Nota de la IA: Hold (no toca nada). An\u00e1lisis del 2026-12-31 (tarde):\n\n**Rating**: Hold\n\n**Executive Summary**: Mantener la asignaci\u00f3n actual en SAN.MC sin incrementar exposici\u00f3n, aprovechando la estabilidad t\u00e9cnica a corto plazo mientras se vigilan de cerca la resistencia de la SMA de 200 en 11.23 EUR y el soporte din\u00e1mico. Se establece un stop-loss defensivo en 10.35 EUR con un horizonte de corto a medio plazo.\n\n**Investment Thesis**: Tras sopesar los argumentos de los analistas, se concluye que la evidencia sigue equilibrada. Por un lado, el analista optimista destaca el s\u00f3lido momentum por encima de la media de 50 sesiones (10.68 EUR), la EMA de 10 periodos (10.64 EUR), el RSI en 54.65 y un MACD positivo, adem\u00e1s de un negocio diversificado en EE. UU. y la superaci\u00f3n de las gu\u00edas de 2026. Por otro lado, los analistas conservador y neutral advierten acertadamente que el precio cotiza firmemente por debajo de la media m\u00f3vil de 200 periodos en 11.23 EUR, lo que constituye una resistencia macroecon\u00f3mica infranqueable que limita el movimiento actual a un rebote t\u00e1ctico y expone al valor a riesgos inmobiliarios y de tipos. Esta fuerte barrera estructural equilibra la balanza frente al optimismo de corto plazo, justificando una postura de mantenimiento prudente hasta que se supere con claridad la resistencia de 200 sesiones.\n\n**Price Target**: 11.02\n\n**Time Horizon**: 3-6 months"
       ]
     ],
-    "fecha": "2026-12-30T15:11:49+00:00"
+    "fecha": "2026-12-31T15:04:28+00:00"
   },
   "turnos_hechos": [
     "2026-12-21 tarde",
@@ -58,8 +58,9 @@
     "2026-12-28 tarde",
     "2026-12-29 ma\u00f1ana",
     "2026-12-29 tarde",
-    "2026-12-30 tarde"
+    "2026-12-30 tarde",
+    "2026-12-31 tarde"
   ],
-  "ultima_decision": "2026-12-30T15:11:49+00:00",
+  "ultima_decision": "2026-12-31T15:04:28+00:00",
   "n_ops": 1
 }
