@@ -598,3 +598,8 @@ Capital simulado (agente IA 30 acciones): 10005.84 €  | fondo MSCI World con e
 Capital simulado (agente IA 30 acciones): 10006.14 €  | fondo MSCI World con el mismo dinero: 10045.43 €
   Lockheed Martin    +0.2 %  stop 594.83 (-5.2 % desde la entrada)
   Munich Re          -0.2 %  stop 580.88 (-3.4 % desde la entrada)
+--- 31/12/2026 22:32 DECISIÓN DIARIA
+La IA ya decidió hoy. Nada que hacer.
+Capital simulado (agente IA 30 acciones): 10006.34 €  | fondo MSCI World con el mismo dinero: 10045.43 €
+  Lockheed Martin    +0.2 %  stop 594.83 (-5.2 % desde la entrada)
+  Munich Re          -0.2 %  stop 580.88 (-3.4 % desde la entrada)
