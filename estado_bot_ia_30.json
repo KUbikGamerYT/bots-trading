@@ -70,8 +70,8 @@
   "positions": {
     "Lockheed Martin": {
       "units": 0.8929757212452023,
-      "entry": 591.9858526709005,
-      "stop": 561.1643145943905,
+      "entry": 591.9231447803293,
+      "stop": 561.1048715683903,
       "time": "2026-12-29 16:41"
     },
     "Munich Re": {
@@ -192,10 +192,10 @@
     "fecha": "2026-12-31"
   },
   "prices": {
-    "Lockheed Martin": 591.8136890822636,
+    "Lockheed Martin": 591.7509994286409,
     "Munich Re": 598.4000244140625
   },
-  "actualizado": "2026-12-31T01:08:29+00:00",
+  "actualizado": "2026-12-31T01:10:14+00:00",
   "analisis": {
     "resumen": "\u00daltimo an\u00e1lisis del equipo de IAs por empresa. Cada d\u00eda de bolsa analiza hasta 3 candidatas en tendencia alcista (o repasa una que ya tiene); solo compra con Buy u Overweight. Lista de 30 empresas elegida por la IA el 2026-12-27: Microsoft, Nvidia, Broadcom, ASML, SAP, Salesforce, Meta, Deutsche Telekom, Eli Lilly, Thermo Fisher, AbbVie, Sanofi, Visa, Mastercard, BlackRock, JPMorgan, Munich Re, Caterpillar, Union Pacific, Siemens, Schneider Electric, Lockheed Martin, Rheinmetall, Inditex, Ferrari, Coca-Cola, Costco, ExxonMobil, TotalEnergies, Linde.",
     "filas": [
