@@ -4,29 +4,29 @@
   "last_bar": "2026-12-30",
   "start": "2026-11-12T19:38:36.588794+00:00",
   "prices": {},
-  "actualizado": "2026-12-31T02:33:41+00:00",
+  "actualizado": "2026-12-31T03:08:15+00:00",
   "analisis": {
-    "fecha": "2026-12-31T02:33:41+00:00",
+    "fecha": "2026-12-31T03:08:15+00:00",
     "filas": [
       [
         "S&P 500",
-        "no",
-        "Tendencia alcista, pero RSI(2) 78: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
+        "cerca",
+        "Tendencia alcista, pero RSI(2) 25: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
       ],
       [
         "Nasdaq 100",
-        "no",
-        "Tendencia alcista, pero RSI(2) 64: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
+        "cerca",
+        "Tendencia alcista, pero RSI(2) 24: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
       ],
       [
         "Peque\u00f1as EE.UU.",
-        "no",
-        "Tendencia alcista, pero RSI(2) 76: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
+        "cerca",
+        "Tendencia alcista, pero RSI(2) 10: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
       ],
       [
         "Desarrollados ex-EE.UU.",
         "no",
-        "Tendencia alcista, pero RSI(2) 76: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
+        "Tendencia alcista, pero RSI(2) 56: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
       ],
       [
         "Emergentes",
@@ -41,12 +41,12 @@
       [
         "Bonos EE.UU. 20+",
         "no",
-        "Tendencia alcista, pero RSI(2) 80: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
+        "Tendencia alcista, pero RSI(2) 45: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
       ],
       [
         "IBEX 35",
         "no",
-        "Tendencia alcista, pero RSI(2) 98: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
+        "Tendencia alcista, pero RSI(2) 99: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
       ],
       [
         "Euro Stoxx 50",
