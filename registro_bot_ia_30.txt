@@ -1,10 +1,4 @@
 Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
-StockTwits fetch failed for RACE.MI: HTTP Error 404: Not Found
-Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · RACE.MI: HTTP Error 404: Not Found
-Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
-Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
-Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
-Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
   FRENO: la bolsa de EE. UU. está bajo su media de 200 días: no compra empresas de allí hasta que se recupere.
 En tendencia alcista: 13 de 30 empresas. Huecos libres: 9.
   Analiza TotalEnergies (posible entrada), cierre del 2026-12-29, 6 meses +20 %
@@ -593,6 +587,12 @@ Capital simulado (agente IA 30 acciones): 10005.89 €  | fondo MSCI World con e
   (Munich Re ya no está en la lista de la IA: se queda con sus stops, sin recompras)
   Munich Re          -0.2 %  stop 580.88 (-3.4 % desde la entrada)
 --- 01/01/2027 17:23
+Capital simulado (agente IA 30 acciones): 10005.89 €  | fondo MSCI World con el mismo dinero: 10038.62 €
+  (Lockheed Martin ya no está en la lista de la IA: se queda con sus stops, sin recompras)
+  Lockheed Martin    +0.2 %  stop 594.83 (-5.2 % desde la entrada)
+  (Munich Re ya no está en la lista de la IA: se queda con sus stops, sin recompras)
+  Munich Re          -0.2 %  stop 580.88 (-3.4 % desde la entrada)
+--- 01/01/2027 17:38
 Capital simulado (agente IA 30 acciones): 10005.89 €  | fondo MSCI World con el mismo dinero: 10038.62 €
   (Lockheed Martin ya no está en la lista de la IA: se queda con sus stops, sin recompras)
   Lockheed Martin    +0.2 %  stop 594.83 (-5.2 % desde la entrada)
