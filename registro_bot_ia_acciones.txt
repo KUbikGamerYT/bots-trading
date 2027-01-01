@@ -598,3 +598,42 @@ Capital simulado (agente IA acciones): 103.71 €
   Amazon   valor 21.47 €  (+8.3 %)
   Google   valor 21.06 €  (+6.9 %)
   Nvidia   valor 19.74 €  (-3.6 %)
+--- 01/01/2027 16:21 DECISIÓN DIARIA
+Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · AAPL: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · MSFT: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · NVDA: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · AMZN: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · GOOGL: HTTP Error 404: Not Found
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
+Decisión diaria: Apple (cierre del 2026-12-31), Microsoft (cierre del 2026-12-31), Nvidia (cierre del 2026-12-31), Amazon (cierre del 2026-12-31), Google (cierre del 2026-12-31)
+  Apple     nota de la IA: Hold
+           **Rating**: Hold **Executive Summary**: Mantener la asignacion actual en AAPL sin realizar nuevas compras ni ventas en este momento. Se recomienda conservar la posicion actual y supervisar de cerca la reaccion del precio frente a la media movil de 50
+  Microsoft nota de la IA: Hold
+           **Rating**: Hold **Executive Summary**: Mantener la asignación actual en MSFT sin realizar nuevas compras ni ventas agresivas ante la neutralidad técnica y fundamental. Establecer una orden limitada de acumulación de 100 títulos únicamente si el prec
+  Nvidia    nota de la IA: Hold
+           **Rating**: Hold **Executive Summary**: Mantener la asignación actual de NVDA sin realizar nuevas compras ni ventas en este momento. Instruir al operador para que supervise de cerca la ruptura confirmada de la EMA de 10 en 137.42 como señal de giro a
+  Amazon    nota de la IA: Overweight
+           **Rating**: Overweight **Executive Summary**: Inicie una exposición gradual en AMZN aprovechando la sólida alineación técnica y los fundamentos de IA, estableciendo un tamaño de posición moderado y un stop loss estricto. Monitoree de cerca la resiste
+  Google    nota de la IA: Hold
+           **Rating**: Hold **Executive Summary**: Mantener una postura de espera para GOOGL sin realizar nuevas compras en la zona de consolidación de 281.25 USD. Se recomienda evitar incrementar la exposición actual hasta que se confirme una ruptura definitiv
+Capital simulado (agente IA acciones): 103.71 €
+  Apple    valor 20.28 €  (+1.4 %)
+  Microsoft valor 21.16 €  (+5.8 %)
+  Amazon   valor 21.47 €  (+8.3 %)
+  Google   valor 21.06 €  (+6.9 %)
+  Nvidia   valor 19.74 €  (-3.6 %)
