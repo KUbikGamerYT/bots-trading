@@ -1,187 +1,187 @@
 {
-  "fecha": "2026-12-27T12:56:11+00:00",
+  "fecha": "2027-01-01T13:13:00+00:00",
   "modelo": "gemini-3.8-flash",
-  "resumen": "La selección prioriza compañías con fosos defensivos incuestionables, balances saneados y alta rentabilidad sobre el capital en sectores beneficiados por vientos de cola estructurales. Asimismo, se combinan líderes de crecimiento secular con negocios defensivos a múltiplos atractivos para maximizar el retorno ajustado al riesgo a medio plazo.",
+  "resumen": "La selección prioriza compañías con fosos defensivos inexpugnables, balances sólidos y alta rentabilidad sobre el capital que cotizan a múltiplos razonables respecto a su crecimiento esperado. Asimismo, se asegura una diversificación sectorial equilibrada aprovechando vientos de cola estructurales como la inteligencia artificial, la electrificación, el rearme y la salud metabólica.",
   "elegidas": [
     {
       "ticker": "MSFT",
       "empresa": "Microsoft",
       "sector": "Technology",
-      "motivo": "Líder indiscutible en software empresarial y computación en la nube con un balance impecable e integración líder de inteligencia artificial."
+      "motivo": "Líder indiscutible en software empresarial y computación en la nube con altos márgenes y fuerte crecimiento impulsado por inteligencia artificial."
     },
     {
       "ticker": "NVDA",
       "empresa": "Nvidia",
       "sector": "Technology",
-      "motivo": "Monopolio de facto en aceleradores de IA y centros de datos, con márgenes excepcionales y valoración atractiva frente a su crecimiento."
+      "motivo": "Monopolio de facto en chips de aceleración para inteligencia artificial con márgenes extraordinarios y valoración atractiva frente a su crecimiento."
     },
     {
       "ticker": "AVGO",
       "empresa": "Broadcom",
       "sector": "Technology",
-      "motivo": "Posición hegemónica en semiconductores de red y software empresarial, respaldada por un flujo de caja extraordinario y sinergias sostenibles."
+      "motivo": "Posición dominante en semiconductores de conectividad y software corporativo, con excelente generación de caja y catalizadores en inteligencia artificial."
     },
     {
       "ticker": "ASML.AS",
       "empresa": "ASML",
       "sector": "Technology",
-      "motivo": "Monopolio tecnológico insustituible en litografía ultravioleta extrema, beneficiado por la expansión secular de fundiciones de semiconductores globales."
+      "motivo": "Monopolio mundial indispensable en litografía ultravioleta extrema con una cartera de pedidos sólida y altísimas barreras de entrada."
     },
     {
       "ticker": "SAP.DE",
       "empresa": "SAP",
       "sector": "Technology",
-      "motivo": "Líder en software ERP con fuerte crecimiento en ingresos recurrentes por la nube, baja deuda y sólida retención de clientes."
+      "motivo": "Líder europeo en software de gestión empresarial con ingresos recurrentes crecientes por su migración a la nube y balance muy saneado."
     },
     {
-      "ticker": "CRM",
-      "empresa": "Salesforce",
+      "ticker": "AMAT",
+      "empresa": "Applied Materials",
       "sector": "Technology",
-      "motivo": "Dominio absoluto del software CRM corporativo, con expansión sostenida de márgenes operativos y un múltiplo de valoración muy descontado."
+      "motivo": "Proveedor clave de equipos para la fabricación de semiconductores, beneficiado por subsidios globales y valoración atractiva."
     },
     {
       "ticker": "META",
       "empresa": "Meta",
       "sector": "Communication Services",
-      "motivo": "Poder de fijación de precios en publicidad digital, monetización acelerada de IA y márgenes elevados con recompras continuas de acciones."
+      "motivo": "Dominio publicitario global en redes sociales con fuerte expansión de márgenes, recompra de acciones y valoración muy razonable."
+    },
+    {
+      "ticker": "GOOGL",
+      "empresa": "Google",
+      "sector": "Communication Services",
+      "motivo": "Líder absoluto en búsquedas digitales y vídeo con un balance impecable y valoración con descuento respecto a su calidad."
+    },
+    {
+      "ticker": "NFLX",
+      "empresa": "Netflix",
+      "sector": "Communication Services",
+      "motivo": "Líder global del streaming con rentabilidad creciente, escala inalcanzable para competidores y fuerte generación de flujo libre de caja."
     },
     {
       "ticker": "DTE.DE",
       "empresa": "Deutsche Telekom",
       "sector": "Communication Services",
-      "motivo": "Operador de telecomunicaciones líder y defensivo, con excelente flujo de caja libre y crecimiento impulsado por su filial estadounidense."
-    },
-    {
-      "ticker": "LLY",
-      "empresa": "Eli Lilly",
-      "sector": "Healthcare",
-      "motivo": "Liderazgo global en tratamientos para obesidad y diabetes, asegurando una expansión masiva de ingresos y beneficios en el medio plazo."
-    },
-    {
-      "ticker": "TMO",
-      "empresa": "Thermo Fisher",
-      "sector": "Healthcare",
-      "motivo": "Suministrador esencial para la industria biotecnológica y farmacéutica mundial, con ingresos diversificados, alto retorno y sólida posición competitiva."
-    },
-    {
-      "ticker": "ABBV",
-      "empresa": "AbbVie",
-      "sector": "Healthcare",
-      "motivo": "Sólida cartera farmacéutica diversificada post-Humira, con un crecimiento extraordinario de beneficios y una valoración futura sumamente atractiva."
-    },
-    {
-      "ticker": "SAN.PA",
-      "empresa": "Sanofi",
-      "sector": "Healthcare",
-      "motivo": "Farmacéutica defensiva con fuerte enfoque en inmunología, balance saneado y una valoración muy reducida respecto a sus perspectivas."
+      "motivo": "Operador de telecomunicaciones defensivo con sólido crecimiento en Europa y EE. UU. a través de T-Mobile, cotizando a múltiplos atractivos."
     },
     {
       "ticker": "V",
       "empresa": "Visa",
       "sector": "Financial Services",
-      "motivo": "Duopolio mundial en procesamiento de pagos digitales, márgenes operativos superiores al 50% y nula exposición al riesgo crediticio directo."
+      "motivo": "Red de pagos global con foso insuperable, márgenes operativos superiores al 50% y constante expansión del consumo digital mundial."
     },
     {
       "ticker": "MA",
       "empresa": "Mastercard",
       "sector": "Financial Services",
-      "motivo": "Infraestructura global de pagos indispensable, extraordinario retorno sobre el capital y continuo viento de cola hacia transacciones sin efectivo."
-    },
-    {
-      "ticker": "BLK",
-      "empresa": "BlackRock",
-      "sector": "Financial Services",
-      "motivo": "Mayor gestora de activos del planeta, beneficiada por la adopción estructural de ETFs y plataformas tecnológicas como Aladdin."
+      "motivo": "Duopolio mundial de pagos con altísimo retorno sobre capital, sólido crecimiento de beneficios y mínimo requerimiento de capital."
     },
     {
       "ticker": "JPM",
       "empresa": "JPMorgan",
       "sector": "Financial Services",
-      "motivo": "El banco global mejor gestionado, con escala inigualable, diversificación de negocio superior y alta rentabilidad sobre capital tangible."
+      "motivo": "El banco global más rentable y diversificado con balance de fortaleza insuperable y valoración muy contenida."
     },
     {
-      "ticker": "MUV2.DE",
-      "empresa": "Munich Re",
+      "ticker": "BLK",
+      "empresa": "BlackRock",
       "sector": "Financial Services",
-      "motivo": "Líder global en reaseguros con disciplina de suscripción estricta, alta rentabilidad sobre fondos propios y dividendo sumamente consistente."
+      "motivo": "Líder mundial indiscutible en gestión de activos e inversión indexada con crecimiento constante y sólidos márgenes operativos."
+    },
+    {
+      "ticker": "UCG.MI",
+      "empresa": "UniCredit",
+      "sector": "Financial Services",
+      "motivo": "Entidad bancaria europea con impresionante rentabilidad sobre capital, fuerte política de remuneración al accionista y valoración muy baja."
+    },
+    {
+      "ticker": "LLY",
+      "empresa": "Eli Lilly",
+      "sector": "Healthcare",
+      "motivo": "Liderazgo arrollador en tratamientos para la diabetes y obesidad con una de las mayores proyecciones de crecimiento del sector salud."
+    },
+    {
+      "ticker": "TMO",
+      "empresa": "Thermo Fisher",
+      "sector": "Healthcare",
+      "motivo": "Proveedor líder e insustituible de instrumentación científica y biotecnológica con negocio recurrente y sólida posición financiera."
+    },
+    {
+      "ticker": "ABBV",
+      "empresa": "AbbVie",
+      "sector": "Healthcare",
+      "motivo": "Sólida diversificación de cartera farmacológica tras la patente de Humira, excelente rentabilidad y valoración forward atractiva."
+    },
+    {
+      "ticker": "SAN.PA",
+      "empresa": "Sanofi",
+      "sector": "Healthcare",
+      "motivo": "Farmacéutica europea diversificada con catalizadores en inmunología y valoración sumamente atractiva frente a sus beneficios futuros esperados."
     },
     {
       "ticker": "CAT",
       "empresa": "Caterpillar",
       "sector": "Industrials",
-      "motivo": "Líder mundial en maquinaria pesada beneficiado por la inversión continua en infraestructuras globales, minería y transición energética."
+      "motivo": "Líder indiscutible en maquinaria pesada beneficiado por megatendencias globales de infraestructura, minería y transición energética."
     },
     {
       "ticker": "UNP",
       "empresa": "Union Pacific",
       "sector": "Industrials",
-      "motivo": "Monopolio ferroviario natural con fosos infranqueables, poder de fijación de precios y márgenes operativos de primer nivel."
+      "motivo": "Monopolio ferroviario esencial en el oeste de EE. UU. con márgenes excepcionales, fuerte foso defensivo y rentabilidad constante."
     },
     {
       "ticker": "SIE.DE",
       "empresa": "Siemens",
       "sector": "Industrials",
-      "motivo": "Líder europeo en automatización industrial, software e infraestructura inteligente, con márgenes en expansión y fuerte cartera de pedidos."
+      "motivo": "Referente global en automatización industrial e infraestructura inteligente con márgenes en expansión y fuerte cartera de pedidos."
     },
     {
       "ticker": "SU.PA",
       "empresa": "Schneider Electric",
       "sector": "Industrials",
-      "motivo": "Posición inmejorable para capitalizar la electrificación global, centros de datos y soluciones de gestión energética eficiente."
-    },
-    {
-      "ticker": "LMT",
-      "empresa": "Lockheed Martin",
-      "sector": "Industrials",
-      "motivo": "Gigante aeroespacial y de defensa con contratos gubernamentales a largo plazo y gran visibilidad de ingresos por rearme mundial."
+      "motivo": "Posición de liderazgo en electrificación y eficiencia energética para centros de datos, con alto crecimiento de beneficios y múltiplos justos."
     },
     {
       "ticker": "RHM.DE",
       "empresa": "Rheinmetall",
       "sector": "Industrials",
-      "motivo": "Principal proveedor europeo de defensa terrestre y munición, con un crecimiento sin precedentes impulsado por los presupuestos OTAN."
-    },
-    {
-      "ticker": "ITX.MC",
-      "empresa": "Inditex",
-      "sector": "Consumer Cyclical",
-      "motivo": "Modelo logístico y operativo líder en el sector textil, con balance sin deuda neta y elevada rentabilidad sobre capital."
-    },
-    {
-      "ticker": "RACE.MI",
-      "empresa": "Ferrari",
-      "sector": "Consumer Cyclical",
-      "motivo": "Poder de fijación de precios único en automoción de ultra lujo, con listas de espera multianuales y márgenes superlativos."
-    },
-    {
-      "ticker": "KO",
-      "empresa": "Coca-Cola",
-      "sector": "Consumer Defensive",
-      "motivo": "Marca icónica global con capacidad insuperable de traspasar inflación a precios, distribución inigualable y generación de caja estable."
-    },
-    {
-      "ticker": "COST",
-      "empresa": "Costco",
-      "sector": "Consumer Defensive",
-      "motivo": "Modelo de suscripción con lealtad extrema de clientes, ventajas de escala masivas y crecimiento constante de ingresos y márgenes."
+      "motivo": "Beneficiario estructural del ciclo de rearme europeo con un crecimiento extraordinario en ingresos y visibilidad de pedidos a largo plazo."
     },
     {
       "ticker": "XOM",
       "empresa": "ExxonMobil",
       "sector": "Energy",
-      "motivo": "Líder energético integrado con bajos costes de extracción, disciplina de capital rigurosa y fuerte retribución al accionista."
+      "motivo": "Compañía energética integrada con costes de extracción líderes, balance sumamente conservador y gran retorno de capital a los accionistas."
     },
     {
       "ticker": "TTE.PA",
       "empresa": "TotalEnergies",
       "sector": "Energy",
-      "motivo": "Petrolera integrada con excelente diversificación en gas natural licuado y renovables, generando abundante caja a múltiplos atractivos."
+      "motivo": "Petrolera integrada muy diversificada hacia gas natural licuado y renovables, con una valoración muy baja y alta rentabilidad por dividendo."
+    },
+    {
+      "ticker": "ITX.MC",
+      "empresa": "Inditex",
+      "sector": "Consumer Cyclical",
+      "motivo": "Modelo logístico y operativo inigualable en el comercio textil, con fuerte retorno sobre el capital y balance libre de deuda."
+    },
+    {
+      "ticker": "RACE.MI",
+      "empresa": "Ferrari",
+      "sector": "Consumer Cyclical",
+      "motivo": "Marca de lujo única en automoción con márgenes sobresalientes, lista de espera multianual y poder de fijación de precios inquebrantable."
+    },
+    {
+      "ticker": "ABI.BR",
+      "empresa": "AB InBev",
+      "sector": "Consumer Defensive",
+      "motivo": "Líder cervecero mundial con extraordinario poder de fijación de precios, recuperación progresiva de márgenes y valoración atractiva."
     },
     {
       "ticker": "LIN",
       "empresa": "Linde",
       "sector": "Basic Materials",
-      "motivo": "Oligopolio global en gases industriales con contratos a largo plazo, demanda inelástica y márgenes de beneficio estructuralmente protegidos."
+      "motivo": "Oligopolio global en gases industriales con contratos a largo plazo que garantizan ingresos predecibles y fuerte poder de precios."
     }
   ],
   "universo": [
