@@ -598,3 +598,10 @@ Capital simulado (agente IA 30 acciones): 10005.89 €  | fondo MSCI World con e
   Lockheed Martin    +0.2 %  stop 594.83 (-5.2 % desde la entrada)
   (Munich Re ya no está en la lista de la IA: se queda con sus stops, sin recompras)
   Munich Re          -0.2 %  stop 580.88 (-3.4 % desde la entrada)
+--- 01/01/2027 22:49 DECISIÓN DIARIA
+La IA ya decidió hoy. Nada que hacer.
+Capital simulado (agente IA 30 acciones): 10005.89 €  | fondo MSCI World con el mismo dinero: 10038.62 €
+  (Lockheed Martin ya no está en la lista de la IA: se queda con sus stops, sin recompras)
+  Lockheed Martin    +0.2 %  stop 594.83 (-5.2 % desde la entrada)
+  (Munich Re ya no está en la lista de la IA: se queda con sus stops, sin recompras)
+  Munich Re          -0.2 %  stop 580.88 (-3.4 % desde la entrada)
