@@ -1,18 +1,3 @@
-Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
-Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
-Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
-Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
-Decisión diaria: Apple (cierre del 2026-12-30), Microsoft (cierre del 2026-12-30), Nvidia (cierre del 2026-12-30), Amazon (cierre del 2026-12-30), Google (cierre del 2026-12-30)
-  Apple     nota de la IA: Hold
-           **Rating**: Hold **Executive Summary**: Mantener la posición actual en AAPL sin realizar nuevas compras ni incrementar exposición, protegiendo el capital frente a los costos de la cadena de suministro. Se debe monitorear de cerca el soporte de la med
-  Microsoft nota de la IA: Hold
-           **Rating**: Hold **Executive Summary**: Mantener la posición actual en MSFT sin realizar nuevas compras ni ventas, operando con cantidad cero. Monitorear de cerca el soporte en la media móvil de 200 periodos ($450.06) y la resistencia en la media móv
-  Nvidia    nota de la IA: Hold
-           **Rating**: Hold **Executive Summary**: Mantener una postura neutral en NVDA a los niveles actuales de 136.67 USD sin realizar compras nuevas (asignación del 0% de incremento). La estrategia exige disciplina, evitando entradas prematuras y esperando 
-  Amazon    nota de la IA: Overweight
-           **Rating**: Overweight **Executive Summary**: Inicie una primera entrada escalonada en AMZN equivalente al 60% de la asignación estándar cerca del soporte de $270.00 USD, reservando el 40% restante para promediar hacia la media móvil de 50 periodos e
-  Google    nota de la IA: Hold
-           **Rating**: Hold **Executive Summary**: Mantener la exposicion actual en GOOGL sin comprometer nuevos fondos. El precio se encuentra testeando la banda central de Bollinger en 282.05 bajo las medias moviles de 50 y 200 periodos, reflejando una estruc
 Capital simulado (agente IA acciones): 103.62 €
   Apple    valor 20.29 €  (+1.5 %)
   Microsoft valor 21.19 €  (+6.0 %)
@@ -606,3 +591,10 @@ Capital simulado (agente IA acciones): 103.71 €
   Amazon   valor 21.47 €  (+8.3 %)
   Google   valor 21.06 €  (+6.9 %)
   Nvidia   valor 19.74 €  (-3.6 %)
+--- 01/01/2027 23:08
+Capital simulado (agente IA acciones): 103.79 €
+  Apple    valor 20.29 €  (+1.5 %)
+  Microsoft valor 21.18 €  (+5.9 %)
+  Amazon   valor 21.49 €  (+8.4 %)
+  Google   valor 21.08 €  (+7.0 %)
+  Nvidia   valor 19.75 €  (-3.6 %)
