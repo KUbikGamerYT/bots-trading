@@ -1,8 +1,4 @@
 Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
-Reddit RSS fetch failed for r/wallstreetbets+stocks+investing · LMT: HTTP Error 404: Not Found
-Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
-Vendor 'fred' not configured for get_macro_indicators; trying next vendor.
-Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
 Optional macro_data unavailable for get_macro_indicators: FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.
 En tendencia alcista: 11 de 30 empresas. Huecos libres: 10.
   Analiza Visa (posible entrada), cierre del 2026-12-28, 6 meses +31 %
@@ -595,6 +591,10 @@ Capital simulado (agente IA 30 acciones): 10005.89 €  | fondo MSCI World con e
   Lockheed Martin    +0.2 %  stop 594.83 (-5.2 % desde la entrada)
   Munich Re          -0.2 %  stop 580.88 (-3.4 % desde la entrada)
 --- 01/01/2027 04:09
+Capital simulado (agente IA 30 acciones): 10005.89 €  | fondo MSCI World con el mismo dinero: 10038.62 €
+  Lockheed Martin    +0.2 %  stop 594.83 (-5.2 % desde la entrada)
+  Munich Re          -0.2 %  stop 580.88 (-3.4 % desde la entrada)
+--- 01/01/2027 05:08
 Capital simulado (agente IA 30 acciones): 10005.89 €  | fondo MSCI World con el mismo dinero: 10038.62 €
   Lockheed Martin    +0.2 %  stop 594.83 (-5.2 % desde la entrada)
   Munich Re          -0.2 %  stop 580.88 (-3.4 % desde la entrada)
