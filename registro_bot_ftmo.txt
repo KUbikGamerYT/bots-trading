@@ -1,5 +1,3 @@
-  Petróleo       nota de la IA: ERROR
-  Euro/dólar     fallo de la IA, reintento en 2 min: GoogleRateLimitError: Error calling model 'gemini-3.5-flash-lite' (RESOURCE_EXHAUSTED): 429 RESOURCE_EXHAUSTED. {'error'
   Euro/dólar     nota de la IA: ERROR
 --- 29/12/2026 02:33
   Nota nueva de la IA para S&P 500: Overweight (cierre del 2026-12-28); se ejecuta en la próxima vela de 1 h
@@ -598,3 +596,5 @@ Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 10,001.02 $, intento 1
 La IA ya analizó el último cierre de los 5 activos propios. Nada que hacer.
 --- 01/01/2027 23:07
 Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 10,001.02 $, intento 1
+--- 02/01/2027 00:07
+Prueba FTMO (Agente IA): Fase 1 (objetivo +10 %), cuenta 9,999.59 $, intento 1

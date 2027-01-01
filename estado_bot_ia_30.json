@@ -28,15 +28,7 @@
       "stop_dia": "2026-12-30"
     }
   },
-  "pendientes": {
-    "UCG.MI": {
-      "tipo": "compra",
-      "nota": "Overweight",
-      "dia": "2027-01-01",
-      "precio": 83.4000015258789,
-      "motivo_ia": "**Rating**: Overweight **Executive Summary**: Implement an Overweight exposure on UCG.MI using 75% of a standard allocation to capture the strong ongoing bullish momentum. Establish a disciplined stop-loss below the 50-day SMA at 76.69 or managed via the 1.738 ATR, scaling in gradually during lower-volatility sessions. **Investment Thesis**: The decision is anchored in the undeniable technical strength presented by the aggressive and neutral analysts, outweighing the macro concerns of the conser"
-    }
-  },
+  "pendientes": {},
   "analizado": {
     "TMO": {
       "dia": "2026-12-28",
@@ -97,7 +89,7 @@
       "time": "2026-12-30 16:38"
     }
   },
-  "last_bar": "2027-01-01",
+  "last_bar": "2027-01-02",
   "start": "2026-12-27T13:10:31.997093+00:00",
   "referencia": {
     "AAPL": 0.3088100541387483,
@@ -203,15 +195,15 @@
   },
   "referencia_fondo": 75.72315754104945,
   "comparar_con": {
-    "fondo_mundial": 10038.62,
-    "comprar_las_100": 9963.3,
-    "fecha": "2027-01-01"
+    "fondo_mundial": 9984.1,
+    "comprar_las_100": 9954.14,
+    "fecha": "2027-01-02"
   },
   "prices": {
     "Lockheed Martin": 596.4203400561446,
     "Munich Re": 600.0
   },
-  "actualizado": "2027-01-01T22:08:21+00:00",
+  "actualizado": "2027-01-01T23:08:25+00:00",
   "analisis": {
     "resumen": "\u00daltimo an\u00e1lisis del equipo de IAs por empresa. Cada d\u00eda de bolsa analiza hasta 3 candidatas en tendencia alcista (o repasa una que ya tiene); solo compra con Buy u Overweight. Lista de 30 empresas elegida por la IA el 2027-01-01: Microsoft, Nvidia, Broadcom, ASML, SAP, Applied Materials, Meta, Google, Netflix, Deutsche Telekom, Visa, Mastercard, JPMorgan, BlackRock, UniCredit, Eli Lilly, Thermo Fisher, AbbVie, Sanofi, Caterpillar, Union Pacific, Siemens, Schneider Electric, Rheinmetall, ExxonMobil, TotalEnergies, Inditex, Ferrari, AB InBev, Linde.",
     "filas": [

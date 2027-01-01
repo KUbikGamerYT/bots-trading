@@ -32,7 +32,7 @@
       "stop": 0
     }
   },
-  "last_bar": "2027-01-01",
+  "last_bar": "2027-01-02",
   "ultima_decision": "2027-01-01T15:30:37+00:00",
   "start": "2026-12-12T13:08:10.337014+00:00",
   "prices": {
@@ -42,7 +42,7 @@
     "GOOGL": 266.73751640755637,
     "NVDA": 127.89175365545093
   },
-  "actualizado": "2027-01-01T22:08:14+00:00",
+  "actualizado": "2027-01-01T23:08:06+00:00",
   "analisis": {
     "resumen": "\u00daltimo an\u00e1lisis del equipo de IAs para cada empresa (se renueva cada d\u00eda de bolsa).",
     "filas": [
