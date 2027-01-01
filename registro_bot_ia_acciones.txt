@@ -1,49 +1,3 @@
-  Apple    valor 20.36 €  (+1.8 %)
-  Microsoft valor 21.30 €  (+6.5 %)
-  Amazon   valor 21.53 €  (+8.6 %)
-  Google   valor 21.04 €  (+6.8 %)
-  Nvidia   valor 19.93 €  (-2.7 %)
---- 31/12/2026 12:38
-Capital simulado (agente IA acciones): 104.09 €
-  Apple    valor 20.34 €  (+1.7 %)
-  Microsoft valor 21.29 €  (+6.5 %)
-  Amazon   valor 21.52 €  (+8.6 %)
-  Google   valor 21.02 €  (+6.8 %)
-  Nvidia   valor 19.91 €  (-2.8 %)
---- 31/12/2026 12:53
-Capital simulado (agente IA acciones): 104.19 €
-  Apple    valor 20.36 €  (+1.8 %)
-  Microsoft valor 21.31 €  (+6.6 %)
-  Amazon   valor 21.54 €  (+8.7 %)
-  Google   valor 21.04 €  (+6.9 %)
-  Nvidia   valor 19.93 €  (-2.7 %)
---- 31/12/2026 12:54
-Capital simulado (agente IA acciones): 104.20 €
-  Apple    valor 20.37 €  (+1.8 %)
-  Microsoft valor 21.31 €  (+6.6 %)
-  Amazon   valor 21.54 €  (+8.7 %)
-  Google   valor 21.05 €  (+6.9 %)
-  Nvidia   valor 19.93 €  (-2.7 %)
---- 31/12/2026 13:08
-Capital simulado (agente IA acciones): 104.18 €
-  Apple    valor 20.36 €  (+1.8 %)
-  Microsoft valor 21.31 €  (+6.5 %)
-  Amazon   valor 21.54 €  (+8.7 %)
-  Google   valor 21.04 €  (+6.8 %)
-  Nvidia   valor 19.93 €  (-2.7 %)
---- 31/12/2026 13:11
-Capital simulado (agente IA acciones): 104.20 €
-  Apple    valor 20.37 €  (+1.8 %)
-  Microsoft valor 21.31 €  (+6.6 %)
-  Amazon   valor 21.54 €  (+8.7 %)
-  Google   valor 21.05 €  (+6.9 %)
-  Nvidia   valor 19.93 €  (-2.7 %)
---- 31/12/2026 13:23
-Capital simulado (agente IA acciones): 104.18 €
-  Apple    valor 20.36 €  (+1.8 %)
-  Microsoft valor 21.31 €  (+6.5 %)
-  Amazon   valor 21.54 €  (+8.7 %)
-  Google   valor 21.04 €  (+6.8 %)
   Nvidia   valor 19.93 €  (-2.7 %)
 --- 31/12/2026 13:38
 Capital simulado (agente IA acciones): 104.23 €
@@ -631,6 +585,13 @@ Decisión diaria: Apple (cierre del 2026-12-31), Microsoft (cierre del 2026-12-3
            **Rating**: Overweight **Executive Summary**: Inicie una exposición gradual en AMZN aprovechando la sólida alineación técnica y los fundamentos de IA, estableciendo un tamaño de posición moderado y un stop loss estricto. Monitoree de cerca la resiste
   Google    nota de la IA: Hold
            **Rating**: Hold **Executive Summary**: Mantener una postura de espera para GOOGL sin realizar nuevas compras en la zona de consolidación de 281.25 USD. Se recomienda evitar incrementar la exposición actual hasta que se confirme una ruptura definitiv
+Capital simulado (agente IA acciones): 103.71 €
+  Apple    valor 20.28 €  (+1.4 %)
+  Microsoft valor 21.16 €  (+5.8 %)
+  Amazon   valor 21.47 €  (+8.3 %)
+  Google   valor 21.06 €  (+6.9 %)
+  Nvidia   valor 19.74 €  (-3.6 %)
+--- 01/01/2027 16:49
 Capital simulado (agente IA acciones): 103.71 €
   Apple    valor 20.28 €  (+1.4 %)
   Microsoft valor 21.16 €  (+5.8 %)
