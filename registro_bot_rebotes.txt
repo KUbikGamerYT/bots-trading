@@ -1,9 +1,3 @@
---- 30/12/2026 15:08
-La sesión del 2026-12-29 ya está procesada. Nada que hacer.
-Capital simulado (rebotes): 97.06 €
---- 30/12/2026 15:10
-La sesión del 2026-12-29 ya está procesada. Nada que hacer.
-Capital simulado (rebotes): 97.06 €
 --- 30/12/2026 15:23
 La sesión del 2026-12-29 ya está procesada. Nada que hacer.
 Capital simulado (rebotes): 97.06 €
@@ -593,6 +587,12 @@ Capital simulado (rebotes): 96.66 €
   Pequeñas EE.UU.        valor 32.16 €  (-0.6 %)
   Nasdaq 100             valor 32.21 €  (-0.0 %)
 --- 02/01/2027 06:09
+La sesión del 2026-12-31 ya está procesada. Nada que hacer.
+Capital simulado (rebotes): 96.66 €
+  Bonos EE.UU. 20+       valor 32.16 €  (-0.6 %)
+  Pequeñas EE.UU.        valor 32.16 €  (-0.6 %)
+  Nasdaq 100             valor 32.21 €  (-0.0 %)
+--- 02/01/2027 07:08
 La sesión del 2026-12-31 ya está procesada. Nada que hacer.
 Capital simulado (rebotes): 96.66 €
   Bonos EE.UU. 20+       valor 32.16 €  (-0.6 %)
