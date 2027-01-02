@@ -203,7 +203,7 @@
     "Lockheed Martin": 593.4331839479082,
     "Munich Re": 600.0
   },
-  "actualizado": "2027-01-02T06:08:17+00:00",
+  "actualizado": "2027-01-02T07:08:17+00:00",
   "analisis": {
     "resumen": "\u00daltimo an\u00e1lisis del equipo de IAs por empresa. Cada d\u00eda de bolsa analiza hasta 3 candidatas en tendencia alcista (o repasa una que ya tiene); solo compra con Buy u Overweight. Lista de 30 empresas elegida por la IA el 2027-01-01: Microsoft, Nvidia, Broadcom, ASML, SAP, Applied Materials, Meta, Google, Netflix, Deutsche Telekom, Visa, Mastercard, JPMorgan, BlackRock, UniCredit, Eli Lilly, Thermo Fisher, AbbVie, Sanofi, Caterpillar, Union Pacific, Siemens, Schneider Electric, Rheinmetall, ExxonMobil, TotalEnergies, Inditex, Ferrari, AB InBev, Linde.",
     "filas": [
