@@ -1,10 +1,3 @@
-Capital simulado (rebotes): 97.06 €
---- 30/12/2026 10:38
-La sesión del 2026-12-29 ya está procesada. Nada que hacer.
-Capital simulado (rebotes): 97.06 €
---- 30/12/2026 10:53
-La sesión del 2026-12-29 ya está procesada. Nada que hacer.
-Capital simulado (rebotes): 97.06 €
 --- 30/12/2026 11:08
 La sesión del 2026-12-29 ya está procesada. Nada que hacer.
 Capital simulado (rebotes): 97.06 €
@@ -598,3 +591,10 @@ Procesando cierre del 2027-01-01
 Capital simulado (rebotes): 97.00 €
   Bonos EE.UU. 20+       valor 32.32 €  (-0.1 %)
   Pequeñas EE.UU.        valor 32.32 €  (-0.1 %)
+--- 02/01/2027 01:08
+Procesando cierre del 2026-12-31
+  COMPRA Nasdaq 100             a 625.50  por 32.23 €  (RSI2 9.0: caída fuerte en tendencia alcista)
+Capital simulado (rebotes): 96.66 €
+  Bonos EE.UU. 20+       valor 32.16 €  (-0.6 %)
+  Pequeñas EE.UU.        valor 32.16 €  (-0.6 %)
+  Nasdaq 100             valor 32.21 €  (-0.0 %)

@@ -1,5 +1,5 @@
 {
-  "cash": 32.353134659009925,
+  "cash": 0.12779475636428828,
   "positions": {
     "TLT": {
       "units": 0.43812777834543026,
@@ -12,42 +12,49 @@
       "entry": 246.75440712629762,
       "time": "2026-12-31",
       "stop": 0
+    },
+    "QQQ": {
+      "units": 0.05151935937551529,
+      "entry": 625.4996236999176,
+      "time": "2026-12-31",
+      "stop": 0
     }
   },
-  "last_bar": "2027-01-01",
+  "last_bar": "2026-12-31",
   "start": "2026-11-12T19:38:36.588794+00:00",
   "prices": {
-    "TLT": 73.77604140639751,
-    "IWM": 246.52711347980386
+    "TLT": 73.40653597888662,
+    "IWM": 245.2923887002838,
+    "QQQ": 625.1870301848252
   },
-  "actualizado": "2027-01-01T23:08:03+00:00",
+  "actualizado": "2027-01-02T00:08:09+00:00",
   "analisis": {
-    "fecha": "2027-01-01T23:08:03+00:00",
+    "fecha": "2027-01-02T00:08:09+00:00",
     "filas": [
+      [
+        "Nasdaq 100",
+        "cartera",
+        "Comprado tras la ca\u00edda. Vende cuando cierre por encima de su media de 5 sesiones (631.87); ahora 625.19."
+      ],
       [
         "Peque\u00f1as EE.UU.",
         "cartera",
-        "Comprado tras la ca\u00edda. Vende cuando cierre por encima de su media de 5 sesiones (247.64); ahora 246.53."
+        "Comprado tras la ca\u00edda. Vende cuando cierre por encima de su media de 5 sesiones (248.56); ahora 245.29."
       ],
       [
         "Bonos EE.UU. 20+",
         "cartera",
-        "Comprado tras la ca\u00edda. Vende cuando cierre por encima de su media de 5 sesiones (74.11); ahora 73.78."
+        "Comprado tras la ca\u00edda. Vende cuando cierre por encima de su media de 5 sesiones (74.28); ahora 73.41."
       ],
       [
         "S&P 500",
-        "no",
-        "Tendencia alcista, pero RSI(2) 56: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
-      ],
-      [
-        "Nasdaq 100",
-        "no",
-        "Tendencia alcista, pero RSI(2) 50: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
+        "cerca",
+        "Tendencia alcista, pero RSI(2) 11: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
       ],
       [
         "Desarrollados ex-EE.UU.",
         "no",
-        "Tendencia alcista, pero RSI(2) 83: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
+        "Tendencia alcista, pero RSI(2) 37: necesita bajar de 10 (2-3 d\u00edas de ca\u00eddas fuertes)."
       ],
       [
         "Emergentes",
